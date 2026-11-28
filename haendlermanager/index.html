@@ -112,6 +112,11 @@ footer{padding:34px 0 90px;text-align:center;color:var(--leise);font-size:.92rem
 .knopf:active{transform:scale(.97)}
 a.zeile,.leiste a,.menue a{transition:opacity 100ms ease-out}
 a.zeile:active,.leiste a:active,.menue a:active{opacity:.65}
+.galerie{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px}
+.galerie figure{margin:0}.galerie .gross{grid-column:1/-1}
+.galerie img{width:100%;height:auto;border:1px solid var(--linie);border-radius:12px;display:block;box-shadow:0 6px 20px rgba(32,33,36,.07)}
+.galerie figcaption{font-weight:600;margin-bottom:10px;color:var(--navy);font-size:.95rem}
+@media (max-width:860px){.galerie{grid-template-columns:1fr}}
 .galerie a:active img,.bild a:active img{transform:scale(.99)}
 :focus-visible{outline:3px solid rgba(255,108,0,.55);outline-offset:3px;border-radius:6px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}
@@ -219,17 +224,17 @@ h1{letter-spacing:-.02em}
 
 <section id="programm">
 <div class="wrap">
-<div class="raster r2" style="align-items:center;gap:44px">
-<div>
+<div class="titel" style="max-width:760px">
 <h2>Alles auf einen Blick.</h2>
-<p style="color:var(--leise);margin-top:14px;font-size:1.08rem">Die Startseite zeigt, was diesen Monat los ist: Umsatz, Rohertrag, Gebühren und Lagerwert, was nach Ausgaben und Steuern übrig bleibt, die letzten Verkäufe, den Lagerbestand mit Fotos und was als Nächstes zu erledigen ist. Ein Klick führt direkt zum Verkauf, zur Ausgabe oder zur Rechnung.</p>
-<p style="color:var(--leise);margin-top:12px">Sechs Farbwelten und eine einstellbare Schriftgröße – so, wie es für Sie angenehm ist.</p>
+<p style="color:var(--leise);margin-top:14px;font-size:1.08rem">Die Startseite zeigt, was diesen Monat los ist: Umsatz, Rohertrag, Gebühren und Lagerwert, was nach Ausgaben und Steuern übrig bleibt, die letzten Verkäufe, den Lagerbestand und was als Nächstes zu erledigen ist. Ein Klick führt direkt zum Verkauf, zur Ausgabe oder zur Rechnung. Sechs Farbwelten und eine einstellbare Schriftgröße – so, wie es für Sie angenehm ist.</p>
 </div>
-<figure style="margin:0" class="karte" >
-<img src="../bilder/haendlermanager/uebersicht.jpg" width="640" height="786" alt="Startseite des MG Händlermanagers in der Vorführung mit Beispieldaten" style="width:100%;height:auto;border-radius:10px;display:block" loading="lazy">
-<figcaption style="text-align:center;color:var(--leise);font-size:.85rem;margin-top:8px">Die Übersicht in der Vorführung (Beispieldaten)</figcaption>
-</figure>
+<div class="galerie">
+<figure class="gross"><figcaption>Startseite: Zahlen des Monats, was übrig bleibt und was zu erledigen ist</figcaption><a href="../bilder/haendlermanager/hm-uebersicht.jpg?v=1"><img src="../bilder/haendlermanager/hm-uebersicht.jpg?v=1" width="1440" height="900" alt="Startseite des MG Händlermanagers mit Umsatz, Rohertrag, Gebühren, Lagerwert, Gewinn mit Steuer-Schätzung, Schnellzugriff, letzten Verkäufen, Lagerübersicht und Aufgaben" loading="lazy"></a></figure>
+<figure><figcaption>Auslandsrechnungen (§ 13b): was zu melden ist, mit ELSTER-Kennzahlen und Frist</figcaption><a href="../bilder/haendlermanager/hm-steuer-13b.jpg?v=1"><img src="../bilder/haendlermanager/hm-steuer-13b-ausschnitt.jpg?v=1" width="900" height="900" alt="Übersicht Auslandsrechnungen nach § 13b mit Betrag je Quartal, Kennzahl 46 und 47 und Fälligkeit" loading="lazy"></a></figure>
+<figure><figcaption>Pflichten-Check: Verpackung, Elektro, Batterien, Auslandsrechnungen</figcaption><a href="../bilder/haendlermanager/hm-pflichten.jpg?v=1"><img src="../bilder/haendlermanager/hm-pflichten-ausschnitt.jpg?v=1" width="900" height="900" alt="Pflichten-Check mit Fragen zum eigenen Handel und dem Stand bei LUCID, dualem System und Reverse-Charge" loading="lazy"></a></figure>
+<figure><figcaption>Lager mit Bestandsampel – direkt in der Tabelle bearbeiten</figcaption><a href="../bilder/haendlermanager/hm-lager.jpg?v=1"><img src="../bilder/haendlermanager/hm-lager-ausschnitt.jpg?v=1" width="900" height="900" alt="Lagerbestand mit Artikeln, Kategorie, Bestand, Meldebestand und Hinweis auf knappe Artikel" loading="lazy"></a></figure>
 </div>
+<p style="text-align:center;color:var(--leise);font-size:.85rem;margin-top:14px">Aufnahmen aus der Vorführung mit Beispieldaten · zum Vergrößern antippen</p>
 </div>
 </section>
 
