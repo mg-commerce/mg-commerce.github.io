@@ -75,10 +75,10 @@ footer{border-top:1px solid var(--linie);background:#fff;padding:22px;text-align
 </div>
 
 <div class="karte">
-<h2>2. Paket</h2>
+<h2>2. Paket <span class="klein" style="font-weight:600;color:var(--orange-text)">Einführungspreise</span></h2>
 <div class="wahl nur-bm">
-<label class="option"><input type="radio" name="bm_paket" value="grund" checked><span class="p">ab 790 €</span><b>Grundpaket</b><span>Büro, Team, Lager + Gewerke nach Wahl</span></label>
-<label class="option"><input type="radio" name="bm_paket" value="komplett"><span class="p">1.090 €</span><b>Komplett</b><span>Alle Gewerke und Finanzen</span></label>
+<label class="option"><input type="radio" name="bm_paket" value="grund" checked><span class="p">ab 790 €</span><b>Grundpaket</b><span>Büro, Team, Lager + Gewerke nach Wahl · statt 1.190 €</span></label>
+<label class="option"><input type="radio" name="bm_paket" value="komplett"><span class="p">1.090 €</span><b>Komplett</b><span>Alle Gewerke und Finanzen · statt 1.690 €</span></label>
 </div>
 <div class="nur-bm" id="gewerke" style="margin-top:14px">
 <p style="margin:0 0 4px;font-weight:600">Gewerke <span class="klein">(1 Gewerk inklusive, jedes weitere + 250 €)</span></p>
@@ -89,8 +89,8 @@ footer{border-top:1px solid var(--linie);background:#fff;padding:22px;text-align
 <div class="nur-bm" style="margin-top:12px">
 <p style="margin:0 0 4px;font-weight:600">Einrichtung <span class="klein">(optional)</span></p>
 <label class="haken"><input type="radio" name="einrichtung" value="keine" checked><span>Richte ich selbst ein</span></label>
-<label class="haken"><input type="radio" name="einrichtung" value="fern"><span>Per Fernwartung – 149 €</span></label>
-<label class="haken"><input type="radio" name="einrichtung" value="vorort"><span>Vor Ort bei Ihnen – 249 €</span></label>
+<label class="haken"><input type="radio" name="einrichtung" value="fern"><span>Per Fernwartung – 149 €<small>bis 2 Stunden</small></span></label>
+<label class="haken"><input type="radio" name="einrichtung" value="vorort"><span>Vor Ort bei Ihnen – 249 €<small>bis 3 Stunden, Raum Rems-Murr / Stuttgart, zzgl. Anfahrt</small></span></label>
 </div>
 <div class="wahl nur-hm">
 <label class="option"><input type="radio" name="hm_paket" value="grund" checked><span class="p">349 €</span><b>Grundpaket</b><span>Alles für den täglichen Handel</span></label>
@@ -136,7 +136,7 @@ footer{border-top:1px solid var(--linie);background:#fff;padding:22px;text-align
 <div id="posten"></div>
 <div class="gesamt"><span>Summe</span><strong id="summe">790 €</strong></div>
 <div class="rate" id="ratentext" hidden></div>
-<p class="klein">Einmalpreis. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. 12 Monate Neuerungen &amp; Support inklusive.</p>
+<p class="klein">Einmalpreis. Betriebsmanager zum Einführungspreis für die ersten 20 Betriebe bzw. bis 30.06.2027. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. 12 Monate Neuerungen &amp; Support inklusive. Weiterer PC (Zweitplatz): Betriebsmanager 190 €, Händlermanager 99 € – bitte unter „Nachricht“ angeben.</p>
 <button type="submit" class="knopf voll" data-weg="mail">Bestellung per E-Mail senden</button>
 <button type="submit" class="knopf rand" data-weg="whatsapp">Per WhatsApp senden</button>
 <button type="submit" class="knopf rand" data-weg="kopieren">Bestelltext kopieren</button>
@@ -160,7 +160,7 @@ var p=new URLSearchParams(location.search);
 if(p.get('p')==='hm'){f.elements.programm.value='hm';}
 if(p.get('paket')==='komplett'){f.elements.bm_paket.value='komplett';f.elements.hm_paket.value='komplett';}
 if(p.get('zahlung')==='raten'){f.elements.zahlung.value='Ratenzahlung (12 Monatsraten)';}
-function eur(n){return n.toLocaleString('de-DE')+' €'}
+function eur(n){return n===0?'gratis':n.toLocaleString('de-DE')+' €'}
 function daten(){
   var prog=f.elements.programm.value,posten=[],summe=0,text=[];
   if(prog==='bm'){
@@ -170,10 +170,11 @@ function daten(){
       if(!g.length)g=['(bitte wählen)'];
       posten.push(['MG Betriebsmanager Grundpaket mit '+g[0],790]);
       for(var i=1;i<g.length;i++)posten.push(['Weiteres Gewerk: '+g[i],250]);
+      posten.push(['Finanzen & Personalkosten (Einführungsaktion)',0]);
     }
     var e=f.elements.einrichtung.value;
     if(e==='fern')posten.push(['Einrichtung per Fernwartung',149]);
-    if(e==='vorort')posten.push(['Einrichtung vor Ort',249]);
+    if(e==='vorort')posten.push(['Einrichtung vor Ort (zzgl. Anfahrt)',249]);
   }else{
     var bs=[].slice.call(f.querySelectorAll('input[name=baustein]:checked'));
     if(bs.length===2){f.elements.hm_paket.value='komplett';bs.forEach(function(x){x.checked=false});}
