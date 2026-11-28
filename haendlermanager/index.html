@@ -48,6 +48,14 @@ section{padding:76px 0;scroll-margin-top:70px}
 .vertrauen span{display:flex;align-items:center;gap:8px}
 .haken{width:20px;height:20px;border-radius:50%;background:var(--gruenhell);display:inline-flex;align-items:center;justify-content:center;flex:0 0 20px}
 .klein-hinweis{font-size:.85rem;color:var(--leise);margin-top:10px}
+.warnhilfe{margin-top:22px;background:var(--hell);border:1px solid #f6d3b8;border-radius:16px;padding:22px 24px}
+.warnhilfe h3{margin:0 0 6px;font-size:1.1rem}.warnhilfe>p{margin:0;color:var(--leise)}
+.warnschritte{list-style:none;counter-reset:s;margin:16px 0 4px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.warnschritte li{counter-increment:s;background:#fff;border:1px solid var(--linie);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;position:relative}
+.warnschritte li:before{content:counter(s);position:absolute;top:-10px;left:-10px;width:28px;height:28px;border-radius:50%;background:var(--orange);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.warnschritte img{width:100%;max-width:340px;height:auto;border:1px solid var(--linie);border-radius:8px;align-self:center}
+.warnschritte .ohnebild{font-size:2rem;text-align:center}
+@media (max-width:700px){.warnschritte{grid-template-columns:1fr}}
 /* Programm-Skizze (keine echte Bildschirmaufnahme) */
 .skizze{background:#f3f5f9;border:1px solid var(--linie);border-radius:18px;padding:16px;box-shadow:0 12px 40px rgba(32,33,36,.10)}
 .skizze .leiste{display:flex;gap:6px;margin-bottom:12px}.skizze .leiste i{width:10px;height:10px;border-radius:50%;background:#d5d9e1;display:block}
@@ -333,7 +341,17 @@ h1{letter-spacing:-.02em}
 </div>
 <a class="knopf gelb" href="https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.2.exe">Setup herunterladen</a>
 </div>
-<p class="klein-hinweis">Windows zeigt beim ersten Start eventuell „Der Computer wurde durch Windows geschützt“. Das ist bei neuen Programmen kleiner Anbieter normal: auf „Weitere Informationen“ und dann „Trotzdem ausführen“ klicken. Im Zweifel einfach anrufen.</p>
+<div class="warnhilfe" id="windows-warnung">
+<h3>Windows warnt beim Herunterladen? Das ist normal.</h3>
+<p>Microsoft warnt bei jedem neuen Programm, das noch nicht oft heruntergeladen wurde – auch wenn alles in Ordnung ist. So geht es weiter:</p>
+<ol class="warnschritte">
+<li><img src="../bilder/haendlermanager/download-1-warnung.png" width="348" height="171" alt="Hinweis im Browser: Datei wird häufig nicht heruntergeladen" loading="lazy"><span><b>Dieser Hinweis erscheint.</b> Keine Sorge – die Datei ist noch nicht gelöscht.</span></li>
+<li><img src="../bilder/haendlermanager/download-2-beibehalten.png" width="471" height="305" alt="Drei Punkte neben der Datei, im Menü Beibehalten wählen" loading="lazy"><span>Mit der Maus auf die Datei, dann auf die <b>drei Punkte&nbsp;…</b> und <b>„Beibehalten“</b> klicken.</span></li>
+<li><img src="../bilder/haendlermanager/download-3-trotzdem.png" width="405" height="115" alt="Pfeil neben Löschen, dann Trotzdem beibehalten" loading="lazy"><span>Auf den <b>kleinen Pfeil neben „Löschen“</b> und dann auf <b>„Trotzdem beibehalten“</b> klicken.</span></li>
+<li><span class="ohnebild">🛡️</span><span>Setup öffnen. Zeigt Windows <b>„Der Computer wurde durch Windows geschützt“</b>: auf <b>„Weitere Informationen“</b> und dann <b>„Trotzdem ausführen“</b> klicken.</span></li>
+</ol>
+<p class="klein-hinweis">Bilder aus Microsoft Edge – in anderen Browsern sieht es ähnlich aus. Unsicher? Einfach anrufen: <a href="tel:+491795498071">0179&nbsp;5498071</a> – wir gehen es gemeinsam am Telefon durch.</p>
+</div>
 </div>
 </section>
 
