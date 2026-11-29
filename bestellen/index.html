@@ -63,6 +63,7 @@ footer{border-top:1px solid var(--linie);background:#fff;padding:22px;text-align
 <main><div class="wrap">
 <h1>Bestellen</h1>
 <p class="unter">Einmal kaufen, dauerhaft nutzen. Wählen Sie Programm und Paket – wir melden uns mit Rechnung und Freischalt-Code.</p>
+<p class="b2b" style="display:inline-block;margin:4px 0 18px;padding:6px 12px;border-radius:8px;background:#FFF1E6;font-size:.92rem;font-weight:600">Angebot ausschließlich für Unternehmer (§ 14 BGB), Gewerbetreibende und Freiberufler – kein Verkauf an Verbraucher.</p>
 <form id="bestellung" novalidate>
 <div class="raster">
 <div>
@@ -90,7 +91,7 @@ footer{border-top:1px solid var(--linie);background:#fff;padding:22px;text-align
 <p style="margin:0 0 4px;font-weight:600">Einrichtung <span class="klein">(optional)</span></p>
 <label class="haken"><input type="radio" name="einrichtung" value="keine" checked><span>Richte ich selbst ein</span></label>
 <label class="haken"><input type="radio" name="einrichtung" value="fern"><span>Per Fernwartung – 149 €<small>bis 2 Stunden</small></span></label>
-<label class="haken"><input type="radio" name="einrichtung" value="vorort"><span>Vor Ort bei Ihnen – 249 €<small>bis 3 Stunden, Raum Rems-Murr / Stuttgart, zzgl. Anfahrt</small></span></label>
+<label class="haken"><input type="radio" name="einrichtung" value="vorort"><span>Vor Ort bei Ihnen – 249 €<small>bis 3 Stunden, inkl. 25 km Anfahrt ab Weissach im Tal, darüber 0,50 €/km</small></span></label>
 </div>
 <div class="wahl nur-hm">
 <label class="option"><input type="radio" name="hm_paket" value="grund" checked><span class="p">349 €</span><b>Grundpaket</b><span>Alles für den täglichen Handel</span></label>
@@ -126,7 +127,7 @@ footer{border-top:1px solid var(--linie);background:#fff;padding:22px;text-align
 <label class="feld">USt-IdNr. <small>(falls vorhanden)</small><input name="ustid"></label>
 <label class="feld">Rechner-Kennung <small>(falls das Programm schon installiert ist: im Programm unter „Freischalten“ – sonst schicken wir Ihnen eine kurze Anleitung)</small><input name="hwid" placeholder="z. B. A1B2-C3D4-…"></label>
 <label class="feld">Nachricht <small>(optional)</small><textarea name="nachricht" rows="3"></textarea></label>
-<label class="haken"><input type="checkbox" name="agb" required><span>Ich bestelle als Unternehmer und akzeptiere die <a href="../agb.html" target="_blank">AGB &amp; Lizenzbedingungen</a>.*</span></label>
+<label class="haken"><input type="checkbox" name="agb" required><span>Ich bestelle als Unternehmer (§ 14 BGB) für meine gewerbliche oder selbstständige berufliche Tätigkeit und akzeptiere die <a href="../agb.html" target="_blank">AGB &amp; Lizenzbedingungen</a>.*</span></label>
 <p class="fehler" id="fehler" hidden>Bitte die markierten Felder ausfüllen und die AGB bestätigen.</p>
 </div>
 </div>
@@ -160,7 +161,7 @@ var p=new URLSearchParams(location.search);
 if(p.get('p')==='hm'){f.elements.programm.value='hm';}
 if(p.get('paket')==='komplett'){f.elements.bm_paket.value='komplett';f.elements.hm_paket.value='komplett';}
 if(p.get('zahlung')==='raten'){f.elements.zahlung.value='Ratenzahlung (12 Monatsraten)';}
-function eur(n){return n===0?'gratis':n.toLocaleString('de-DE')+' €'}
+function eur(n){return n===0?'inklusive':n.toLocaleString('de-DE')+' €'}
 function daten(){
   var prog=f.elements.programm.value,posten=[],summe=0,text=[];
   if(prog==='bm'){
@@ -170,11 +171,11 @@ function daten(){
       if(!g.length)g=['(bitte wählen)'];
       posten.push(['MG Betriebsmanager Grundpaket mit '+g[0],790]);
       for(var i=1;i<g.length;i++)posten.push(['Weiteres Gewerk: '+g[i],250]);
-      posten.push(['Finanzen & Personalkosten (Einführungsaktion)',0]);
+      posten.push(['Finanzen & Personalkosten (Einführungsaktion, dauerhaft inklusive)',0]);
     }
     var e=f.elements.einrichtung.value;
     if(e==='fern')posten.push(['Einrichtung per Fernwartung',149]);
-    if(e==='vorort')posten.push(['Einrichtung vor Ort (zzgl. Anfahrt)',249]);
+    if(e==='vorort')posten.push(['Einrichtung vor Ort (inkl. 25 km Anfahrt, darüber 0,50 €/km)',249]);
   }else{
     var bs=[].slice.call(f.querySelectorAll('input[name=baustein]:checked'));
     if(bs.length===2){f.elements.hm_paket.value='komplett';bs.forEach(function(x){x.checked=false});}
@@ -192,7 +193,7 @@ function zeigen(){
   document.getElementById('posten').innerHTML=d.posten.map(function(x){return '<div class="zeile"><span>'+x[0]+'</span><b>'+eur(x[1])+'</b></div>'}).join('');
   document.getElementById('summe').textContent=eur(d.summe);
   var rt=document.getElementById('ratentext'),r=f.elements.zahlung.value.indexOf('Raten')===0;
-  rt.hidden=!r;if(r){var bek={790:69,1090:95}[d.summe];rt.textContent=bek?'12 Monatsraten à '+eur(bek):'12 Monatsraten – die genaue Rate steht auf der Rechnung';}
+  rt.hidden=!r;if(r){var einr=0;d.posten.forEach(function(x){if(x[0].indexOf('Einrichtung')===0)einr+=x[1]});var sw=d.summe-einr,bek={790:69,1090:95}[sw];rt.textContent=bek?'12 Monatsraten à '+bek+',00 € – Raten-Gesamtpreis: '+(bek*12).toLocaleString('de-DE')+',00 € statt '+sw.toLocaleString('de-DE')+',00 € Einmalzahlung'+(einr?' · Einrichtung '+einr+' € wird einmalig berechnet':''):'12 Monatsraten – Rate und Raten-Gesamtpreis stehen im Angebot bzw. auf der Rechnung';}
 }
 f.addEventListener('change',zeigen);zeigen();
 f.querySelectorAll('button[data-weg]').forEach(function(b){b.addEventListener('click',function(){weg=b.dataset.weg;});});
@@ -205,7 +206,7 @@ f.addEventListener('submit',function(ev){ev.preventDefault();
   var t='Bestellung\n\n'+d.posten.map(function(x){return '• '+x[0]+': '+eur(x[1])}).join('\n')+'\nSumme: '+eur(d.summe)+' (einmalig, gemäß § 19 UStG ohne USt.)\n'+
   'Zahlung: '+f.elements.zahlung.value+(f.elements.zahlung.value.indexOf('Raten')===0?' – '+document.getElementById('ratentext').textContent:'')+'\n\n'+
   'Firma: '+v('firma')+'\nAnsprechpartner: '+v('name')+'\nAnschrift: '+v('strasse')+', '+v('plz')+' '+v('ort')+'\nE-Mail: '+v('email')+'\nTelefon: '+v('telefon')+'\nUSt-IdNr.: '+v('ustid')+'\nRechner-Kennung: '+v('hwid')+'\n\nNachricht:\n'+v('nachricht')+
-  '\n\nIch bestelle als Unternehmer und akzeptiere die AGB & Lizenzbedingungen (Stand 27.11.2026): https://mgcommerce-online.de/agb.html\n';
+  '\n\nBesteller-Status: Unternehmer i. S. d. § 14 BGB (kein Verbraucher)\nAGB & Lizenzbedingungen (Stand 29.11.2026, https://mgcommerce-online.de/agb.html) wurden akzeptiert.\nPreisangabe: Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.\n';
   var titel='Bestellung '+(d.prog==='bm'?'MG Betriebsmanager':'MG Händlermanager')+' – '+v('firma');
   var okbox=document.getElementById('ok');
   if(weg==='whatsapp'){window.location.href='https://wa.me/491795498071?text='+encodeURIComponent(titel+'\n\n'+t);}
