@@ -219,6 +219,17 @@ a.zeile:active,.leiste a:active,.menue a:active{opacity:.65}
 .knopf,.produkt,a.zeile,.leiste a,.menue a{transition:none!important}
 .knopf:active,.produkt:active,.produkt:hover{transform:none!important}}
 h1{letter-spacing:-.02em}
+.warnhilfe{margin-top:22px;background:var(--hell);border:1px solid #f6d3b8;border-radius:16px;padding:22px 24px}
+.warnhilfe h3{margin:0 0 6px;font-size:1.1rem}.warnhilfe>p{margin:0;color:var(--leise)}
+.warnschritte{list-style:none;counter-reset:s;margin:16px 0 4px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.warnschritte li{counter-increment:s;background:#fff;border:1px solid var(--linie);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;position:relative}
+.warnschritte li:before{content:counter(s);position:absolute;top:-10px;left:-10px;width:28px;height:28px;border-radius:50%;background:var(--orange);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.warnschritte img{width:auto;max-width:100%;max-height:240px;height:auto;border:1px solid var(--linie);border-radius:8px;align-self:center}
+.warnschritte .ohnebild{font-size:2rem;text-align:center}
+.klein-hinweis{font-size:.85rem;color:var(--leise);margin-top:10px}
+.downloadkarte{margin-top:30px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.downloadkarte p{margin:4px 0 0;color:var(--leise)}
+@media (max-width:700px){.warnschritte{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MG Betriebsmanager","applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","description":"Handwerkersoftware für Maler, Dach & Wand, Hausmeister und Entrümpelung: Aufmaß, Angebot, E-Rechnung, Zeiterfassung per Handy, Lager mit QR-Etiketten.","offers":{"@type":"Offer","price":"790","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"MG Commerce","address":{"@type":"PostalAddress","streetAddress":"Im Flieder 4","postalCode":"71554","addressLocality":"Weissach im Tal","addressCountry":"DE"},"telephone":"+49 179 5498071"}}</script>
 </head>
@@ -230,7 +241,7 @@ h1{letter-spacing:-.02em}
 <nav class="nav" id="hauptmenue" aria-label="Hauptmenü">
 <a href="#buerozeit">Bürozeit</a><a href="#video">Videos</a>
 <a href="#programm">Programm</a><a href="#funktionen">Funktionen</a>
-<a href="#preise">Preise</a>
+<a href="#preise">Preise</a><a href="#testen">Testen</a>
 <a href="#fragen">Fragen</a>
 <a href="#hilfe">Hilfe</a>
 <a class="knopf gelb klein" href="#kontakt">Vorführung anfragen</a>
@@ -249,7 +260,7 @@ h1{letter-spacing:-.02em}
 <p class="lead">Vom Anruf bis zur bezahlten Rechnung in einem Programm – einfach genug, dass es auch Ihre Leute auf der Baustelle gern benutzen.</p>
 <div class="knoepfe">
 <a class="knopf gelb" href="#kontakt">Kostenlose Vorführung</a>
-<a class="knopf rand" href="#video">Video ansehen</a>
+<a class="knopf rand" href="#testen">Selbst testen</a>
 </div>
 <div class="vertrauen">
 <span><span class="haken"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>28 Tage kostenlos testen</span>
@@ -439,6 +450,36 @@ h1{letter-spacing:-.02em}
 </div>
 </section>
 
+<section id="testen">
+<div class="wrap">
+<div class="titel"><h2>Selbst ausprobieren – 28 Tage kostenlos.</h2><p>Die Testversion ist voll freigeschaltet. Zum Kennenlernen gibt es einen Beispielbetrieb mit Baustellen, Angeboten und Mitarbeitern – Ihre echten Daten bleiben davon unberührt.</p></div>
+<div class="raster r3">
+<div class="karte schritt"><div class="nr">1</div><div><h3>Herunterladen &amp; installieren</h3><p>Setup starten, ohne Administratorrechte. Beim ersten Mal lädt es einige Programmbausteine (wenige Minuten). Für den Handy-Zugang das Häkchen „Zugriff vom Handy im eigenen WLAN erlauben“ setzen.</p></div></div>
+<div class="karte schritt"><div class="nr">2</div><div><h3>Zuerst den Übungsmodus öffnen</h3><p>Im Startmenü „MG Betriebsmanager – Übungsmodus“: Hier ist schon alles ausgefüllt. Danach in der normalen Version Ihre Firma, Preise und Mitarbeiter eintragen.</p></div></div>
+<div class="karte schritt"><div class="nr">3</div><div><h3>Freischalten</h3><p>Gefällt es Ihnen, schicken Sie uns die Hardware-ID aus dem Programm und erhalten Ihren Freischalt-Code. Ihre Testdaten bleiben erhalten.</p></div></div>
+</div>
+<div class="karte downloadkarte">
+<div>
+<h3>MG Betriebsmanager – Testversion</h3>
+<p>Für Windows 10 und 11 · Internetverbindung bei der Installation nötig</p>
+<p>Lieber mit Hilfe? Wir richten es Ihnen per Fernwartung ein (149 €) oder zeigen es Ihnen bei einer <a href="#kontakt">kostenlosen Vorführung</a>.</p>
+</div>
+<a class="knopf gelb" href="https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.5.exe">Setup herunterladen</a>
+</div>
+<div class="warnhilfe" id="download-warnung">
+<h3>Windows warnt beim Herunterladen? Das ist normal.</h3>
+<p>Microsoft warnt bei jedem neuen Programm, das noch nicht oft heruntergeladen wurde – auch wenn alles in Ordnung ist. So geht es weiter:</p>
+<ol class="warnschritte">
+<li><img src="../bilder/betriebsmanager/warnung_1_download.jpg" width="356" height="172" alt="Hinweis im Browser: Datei wird häufig nicht heruntergeladen" loading="lazy"><span><b>Dieser Hinweis erscheint.</b> Keine Sorge – die Datei ist noch nicht gelöscht. Mit der Maus auf die Datei, auf die <b>drei Punkte&nbsp;…</b> und <b>„Beibehalten“</b> klicken.</span></li>
+<li><img src="../bilder/betriebsmanager/warnung_2_beibehalten.jpg" width="378" height="523" alt="Fenster Stellen Sie sicher – Pfeil neben Löschen" loading="lazy"><span>Im nächsten Fenster auf den <b>kleinen Pfeil neben „Löschen“</b> und dann auf <b>„Trotzdem beibehalten“</b> klicken.</span></li>
+<li><img src="../bilder/betriebsmanager/warnung_3_smartscreen.jpg" width="555" height="524" alt="Der Computer wurde durch Windows geschützt – Weitere Informationen" loading="lazy"><span>Setup öffnen. Bei <b>„Der Computer wurde durch Windows geschützt“</b> auf <b>„Weitere Informationen“</b> klicken.</span></li>
+<li><img src="../bilder/betriebsmanager/warnung_4_trotzdem.jpg" width="546" height="508" alt="Trotzdem ausführen" loading="lazy"><span>Dann auf <b>„Trotzdem ausführen“</b> klicken – die Installation startet.</span></li>
+</ol>
+<p class="klein-hinweis">Bilder aus Microsoft Edge – in anderen Browsern sieht es ähnlich aus. Ausführlich: <a href="../anleitungen/Windows-Warnung_beim_Setup.pdf">Anleitung (PDF)</a>. Unsicher? Einfach anrufen: <a href="tel:+491795498071">0179&nbsp;5498071</a> – wir gehen es gemeinsam am Telefon durch.</p>
+</div>
+</div>
+</section>
+
 <section id="vertrauen" class="weiss">
 <div class="wrap">
 <div class="titel"><h2>Ihr Programm. Ihre Daten. Auch in zehn Jahren.</h2><p>Bei Mietsoftware hängt Ihr Büro am Abo und am Server des Anbieters. Beim MG Betriebsmanager nicht.</p></div>
@@ -484,7 +525,7 @@ h1{letter-spacing:-.02em}
 <details><summary>Was passiert, wenn mein PC kaputtgeht?</summary><p>Ihre Daten sind nicht weg: Das Programm sichert jeden Tag automatisch, auf Wunsch zusätzlich auf USB-Stick, NAS oder OneDrive. Auf dem neuen PC installieren Sie das Programm, spielen die letzte Sicherung zurück und bekommen von uns einen Freischalt-Code für den neuen Rechner – <b>einmal pro Jahr kostenlos</b>, eine kurze E-Mail, dass der alte PC nicht mehr genutzt wird, genügt. Wir helfen Ihnen beim Umzug – am Telefon oder vor Ort.</p></details>
 <details><summary>Was ist, wenn es MG Commerce irgendwann nicht mehr gibt?</summary><p>Dann arbeiten Sie einfach weiter. Die Freischaltung wird auf Ihrem PC geprüft, nicht auf unserem Server, und Ihre Daten liegen als normale Tabellen bei Ihnen, die auch Excel öffnet. Es entfallen nur neue Updates.</p></details>
 <details><summary>Wie läuft der Support?</summary><p>Persönlich: Sie rufen an oder schreiben eine E-Mail bzw. WhatsApp, und Sie sprechen mit jemandem, der das Programm kennt. Die ersten 12 Monate sind im Kaufpreis enthalten, danach gehört der Support zur Software-Pflege (19 € im Monat) – ohne Pflege rechnen wir Hilfe nach Aufwand ab. Bei Bedarf schauen wir per Fernwartung auf Ihren Bildschirm – aber nur, wenn Sie die Verbindung selbst freigeben.</p></details>
-<details id="pflege"><summary>Was ist die Software-Pflege – muss ich sie verlängern?</summary><p>Nein, das Programm gehört Ihnen und läuft unbefristet weiter. In den ersten 12 Monaten bekommen Sie alle Neuerungen inklusive. Danach können Sie die Software-Pflege für 19 € im Monat (228 € im Jahr) verlängern: Dann kommen weiter alle neuen Funktionen und Sie haben bevorzugten Support. Ohne Pflege behalten Sie alles, was bis dahin erschienen ist, und bekommen trotzdem mindestens 5 Jahre lang kostenlos alle Sicherheits- und Gesetzes-Updates (z. B. E-Rechnung). Neue Funktionen sind dann mit „🔒 Neu – mit Software-Pflege verfügbar“ gekennzeichnet. Sie können jederzeit wieder einsteigen – die Pflege wird dann für die Zeit seit dem Ende nachgezahlt, höchstens für 12 Monate.</p></details>
+<details id="pflege"><summary>Was ist die Software-Pflege – muss ich sie verlängern?</summary><p>Nein, das Programm gehört Ihnen und läuft unbefristet weiter. In den ersten 12 Monaten bekommen Sie alle Neuerungen inklusive. Danach können Sie die Software-Pflege für 19 € im Monat (228 € im Jahr) verlängern: Dann kommen weiter alle neuen Funktionen und Sie haben bevorzugten Support. Ohne Pflege behalten Sie alles, was bis dahin erschienen ist, und bekommen trotzdem mindestens 5 Jahre lang kostenlos alle Sicherheits- und Gesetzes-Updates (z. B. E-Rechnung). Neue Funktionen sind dann mit „🔒 Neu – mit Software-Pflege verfügbar“ gekennzeichnet. Sie können jederzeit wieder einsteigen – gegen eine einmalige Reaktivierungsgebühr von 99 €.</p></details>
 <details id="windows-warnung"><summary>Windows warnt beim Installieren – ist das gefährlich?</summary><p>Nein. Windows (SmartScreen) warnt bei Programmen, die noch nicht oft heruntergeladen wurden, und zeigt „Unbekannter Herausgeber“. Das ist bei kleinen Anbietern normal und keine Virenmeldung. In den Downloads auf „Beibehalten“ klicken, beim Start auf „Weitere Informationen“ → „Trotzdem ausführen“. Schritt für Schritt mit Bildern: <a href="../anleitungen/Windows-Warnung_beim_Setup.pdf">Anleitung (PDF)</a>. Meldet Windows dagegen „Bedrohung gefunden“, bitte nichts ausführen und uns anrufen.</p></details>
 <details><summary>Wer kann meine Daten sehen?</summary><p>Nur Sie und die Mitarbeiter, denen Sie einen Zugang geben. Die Daten liegen auf Ihrem PC, nicht bei uns. Das Programm fragt im Internet nur nach Updates und – für die Wetter-Hinweise – nach der Wettervorhersage für die Postleitzahl der Baustelle. Kunden- oder Betriebsdaten werden dabei nicht mitgeschickt.</p></details>
 <details><summary>Was passiert nach den 28 Testtagen?</summary><p>Mit dem Freischalt-Code arbeiten Sie einfach weiter, alle Daten bleiben. Ohne Kauf bleiben die Daten lesbar und exportierbar – es entstehen keine Kosten.</p></details>
