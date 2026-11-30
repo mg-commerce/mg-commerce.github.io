@@ -66,7 +66,7 @@ section{scroll-margin-top:72px}
 /* Produkte */
 .produkte{padding:56px 0 24px}
 .produkte .wrap{display:grid;grid-template-columns:1fr 1fr;gap:26px}
-.produkt{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;background:#fff;border:1px solid var(--linie);border-radius:22px;padding:30px;box-shadow:0 10px 30px rgba(32,33,36,.06);text-decoration:none;color:var(--text);transition:box-shadow .2s,transform .2s}
+.produkt{position:relative;display:grid;grid-template-columns:1fr 205px;gap:22px;align-items:center;background:#fff;border:1px solid var(--linie);border-radius:22px;padding:30px;box-shadow:0 10px 30px rgba(32,33,36,.06);text-decoration:none;color:var(--text);transition:box-shadow .2s,transform .2s}
 .produkt:hover{box-shadow:0 18px 40px rgba(32,33,36,.12);transform:translateY(-2px)}
 .etikett{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:6px}
 .produkt h2{font-size:1.65rem;white-space:nowrap;margin:14px 0 10px}
@@ -75,6 +75,7 @@ section{scroll-margin-top:72px}
 .bald{position:absolute;top:18px;right:18px;background:var(--anthrazit);color:#fff;font-size:.78rem;font-weight:700;padding:5px 11px;border-radius:999px}
 .laptop{background:#1b1c1f;border-radius:12px 12px 4px 4px;padding:8px 8px 10px;position:relative}
 .laptop img,.laptop svg{display:block;width:100%;height:auto;border-radius:4px}
+.produkt .laptop img{aspect-ratio:16/10;object-fit:cover;object-position:top left}
 .laptop::after{content:"";position:absolute;left:-9%;right:-9%;bottom:-12px;height:12px;background:linear-gradient(#cfd0d4,#a9abb0);border-radius:0 0 12px 12px}
 /* Vorteile */
 .vorteile{padding:22px 0 10px}
@@ -224,7 +225,7 @@ a.zeile:active,.leiste a:active,.menue a:active{opacity:.65}
 <p>Verkäufe, Lager, Einkauf und Gewinn im Blick – für eBay, Shopify, Etsy &amp; Co.</p>
 <span class="mehr">Händlermanager entdecken →</span>
 </div>
-<div class="laptop"><img src="bilder/haendlermanager/uebersicht.jpg" alt="Übersicht im MG Händlermanager" width="640" height="786" loading="lazy" style="aspect-ratio:16/10;object-fit:cover;object-position:top"></div>
+<div class="laptop"><img src="bilder/haendlermanager/uebersicht.jpg" alt="Übersicht im MG Händlermanager" width="640" height="786" loading="lazy"></div>
 </a>
 <a class="produkt" href="betriebsmanager/">
 <div>
@@ -263,18 +264,18 @@ a.zeile:active,.leiste a:active,.menue a:active{opacity:.65}
 <div class="zierlinie"><h2>Preise auf einen Blick</h2></div>
 <div class="preiskarten">
 <div class="preiskarte">
-<span class="etikett">Für Handwerk &amp; Service</span>
-<h3>MG Betriebsmanager</h3>
-<div class="preis">ab 790 €<small>einmalig</small></div>
-<ul><li>Grundpaket + 1 Gewerk (Einführungspreis statt 1.190&nbsp;€)</li><li>Komplett mit allen Gewerken: 1.090&nbsp;€</li><li>Auch in Raten: ab 69 € im Monat, 12 Raten</li><li>Keine Kosten pro Mitarbeiter</li></ul>
-<div class="knoepfe"><a class="knopf voll klein" href="bestellen/?p=bm">Jetzt bestellen</a><a class="knopf rand klein" href="betriebsmanager/#preise">Alle Preise &amp; Rechner</a></div>
-</div>
-<div class="preiskarte">
 <span class="etikett">Für Online-Händler</span>
 <h3>MG Händlermanager</h3>
 <div class="preis">ab 349 €<small>einmalig</small></div>
 <ul><li>Grundpaket für den täglichen Handel</li><li>Komplett mit Compliance und Steuer &amp; Abschluss: 449&nbsp;€</li><li>Kein Abo, keine Kosten pro Verkauf</li><li>28 Tage kostenlos testen</li></ul>
 <div class="knoepfe"><a class="knopf voll klein" href="bestellen/?p=hm">Jetzt bestellen</a><a class="knopf rand klein" href="haendlermanager/#testen">Kostenlos testen</a></div>
+</div>
+<div class="preiskarte">
+<span class="etikett">Für Handwerk &amp; Service</span>
+<h3>MG Betriebsmanager</h3>
+<div class="preis">ab 790 €<small>einmalig</small></div>
+<ul><li>Grundpaket + 1 Gewerk (Einführungspreis statt 1.190&nbsp;€)</li><li>Komplett mit allen Gewerken: 1.090&nbsp;€</li><li>Auch in Raten: ab 69 € im Monat, 12 Raten</li><li>Keine Kosten pro Mitarbeiter</li></ul>
+<div class="knoepfe"><a class="knopf voll klein" href="bestellen/?p=bm">Jetzt bestellen</a><a class="knopf rand klein" href="betriebsmanager/#preise">Alle Preise &amp; Rechner</a></div>
 </div>
 </div>
 <p class="preishinweis">Einmalpreise. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Angebot für Unternehmer. Zahlung per Überweisung, PayPal oder in Raten. <a href="agb.html">AGB &amp; Lizenzbedingungen</a></p>
