@@ -74,21 +74,21 @@ section{scroll-margin-top:72px}
 .telefon img{display:block;width:100%;height:auto;border-radius:20px}
 .geraete small{position:absolute;left:0;bottom:-6px;font-size:.8rem;color:var(--leise)}
 /* Produkte */
-.produkte{padding:56px 0 24px}
-.produkte .wrap{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.produkte{padding:36px 0 24px}
+.produkte .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
 .produkt{position:relative;display:grid;grid-template-columns:1fr 205px;gap:22px;align-items:center;background:#fff;border:1px solid var(--linie);border-radius:22px;padding:30px;box-shadow:0 10px 30px rgba(32,33,36,.06);text-decoration:none;color:var(--text);transition:box-shadow .2s,transform .2s}
 .produkt:hover{box-shadow:0 18px 40px rgba(32,33,36,.12);transform:translateY(-2px)}
 .etikett{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:6px}
 .produkt h2{font-size:1.65rem;white-space:nowrap;margin:14px 0 10px}
 .produkt p{color:#3c4043;font-size:1rem}
-.mehr{white-space:nowrap;display:inline-flex;gap:8px;align-items:center;margin-top:20px;font-weight:700;color:var(--orange-text);border-bottom:2px solid var(--orange);padding-bottom:3px}
+.mehr{white-space:nowrap;display:inline-flex;gap:8px;align-items:center;margin-top:20px;font-weight:700;color:#fff;background:var(--knopf);border-radius:10px;padding:10px 16px;min-height:44px;font-size:.95rem;transition:background-color 120ms ease-out}.produkt:hover .mehr{background:var(--knopf-hover)}
 .bald{position:absolute;top:18px;right:18px;background:var(--anthrazit);color:#fff;font-size:.78rem;font-weight:700;padding:5px 11px;border-radius:999px}
 .laptop{background:#1b1c1f;border-radius:12px 12px 4px 4px;padding:8px 8px 10px;position:relative}
 .laptop img,.laptop svg{display:block;width:100%;height:auto;border-radius:4px}
 .produkt .laptop img{aspect-ratio:16/10;object-fit:cover;object-position:top left}
 .laptop::after{content:"";position:absolute;left:-9%;right:-9%;bottom:-12px;height:12px;background:linear-gradient(#cfd0d4,#a9abb0);border-radius:0 0 12px 12px}
 /* Vorteile */
-.vorteile{padding:22px 0 10px}
+.vorteile{padding:26px 0 0}
 .vorteile .leiste{display:grid;grid-template-columns:repeat(4,1fr);background:var(--grau);border-radius:16px;padding:20px 10px}
 .vorteile .leiste div{display:flex;align-items:center;justify-content:center;gap:14px;font-weight:500;padding:4px 14px}
 .vorteile .leiste div+div{border-left:1.5px solid rgba(255,108,0,.45)}
@@ -211,41 +211,18 @@ a.zeile:active,.leiste a:active,.menue a:active{opacity:.65}
 <section class="held" id="start">
 <div class="wrap">
 <div>
-<h1>Eine Software.<br>Zwei Wege, Ihren Betrieb <em>einfacher</em> zu führen.</h1>
-<p class="lead">Ob Online-Handel oder Handwerk – MG Commerce bringt Büro, Zahlen, Aufträge und Alltag an einen Ort. Einfach, lokal auf Ihrem PC und ohne Pflicht-Abo.</p>
+<h1>Software für Ihren Betrieb –<br>einmal <em>kaufen</em>, kein Abo.</h1>
+<p class="lead">Für Online-Händler und Handwerksbetriebe: Büro, Zahlen, Aufträge und Alltag an einem Ort – lokal auf Ihrem Windows-PC. Ihre Daten bleiben bei Ihnen.</p>
 <p class="b2b" style="margin:-6px 0 18px;font-size:.85rem;color:#5f6368">Angebot ausschließlich für Unternehmer (§ 14 BGB), Gewerbetreibende und Freiberufler – kein Verkauf an Verbraucher.</p>
 <div class="knoepfe">
-<a class="knopf voll" href="#loesungen"><svg class="ic" style="width:18px;height:18px;color:#fff" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Lösungen entdecken</a>
-<a class="knopf rand" href="#ablauf"><svg class="ic" style="width:18px;height:18px;color:var(--anthrazit)" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>So funktioniert's</a>
+<a class="knopf voll" href="haendlermanager/">Für Online-Händler</a>
+<a class="knopf rand" href="betriebsmanager/">Für Handwerksbetriebe</a>
 </div>
 </div>
 <div class="geraete">
 <div class="monitor"><img src="bilder/programm-start.png?v=5" alt="Übersicht im MG Betriebsmanager: Kennzahlen, Heute auf den Baustellen, Zu erledigen" width="1250" height="869"></div>
 <div class="telefon"><img src="bilder/handy-heute.jpg?v=4" alt="Handy-Seite „Heute“ für Mitarbeiter mit Stempeln und Baustelle" width="780" height="1191" loading="lazy"></div>
 </div>
-</div>
-</section>
-
-<section class="produkte" id="loesungen">
-<div class="wrap">
-<a class="produkt" href="haendlermanager/">
-<div>
-<span class="etikett">Für Online-Händler</span>
-<h2>MG Händlermanager</h2>
-<p>Verkäufe, Lager, Einkauf und Gewinn im Blick – für eBay, Shopify, Etsy &amp; Co.</p>
-<span class="mehr">Händlermanager entdecken →</span>
-</div>
-<div class="laptop"><img src="bilder/haendlermanager/uebersicht.jpg" alt="Übersicht im MG Händlermanager" width="640" height="786" loading="lazy"></div>
-</a>
-<a class="produkt" href="betriebsmanager/">
-<div>
-<span class="etikett">Für Handwerk &amp; Service</span>
-<h2>MG Betriebsmanager</h2>
-<p>Angebote, Baustellen, Mitarbeiter, Material und Rechnungen in einem Ablauf – für Maler, Dach &amp; Wand, Hausmeister und Entrümpelung.</p>
-<span class="mehr">Betriebsmanager entdecken →</span>
-</div>
-<div class="laptop"><img src="bilder/programm-rechnung.png?v=5" alt="Neue Rechnung im MG Betriebsmanager mit Summen-Karte" width="1213" height="865" loading="lazy"></div>
-</a>
 </div>
 </section>
 
@@ -257,6 +234,30 @@ a.zeile:active,.leiste a:active,.menue a:active{opacity:.65}
 <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.8" y="13" width="4" height="6" rx="1.6"/><rect x="17.2" y="13" width="4" height="6" rx="1.6"/><path d="M19.2 19c0 1.6-1.8 2.5-5.2 2.5"/></svg>Persönliche Hilfe aus der Region</div>
 </div></div>
 </section>
+
+<section class="produkte" id="loesungen">
+<div class="wrap">
+<a class="produkt" href="haendlermanager/">
+<div>
+<span class="etikett">Für Online-Händler</span>
+<h2>MG Händlermanager</h2>
+<p>Verkäufe, Lager, Einkauf und Gewinn im Blick – für eBay, Shopify, Etsy &amp; Co.</p>
+<span class="mehr">Händlermanager ansehen →</span>
+</div>
+<div class="laptop"><img src="bilder/haendlermanager/uebersicht.jpg" alt="Übersicht im MG Händlermanager" width="640" height="786" loading="lazy"></div>
+</a>
+<a class="produkt" href="betriebsmanager/">
+<div>
+<span class="etikett">Für Handwerk &amp; Service</span>
+<h2>MG Betriebsmanager</h2>
+<p>Angebote, Baustellen, Mitarbeiter, Material und Rechnungen in einem Ablauf – für Maler, Dach &amp; Wand, Hausmeister und Entrümpelung.</p>
+<span class="mehr">Betriebsmanager ansehen →</span>
+</div>
+<div class="laptop"><img src="bilder/programm-rechnung.png?v=5" alt="Neue Rechnung im MG Betriebsmanager mit Summen-Karte" width="1213" height="865" loading="lazy"></div>
+</a>
+</div>
+</section>
+
 
 <section class="ablauf" id="ablauf">
 <div class="wrap">
