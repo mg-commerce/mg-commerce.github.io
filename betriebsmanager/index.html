@@ -253,6 +253,27 @@ html,body{overflow-x:clip}
 .schirm{position:absolute;left:0;top:0;width:182px;height:376px;transform-origin:0 0;transform:matrix3d(2.41375,-0.0933724,0,5.72348e-05,0.153097,2.36165,0,-2.82415e-05,0,0,1,0,302.049,227.1,0,1);border-radius:19px;background:#1c1e22;overflow:hidden;color:#fff;font-size:13px}
 .schirm .insel{position:absolute;z-index:3;top:7px;left:50%;transform:translateX(-50%);width:58px;height:17px;border-radius:10px;background:#050506}
 .toast{font-size:clamp(11px,1.25vw,14px)}
+.schirm{background:#f5f5f7!important;color:#1d1d1f!important;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
+.schirm .bs{padding:30px 11px 46px;gap:7px}
+.schirm .kl{font-size:9.5px;color:#6e6e73}
+.schirm .gr{font-size:21px;font-weight:800;letter-spacing:-.4px;margin:-2px 0 2px}
+.schirm .gr2{font-size:16px;font-weight:800;letter-spacing:-.3px;margin:-2px 0 2px}
+.schirm .kt{background:#fff;border-radius:11px;padding:8px 10px;display:flex;flex-direction:column;gap:2px;font-size:10px;color:#1d1d1f;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.schirm .kt b{font-size:12.5px;font-weight:700;display:flex;align-items:center;gap:6px}
+.schirm .lz{color:#6e6e73}
+.schirm .ub{font-size:8px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#6e6e73}
+.schirm .punkt{width:7px;height:7px;border-radius:50%;background:#3f7a3e;display:inline-block}
+.schirm .zwei{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:5px}
+.schirm .pf{background:#fbf1e7;color:#9c3f1c;border-radius:9px;padding:7px 4px;text-align:center;font-weight:700;font-size:10.5px}
+.schirm .pf.voll{margin-top:auto;padding:10px;font-size:12px;background:#9c3f1c;color:#fff}
+.schirm .menge{display:flex;align-items:center;justify-content:space-between;margin-top:5px;background:#f5f5f7;border-radius:8px;padding:4px 6px}
+.schirm .menge span{width:20px;height:20px;border-radius:6px;background:#fbf1e7;color:#9c3f1c;display:flex;align-items:center;justify-content:center;font-weight:700}
+.schirm .foto{display:block;height:40px;border-radius:7px;background:linear-gradient(135deg,#e9e4da,#cfc6b4)}
+.schirm .foto.f2{background:linear-gradient(135deg,#f1ebe0,#b9ab92)}
+.schirm .tabs{position:absolute;left:0;right:0;bottom:0;height:38px;background:#f9f9fb;border-top:1px solid #e3e3e8;display:grid;grid-template-columns:repeat(4,1fr);z-index:2;padding-top:5px}
+.schirm .tabs span{display:flex;flex-direction:column;align-items:center;gap:1px;font-size:7.5px;color:#8e8e93}
+.schirm .tabs svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.schirm .tabs .an{color:#9c3f1c}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MG Betriebsmanager","applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","description":"Handwerkersoftware für Maler, Dach & Wand, Hausmeister und Entrümpelung: Aufmaß, Angebot, E-Rechnung, Zeiterfassung per Handy, Lager mit QR-Etiketten.","offers":{"@type":"Offer","price":"790","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"MG Commerce","address":{"@type":"PostalAddress","streetAddress":"Im Flieder 4","postalCode":"71554","addressLocality":"Weissach im Tal","addressCountry":"DE"},"telephone":"+49 179 5498071"}}</script>
 </head>
@@ -292,15 +313,12 @@ html,body{overflow-x:clip}
 <span><span class="haken"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Persönlich aus der Region</span>
 </div>
 </div>
-<div class="buehne" aria-label="Handy auf der Baustelle: einstempeln, Material per QR buchen, Tagesrapport senden" role="img">
+<div class="buehne" aria-label="Handy auf der Baustelle mit der Mitarbeiter-App: einstempeln, Material per QR buchen, Tagesrapport senden" role="img">
 <img class="buehnebild" src="../bilder/betriebsmanager/held-baustelle.jpg" alt="" width="1100" height="1215">
 <div class="toast t1"><span class="ic" style="background:#e3f2e6"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22a05a" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Eingestempelt · 7:02 Uhr</div>
 <div class="toast t2"><span class="ic" style="background:#FFF1E6"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#EA5F00" stroke-width="2.4" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/></svg></span>3 Rollen auf Baustelle gebucht</div>
 <div class="toast t3"><span class="ic" style="background:#fff4d9"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#b7860b" stroke-width="2.4" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></span>Rapport ist im Büro</div>
-<div class="flaeche" aria-hidden="true"><div class="schirm"><span class="insel"></span>
-<div class="bs"><div class="kl">Mittwoch, 7:02</div><div class="gr">Guten Morgen, Max</div><div class="feld">Heute: Wohnzimmer &amp; Flur<br><span style="color:#5a6474">Beispielweg 5</span></div><span class="chip">Pausen werden automatisch abgezogen</span><div class="btn gruen">Jetzt einstempeln</div></div>
-<div class="bs"><div class="kl">QR-Etikett gescannt</div><div class="gr">Abdeckband 30 mm</div><div class="feld">Baustelle: Wohnzimmer &amp; Flur</div><div class="feld">Aus: Sprinter · Menge: 3 Rollen</div><div class="btn gelb2">Entnahme buchen</div></div>
-<div class="bs"><div class="kl">Tagesrapport</div><div class="gr">7,5 Stunden</div><div class="feld">Decke gestrichen, Raufaser im Wohnzimmer fertig</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:6px"><div class="foto"></div><div class="foto" style="background:linear-gradient(135deg,#f3e5c0,#d9b867)"></div></div><div class="btn gruen">An das Büro senden</div></div>
+<div class="flaeche" aria-hidden="true"><div class="schirm"><span class="insel"></span><div class="bs"><div class="kl">Montag, 30. November</div><div class="gr">Hallo, Tim</div><div class="kt"><b><i class="punkt"></i>Eingestempelt</b><span class="lz">seit 07:02 Uhr</span></div><div class="kt"><span class="ub">Deine Baustelle heute</span><b>Familie Weber</b><span class="lz">Sonnenweg 18, Beispielheim</span><span>Fassade grundieren &amp; streichen</span><div class="zwei"><span class="pf">Route</span><span class="pf">Anrufen</span></div></div></div><div class="bs"><div class="kl">Material &amp; Lager · Entnahme</div><div class="gr2">QR-Etikett gescannt</div><div class="kt"><span class="ub">MAT-001</span><b>Abdeckband 30 mm</b><span class="lz">Aus: Sprinter</span></div><div class="kt"><span class="ub">Auf Baustelle</span><b>Familie Weber</b><div class="menge"><span>−</span><b>3 Rollen</b><span>+</span></div></div><div class="pf voll">Entnahme buchen</div></div><div class="bs"><div class="kl">Familie Weber</div><div class="gr2">Tagesrapport</div><div class="kt"><span class="ub">Arbeitszeit</span><b>7,5 Stunden</b></div><div class="kt"><span class="ub">Was wurde gemacht?</span><span>Fassade grundiert, Nordseite gestrichen</span><div class="zwei"><i class="foto"></i><i class="foto f2"></i></div></div><div class="pf voll">An das Büro senden</div></div><div class="tabs"><span class="an"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Heute</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>Zeiten</span><span><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Urlaub</span><span><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/></svg>Mehr</span></div></div></div>
 </div></div>
 </div>
 </div>
