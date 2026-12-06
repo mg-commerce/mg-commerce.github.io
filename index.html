@@ -184,6 +184,13 @@ a.zeile:active,.leiste a:active,.menue a:active{opacity:.65}
 @keyframes aufklappen{from{opacity:0;transform:translateY(-6px) scale(.98)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.loesungen[open] .menue{animation:none}}
 .held h1{letter-spacing:-.025em}
+
+/* Kopfbild */
+.heldbild img{display:block;width:100%;height:auto}
+.held{background:#f8f8fa}
+.held::before{display:none}
+@media (min-width:961px){.held .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}.heldbild{margin:0 -60px 0 -20px}}
+
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://mgcommerce-online.de/#firma", "name": "MG Commerce", "url": "https://mgcommerce-online.de/", "logo": "https://mgcommerce-online.de/bilder/marke/mg-symbol-512.png", "founder": {"@type": "Person", "name": "Manuela Geisler"}, "telephone": "+49 179 5498071", "email": "info@mgcommerce-online.de", "address": {"@type": "PostalAddress", "streetAddress": "Im Flieder 4", "postalCode": "71554", "addressLocality": "Weissach im Tal", "addressRegion": "Baden-Württemberg", "addressCountry": "DE"}, "areaServed": ["Weissach im Tal", "Backnang", "Rems-Murr-Kreis", "Stuttgart", "Deutschland"]}, {"@type": "WebSite", "@id": "https://mgcommerce-online.de/#website", "url": "https://mgcommerce-online.de/", "name": "MG Commerce", "inLanguage": "de-DE", "publisher": {"@id": "https://mgcommerce-online.de/#firma"}}]}</script>
 </head>
@@ -220,10 +227,7 @@ a.zeile:active,.leiste a:active,.menue a:active{opacity:.65}
 <a class="knopf rand" href="betriebsmanager/">Für Handwerksbetriebe</a>
 </div>
 </div>
-<div class="geraete">
-<div class="monitor"><img src="bilder/programm-start.png?v=5" alt="Übersicht im MG Betriebsmanager: Kennzahlen, Heute auf den Baustellen, Zu erledigen" width="1250" height="869"></div>
-<div class="telefon"><img src="bilder/handy-heute.jpg?v=4" alt="Handy-Seite „Heute“ für Mitarbeiter mit Stempeln und Baustelle" width="780" height="1191" loading="lazy"></div>
-</div>
+<div class="heldbild"><img src="bilder/hero-mgcommerce-mobil.jpg" alt="MG Betriebsmanager auf dem Laptop und die Handy-Ansicht für Mitarbeiter" width="1100" height="581"></div>
 </div>
 </section>
 
