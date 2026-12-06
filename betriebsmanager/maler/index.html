@@ -441,5 +441,6 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')zu(true);});
 window.addEventListener('popstate',function(){zu(false);});})();
 </script>
 <script>/* E-Mail-Adressen erst im Browser zusammensetzen (Schutz vor Adress-Sammlern) */document.querySelectorAll("[data-mail]").forEach(function(a){a.href="mailto:"+a.dataset.mail+"\x40mgcommerce-online.de"+(a.dataset.q||"")});document.querySelectorAll("[data-adr]").forEach(function(e){e.textContent=e.dataset.adr+"\x40mgcommerce-online.de"});</script>
+<script src="/leuchtkasten.js" defer></script>
 </body>
 </html>
