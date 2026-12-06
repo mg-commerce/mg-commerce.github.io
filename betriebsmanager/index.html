@@ -38,15 +38,17 @@ section{padding:80px 0;scroll-margin-top:70px}
 .produktname{font-weight:700;color:var(--navy);text-decoration:none;border-left:1px solid var(--linie);padding-left:14px;margin-right:auto;white-space:nowrap}.marke img{display:block;height:26px;width:auto}
 .marke{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy);text-decoration:none;font-size:1.05rem}
 .marke span.icon{width:34px;height:34px;border-radius:9px;background:var(--navy);display:flex;align-items:center;justify-content:center}
-.nav{display:flex;gap:22px;align-items:center}
+.nav{display:flex;gap:18px;align-items:center}
 .nav a{color:var(--text);text-decoration:none;font-size:.95rem}
 .nav a:hover{color:var(--blau)}
 .knopf{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:1rem}
 .knopf.gelb{background:var(--gelb);color:#fff;font-size:1.1rem}
 .knopf.gelb:hover{background:#D95400;color:#fff}
 .knopf.rand{border:1.5px solid var(--navy);color:var(--navy);background:transparent}
-.knopf.klein{min-height:40px;padding:8px 16px;font-size:.92rem}
+.knopf.klein{min-height:40px;padding:8px 16px;font-size:.92rem;white-space:nowrap}
 @media (max-width:860px){.nav a:not(.knopf){display:none}}
+@media (min-width:861px) and (max-width:1180px){.nav{gap:13px}.nav a{font-size:.88rem}.nav a[href="#video"],.nav a[href="#hilfe"]{display:none}}
+@media (min-width:861px) and (max-width:980px){.nav a[href="#buerozeit"],.nav a[href="#fragen"]{display:none}}
 .held{padding:72px 0 64px}
 .held .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
 @media (max-width:860px){.held .wrap{grid-template-columns:1fr}}
@@ -240,6 +242,9 @@ h1{letter-spacing:-.02em}
 .downloadkarte{margin-top:30px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
 .downloadkarte p{margin:4px 0 0;color:var(--leise)}
 @media (max-width:700px){.warnschritte{grid-template-columns:1fr}}
+
+html,body{overflow-x:clip}
+@media (max-width:400px){.produktname{font-size:.9rem;padding-left:10px}.kopf .marke img{height:22px;width:auto}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MG Betriebsmanager","applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","description":"Handwerkersoftware für Maler, Dach & Wand, Hausmeister und Entrümpelung: Aufmaß, Angebot, E-Rechnung, Zeiterfassung per Handy, Lager mit QR-Etiketten.","offers":{"@type":"Offer","price":"790","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"MG Commerce","address":{"@type":"PostalAddress","streetAddress":"Im Flieder 4","postalCode":"71554","addressLocality":"Weissach im Tal","addressCountry":"DE"},"telephone":"+49 179 5498071"}}</script>
 </head>

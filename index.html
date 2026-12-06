@@ -61,7 +61,7 @@ section{scroll-margin-top:72px}
 .held{position:relative;overflow:hidden;padding:64px 0 72px;background:linear-gradient(180deg,#fff 0%,#fff8f2 100%)}
 .held::before{content:"";position:absolute;right:-180px;top:-120px;width:760px;height:760px;background:linear-gradient(135deg,rgba(255,108,0,.16),rgba(255,108,0,0) 60%);transform:rotate(18deg);border-radius:80px}
 .held .wrap{position:relative;display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
-.held h1{font-size:clamp(2.3rem,4.6vw,3.6rem);font-weight:800}
+.held h1{font-size:clamp(2.1rem,3.8vw,3.1rem);font-weight:800}
 .held h1 em{font-style:normal;color:var(--orange)}
 .held .lead{font-size:1.2rem;color:#3c4043;margin:22px 0 30px;max-width:540px}
 .knoepfe{display:flex;flex-wrap:wrap;gap:14px}
@@ -191,6 +191,8 @@ a.zeile:active,.leiste a:active,.menue a:active{opacity:.65}
 .held::before{display:none}
 @media (min-width:961px){.held .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}.heldbild{margin:0 -60px 0 -20px}}
 
+
+html,body{overflow-x:clip}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://mgcommerce-online.de/#firma", "name": "MG Commerce", "url": "https://mgcommerce-online.de/", "logo": "https://mgcommerce-online.de/bilder/marke/mg-symbol-512.png", "founder": {"@type": "Person", "name": "Manuela Geisler"}, "telephone": "+49 179 5498071", "email": "info@mgcommerce-online.de", "address": {"@type": "PostalAddress", "streetAddress": "Im Flieder 4", "postalCode": "71554", "addressLocality": "Weissach im Tal", "addressRegion": "Baden-Württemberg", "addressCountry": "DE"}, "areaServed": ["Weissach im Tal", "Backnang", "Rems-Murr-Kreis", "Stuttgart", "Deutschland"]}, {"@type": "WebSite", "@id": "https://mgcommerce-online.de/#website", "url": "https://mgcommerce-online.de/", "name": "MG Commerce", "inLanguage": "de-DE", "publisher": {"@id": "https://mgcommerce-online.de/#firma"}}]}</script>
 </head>
@@ -219,13 +221,13 @@ a.zeile:active,.leiste a:active,.menue a:active{opacity:.65}
 <section class="held" id="start">
 <div class="wrap">
 <div>
-<h1>Software für Ihren Betrieb –<br>einmal <em>kaufen</em>, kein Abo.</h1>
+<h1>Software für Ihren Betrieb – einmal <em>kaufen</em>, kein Abo.</h1>
 <p class="lead">Für Online-Händler und Handwerksbetriebe: Büro, Zahlen, Aufträge und Alltag an einem Ort – lokal auf Ihrem Windows-PC. Ihre Daten bleiben bei Ihnen.</p>
-<p class="b2b" style="margin:-6px 0 18px;font-size:.85rem;color:#5f6368">Angebot ausschließlich für Unternehmer (§ 14 BGB), Gewerbetreibende und Freiberufler – kein Verkauf an Verbraucher.</p>
 <div class="knoepfe">
 <a class="knopf voll" href="haendlermanager/">Für Online-Händler</a>
 <a class="knopf rand" href="betriebsmanager/">Für Handwerksbetriebe</a>
 </div>
+<p class="b2b" style="margin:16px 0 0;font-size:.8rem;color:#5f6368;max-width:520px">Angebot ausschließlich für Unternehmer (§ 14 BGB), Gewerbetreibende und Freiberufler – kein Verkauf an Verbraucher.</p>
 </div>
 <div class="heldbild"><img src="bilder/hero-mgcommerce-mobil.jpg" alt="MG Betriebsmanager auf dem Laptop und die Handy-Ansicht für Mitarbeiter" width="1100" height="581"></div>
 </div>
