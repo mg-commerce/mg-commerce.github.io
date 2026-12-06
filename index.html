@@ -105,7 +105,13 @@ section{scroll-margin-top:72px}
 .drei h3{font-size:1.15rem;margin-bottom:6px}.drei p{color:var(--leise);font-size:.98rem}
 /* Über uns */
 .ueber{background:var(--grau);padding:72px 0}
-.ueber .wrap{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.ueber .wrap{display:block}
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:32px;max-width:900px}
+.mensch{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--linie,#e7e7ea);border-radius:18px;padding:18px}
+.mensch img{width:104px;height:104px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.mensch b{display:block;font-size:1.08rem;color:#202124}.mensch .rolle{display:block;color:var(--orange);font-weight:600;font-size:.9rem;margin-top:2px}
+.ueber .mensch p{margin-top:6px;font-size:.95rem}
+@media (max-width:760px){.team{grid-template-columns:1fr}.mensch img{width:84px;height:84px}}
 .siegel{width:150px;height:150px;border-radius:36px;background:var(--orange);display:flex;align-items:center;justify-content:center;box-shadow:0 18px 40px rgba(255,108,0,.25)}
 .siegel img{width:100%;height:100%}
 .ueber h2{font-size:clamp(1.7rem,3vw,2.2rem)}
@@ -316,7 +322,6 @@ html,body{overflow-x:clip}
 
 <section class="ueber" id="ueber-uns">
 <div class="wrap">
-<div class="siegel"><img src="bilder/marke/mg-symbol.svg" alt="" width="150" height="150"></div>
 <div>
 <h2>Über uns</h2>
 <p>MG Commerce ist ein kleines Software-Haus aus Weissach im Tal im Rems-Murr-Kreis. Wir bauen Programme für Betriebe, die keine Lust auf Abo-Fallen und Cloud-Zwang haben: Sie kaufen einmal, das Programm läuft auf Ihrem eigenen PC, und Ihre Daten bleiben in Ihrem Betrieb.</p>
@@ -326,6 +331,10 @@ html,body{overflow-x:clip}
 <li>Sicherheits- und Gesetzes-Updates inklusive</li>
 <li>Vor jedem Update werden Ihre Daten automatisch gesichert</li>
 </ul>
+<div class="team">
+<div class="mensch"><img src="bilder/team/manuela-geisler.jpg" alt="Manuela Geisler" width="400" height="400" loading="lazy"><div><b>Manuela Geisler</b><span class="rolle">Inhaberin</span><p>Führt selbst den Online-Handel <a href="https://helmfuchs.de/" target="_blank" rel="noopener" style="color:var(--orange);font-weight:600">helmfuchs.de</a> und weiß, wie viel Zeit Belege, Gebühren und Steuer kosten. Daraus entstand der Händlermanager.</p></div></div>
+<div class="mensch"><img src="bilder/team/dirk.jpg" alt="Dirk S., Lackierermeister" width="400" height="400" loading="lazy"><div><b>Dirk S.</b><span class="rolle">Maler &amp; Lackierer, Lackierermeister, Messtechniker</span><p>Hat den Betriebsmanager federführend entwickelt – zusammen mit Malergeselle Maurice aus der Praxis.</p></div></div>
+</div>
 </div>
 </div>
 </section>
