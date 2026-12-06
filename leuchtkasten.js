@@ -31,6 +31,7 @@
 
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
+    if (e.defaultPrevented) return;
     if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
     if (!/\.(jpe?g|png|webp|gif)(\?|#|$)/i.test(a.getAttribute('href'))) return;
     e.preventDefault();
