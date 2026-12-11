@@ -441,6 +441,7 @@ html,body{overflow-x:clip}
 <div class="karte"><div class="jahr">ab 2028</div><p>Die Pflicht gilt für <b>alle</b> Betriebe bei Rechnungen an Firmenkunden – auch Hausverwaltungen und Bauträger.</p></div>
 </div>
 <p class="quelle">Rechnungen an Privatkunden sind nicht betroffen, ebenso Kleinunternehmer und Kleinbetragsrechnungen bis 250 €. Stand 11/2026, Quellen: <a href="https://www.zdh.de/ueber-uns/fachbereich-steuern-und-finanzen/elektronische-rechnung/">ZDH</a>, <a href="https://www.ihk.de/stuttgart/fuer-unternehmen/recht-und-steuern/steuerrecht/steuermeldungen/e-rechnung-5864496">IHK Region Stuttgart</a>. Keine Steuerberatung – fragen Sie im Zweifel Ihren Steuerberater.</p>
+<p style="text-align:center;margin-top:16px"><a href="../ratgeber/e-rechnung-handwerk/" style="font-weight:700">Alles zur E-Rechnung im Handwerk: Fristen, Ausnahmen, Checkliste →</a></p>
 </div>
 </section>
 
@@ -468,11 +469,11 @@ html,body{overflow-x:clip}
 <label class="m-check"><input type="checkbox" id="m-pflege" checked> mit Software-Pflege &amp; Support (19 € pro Monat ab dem 2. Jahr)</label>
 </div>
 <div class="ergebnis" aria-live="polite">
-<div class="m-balken"><span>Typische Mietsoftware</span><strong id="me-miete">6.478 €</strong></div>
+<div class="m-balken"><span>Typische Mietsoftware</span><strong id="me-miete">6.480 €</strong></div>
 <div class="m-bar"><i id="mb-miete" style="width:100%"></i></div>
 <div class="m-balken"><span>MG Betriebsmanager Komplett</span><strong id="me-mg">1.546 €</strong></div>
 <div class="m-bar mg"><i id="mb-mg" style="width:24%"></i></div>
-<div class="gross"><span>Sie sparen</span><strong id="me-spar">4.932 €</strong></div>
+<div class="gross"><span>Sie sparen</span><strong id="me-spar">4.934 €</strong></div>
 <div><span>Der Kauf hat sich gegenüber Miete bezahlt nach</span><strong id="me-amort">7 Monaten</strong></div>
 <p class="quelle" style="margin:6px 0 0">Mietsoftware: Beispielrechnung mit 60 € je Büro-Arbeitsplatz und 30 € je Mitarbeiter-Zugang pro Monat – so liegen typische Listenpreise bekannter Handwerker-Programme (Stand 11/2026), oft zuzüglich Einrichtung. MG Betriebsmanager: Komplettpaket 1.090 € (Einführungspreis), 12 Monate Software-Pflege &amp; Support inklusive. Gemäß § 19 UStG ohne Umsatzsteuer.</p>
 </div>
@@ -617,7 +618,7 @@ html,body{overflow-x:clip}
 </section>
 
 </main>
-<footer><a href="../">MG Commerce</a> · Weissach im Tal · <a href="../haendlermanager/">MG Händlermanager</a> · <a href="../agb.html">AGB &amp; Lizenzbedingungen</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></footer>
+<footer><a href="../">MG Commerce</a> · Weissach im Tal · <a href="../haendlermanager/">MG Händlermanager</a> · <a href="../ratgeber/">Ratgeber</a> · <a href="../agb.html">AGB &amp; Lizenzbedingungen</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></footer>
 <nav class="leiste" aria-label="Schnellkontakt"><a class="anruf" href="tel:+491795498071">Anrufen</a><a class="vorf" href="#demoform">Demo anfragen</a></nav>
 <script>
 (function(){var k=document.querySelector('.kopf'),b=document.querySelector('.menuknopf');if(!k||!b)return;
@@ -677,6 +678,7 @@ window.addEventListener('popstate',function(){zu(false);});})();
 </script>
 <script>/* E-Mail-Adressen erst im Browser zusammensetzen (Schutz vor Adress-Sammlern) */document.querySelectorAll("[data-mail]").forEach(function(a){a.href="mailto:"+a.dataset.mail+"\x40mgcommerce-online.de"+(a.dataset.q||"")});document.querySelectorAll("[data-adr]").forEach(function(e){e.textContent=e.dataset.adr+"\x40mgcommerce-online.de"});</script>
 <script>(function(){var b=document.querySelector(".buehne");if(!b||!b.querySelector(".flaeche"))return;function f(){b.style.setProperty("--s",b.clientWidth/1100)}f();b.classList.add("js-buehne");if(window.ResizeObserver)new ResizeObserver(f).observe(b);else addEventListener("resize",f)})();</script>
+<script>(function(){function o(){var h=location.hash.slice(1);if(!h)return;var e=document.getElementById(h);var d=e&&e.closest("details");if(d&&!d.open){d.open=true;setTimeout(function(){e.scrollIntoView()},50)}}o();addEventListener("hashchange",o)})();</script>
 <script src="/leuchtkasten.js" defer></script>
 </body>
 </html>

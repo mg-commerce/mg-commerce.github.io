@@ -19,6 +19,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mgcommerce-online.de/ratgeber/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mgcommerce-online.de/ratgeber/e-rechnung-handwerk/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mgcommerce-online.de/ratgeber/kaufen-oder-mieten/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mgcommerce-online.de/betriebsmanager/dach-wand/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
