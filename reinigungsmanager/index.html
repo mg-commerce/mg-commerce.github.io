@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ENTWURF: erst nach Freigabe durch die Inhaberin (Preise, Setup-Download) indexieren lassen -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://mgcommerce-online.de/reinigungsmanager/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<title>Software für Reinigungsfirmen ohne Abo – MG Reinigungsmanager</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MG Commerce">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://mgcommerce-online.de/reinigungsmanager/">
+<meta property="og:title" content="Software für Reinigungsfirmen ohne Abo – MG Reinigungsmanager">
+<meta property="og:description" content="Software für Gebäudereinigung und Unterhaltsreinigung: Objekte, Reinigungspläne, Einsatzplanung, Handy-App mit Leistungsnachweis, Angebote und Rechnungen. Einmal kaufen, Daten auf Ihrem PC.">
+<meta name="description" content="Software für Gebäudereinigung und Unterhaltsreinigung: Objekte, Reinigungspläne, Einsatzplanung, Handy-App mit Leistungsnachweis, Angebote und Rechnungen. Einmal kaufen, Daten auf Ihrem PC.">
+<style>
+:root{--navy:#202124;--blau:#C2410C;--gelb:#EA5F00;--orange:#FF6C00;--grund:#ffffff;--karte:#ffffff;--linie:#e7e7ea;--text:#202124;--leise:#5f6368;--hell:#FFF1E6;--gruen:#1f7a3d;--gruenhell:#e3f2e6;--rot:#b42318}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--text);background:var(--grund);font-size:17px;line-height:1.6}
+a{color:var(--blau)}a:hover{color:#9A3412}
+h1,h2,h3{color:var(--navy);line-height:1.15;margin:0}
+h1{font-size:clamp(2.2rem,5vw,3.3rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,3.4vw,2.3rem);letter-spacing:-.01em}
+h3{font-size:1.12rem}
+p{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:76px 0;scroll-margin-top:70px}
+.kopf{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linie)}
+.kopf .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.produktname{font-weight:700;color:var(--navy);text-decoration:none;border-left:1px solid var(--linie);padding-left:14px;margin-right:auto;white-space:nowrap}.marke img{display:block;height:26px;width:auto}
+.marke{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy);text-decoration:none;font-size:1.05rem}
+.marke .icon{width:34px;height:34px;border-radius:9px;background:var(--navy);display:flex;align-items:center;justify-content:center}
+.nav{display:flex;gap:22px;align-items:center}
+.nav a{color:var(--text);text-decoration:none;font-size:.95rem}
+.nav a:hover{color:var(--blau)}
+.knopf{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:1rem}
+.knopf.gelb{background:var(--gelb);color:#fff;font-size:1.1rem}
+.knopf.gelb:hover{background:#D95400;color:#fff}
+.knopf.rand{border:1.5px solid var(--navy);color:var(--navy);background:transparent}
+.knopf.klein{min-height:40px;padding:8px 16px;font-size:.92rem}
+@media (max-width:860px){.nav a:not(.knopf){display:none}}
+.marke,.knopf{white-space:nowrap}
+@media (max-width:420px){.marke{font-size:.95rem}.kopf .knopf.klein{padding:8px 12px;font-size:.85rem}}
+@media (max-width:560px){.kopf .nav{display:none}}
+.held{padding:64px 0 60px}
+.held .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+@media (max-width:900px){.held .wrap{grid-template-columns:1fr}}
+.eyebrow{display:inline-block;background:var(--hell);color:var(--blau);font-weight:600;font-size:.9rem;padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.held p.lead{font-size:1.18rem;color:var(--leise);margin:18px 0 28px;max-width:560px}
+.knoepfe{display:flex;flex-wrap:wrap;gap:12px}
+.vertrauen{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:24px;color:var(--leise);font-size:.95rem}
+.vertrauen span{display:flex;align-items:center;gap:8px}
+.haken{width:20px;height:20px;border-radius:50%;background:var(--gruenhell);display:inline-flex;align-items:center;justify-content:center;flex:0 0 20px}
+.klein-hinweis{font-size:.85rem;color:var(--leise);margin-top:10px}
+.warnhilfe{margin-top:22px;background:var(--hell);border:1px solid #f6d3b8;border-radius:16px;padding:22px 24px}
+.warnhilfe h3{margin:0 0 6px;font-size:1.1rem}.warnhilfe>p{margin:0;color:var(--leise)}
+.warnschritte{list-style:none;counter-reset:s;margin:16px 0 4px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.warnschritte li{counter-increment:s;background:#fff;border:1px solid var(--linie);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;position:relative}
+.warnschritte li:before{content:counter(s);position:absolute;top:-10px;left:-10px;width:28px;height:28px;border-radius:50%;background:var(--orange);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.warnschritte img{width:100%;max-width:340px;height:auto;border:1px solid var(--linie);border-radius:8px;align-self:center}
+.warnschritte .ohnebild{font-size:2rem;text-align:center}
+@media (max-width:700px){.warnschritte{grid-template-columns:1fr}}
+/* Programm-Skizze (keine echte Bildschirmaufnahme) */
+.skizze{background:#f3f5f9;border:1px solid var(--linie);border-radius:18px;padding:16px;box-shadow:0 12px 40px rgba(32,33,36,.10)}
+.skizze .leiste{display:flex;gap:6px;margin-bottom:12px}.skizze .leiste i{width:10px;height:10px;border-radius:50%;background:#d5d9e1;display:block}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.kpi{background:#fff;border-radius:12px;padding:10px 12px;border:1px solid #e8ebf1}
+.kpi small{display:block;color:var(--leise);font-size:.72rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpi b{display:block;font-size:1.15rem;color:var(--navy)}
+.kpi em{font-style:normal;font-size:.7rem;color:var(--gruen);white-space:nowrap}
+.fin{background:#fff;border-radius:12px;padding:12px 14px;border:1px solid #e8ebf1;margin-top:8px}
+.fin .k{font-weight:700;font-size:.85rem;color:var(--navy);margin-bottom:6px}
+.fin .reihe{display:grid;grid-template-columns:auto auto auto auto auto 1fr;align-items:center;gap:8px}
+.fin .z small{display:block;color:var(--leise);font-size:.7rem}.fin .z b{font-size:.98rem;color:var(--navy);white-space:nowrap}
+.fin .op{color:#9aa3b2;font-size:1.2rem}
+.fin .gewinn b{background:var(--gruenhell);color:var(--gruen);padding:1px 8px;border-radius:8px}
+.fin .steuer{justify-self:end;border-left:1px solid #e8ebf1;padding-left:12px;font-size:.72rem;color:var(--leise);min-width:128px}
+.fin .steuer div{display:flex;justify-content:space-between;gap:10px}.fin .steuer b{color:var(--navy)}
+.zeilen{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.zeile{background:#fff;border-radius:12px;padding:10px 12px;border:1px solid #e8ebf1;font-size:.75rem}
+.zeile .t{font-weight:700;color:var(--navy);font-size:.8rem;margin-bottom:4px}
+.zeile div{display:flex;justify-content:space-between;gap:8px;color:var(--leise);padding:2px 0}
+.punkt{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.skizze-hinweis{text-align:center;color:var(--leise);font-size:.8rem;margin-top:8px}
+@media (max-width:620px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.zeilen{grid-template-columns:1fr}.fin .reihe{grid-template-columns:auto auto auto auto auto}.fin .steuer{grid-column:1/-1;justify-self:stretch;border-left:0;padding-left:0;border-top:1px solid #e8ebf1;padding-top:6px}}
+.titel{max-width:700px;margin-bottom:38px}
+.titel p{color:var(--leise);margin-top:12px;font-size:1.08rem}
+.raster{display:grid;gap:20px}
+.r3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.r2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.r4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.r3,.r2,.r4{grid-template-columns:1fr}}
+.karte{background:var(--karte);border:1px solid var(--linie);border-radius:16px;padding:24px}
+.karte p{color:var(--leise);margin-top:8px}
+.karte ul{margin:10px 0 0;padding-left:18px;color:var(--leise)}
+.symbol{width:44px;height:44px;border-radius:12px;background:var(--hell);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.hell{background:#fff;border-top:1px solid var(--linie);border-bottom:1px solid var(--linie)}
+.band{background:var(--navy);color:#fff}
+.band h2{color:#fff}.band p{color:#cdd6e6}
+.band .karte{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+.band .karte h3{color:#fff}.band .karte p{color:#cdd6e6}
+.schritt{display:flex;gap:16px;align-items:flex-start}
+.nr{flex:0 0 40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.preis{display:flex;flex-direction:column}
+.preis .betrag{font-size:2.3rem;font-weight:800;color:var(--navy);margin:8px 0 2px}
+.preis .betrag small{font-size:1rem;font-weight:600;color:var(--leise)}
+.preis ul{flex:1}
+.preis.beliebt{border:2px solid var(--gelb);position:relative}
+.preis.beliebt:before{content:"Beliebt";position:absolute;top:-13px;left:20px;background:var(--gelb);color:var(--navy);font-weight:700;font-size:.8rem;padding:3px 10px;border-radius:999px}
+.zusatz{margin-top:22px;color:var(--leise);font-size:.95rem}
+.zusatz b{color:var(--text)}
+details{background:#fff;border:1px solid var(--linie);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700;color:var(--navy)}
+details p{color:var(--leise);margin-top:10px}
+.kontakt .karte{display:flex;flex-direction:column;gap:6px}
+footer{padding:34px 0 90px;text-align:center;color:var(--leise);font-size:.92rem;border-top:1px solid var(--linie)}
+.leiste-mobil{display:none}
+@media (max-width:860px){.leiste-mobil{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--linie);padding:10px 12px;gap:10px}
+.leiste-mobil a{flex:1;text-align:center;padding:12px;border-radius:12px;font-weight:700;text-decoration:none}
+.leiste-mobil .anruf{border:1.5px solid var(--navy);color:var(--navy)}.leiste-mobil .laden{background:var(--gelb);color:var(--navy)}}
+/* Rückmeldung beim Antippen (Apple-Stil): sofort beim Drücken, nicht erst beim Loslassen */
+.knopf,.produkt,a.zeile,.leiste a,.nav a,.menue a,summary{-webkit-tap-highlight-color:transparent}
+.knopf{transition:transform 100ms ease-out,background-color 120ms ease-out,box-shadow 120ms ease-out}
+.knopf:active{transform:scale(.97)}
+a.zeile,.leiste a,.menue a{transition:opacity 100ms ease-out}
+a.zeile:active,.leiste a:active,.menue a:active{opacity:.65}
+.galerie{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:30px}
+.galerie figure{margin:0}.galerie .gross{grid-column:1/-1}
+.galerie img{width:100%;height:auto;border:1px solid var(--linie);border-radius:12px;display:block;box-shadow:0 6px 20px rgba(32,33,36,.07)}
+.galerie figcaption{font-weight:600;margin-bottom:10px;color:var(--navy);font-size:.95rem}
+@media (max-width:860px){.galerie{grid-template-columns:1fr}}
+.galerie a:active img,.bild a:active img{transform:scale(.99)}
+:focus-visible{outline:3px solid rgba(255,108,0,.55);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+.knopf,.produkt,a.zeile,.leiste a,.menue a{transition:none!important}
+.knopf:active,.produkt:active,.produkt:hover{transform:none!important}}
+h1{letter-spacing:-.02em}
+.heldbild img{display:block;width:100%;height:auto}
+@media (min-width:961px){.heldbild{margin-right:-50px}}
+
+html,body{overflow-x:clip}
+</style>
+<style>
+.handy{max-width:300px;margin:0 auto;background:#fff;border:10px solid #202124;border-radius:34px;padding:16px 14px;box-shadow:0 12px 40px rgba(32,33,36,.15);font-size:.85rem}
+.handy .k{font-weight:700;color:var(--navy);margin-bottom:6px}
+.handy .e{border:1px solid #e8ebf1;border-radius:12px;padding:10px;margin-top:8px}
+.handy .e small{color:var(--leise);display:block}
+.handy .h{display:flex;gap:8px;align-items:center;padding:3px 0}
+.handy .h i{width:16px;height:16px;border-radius:4px;border:1.5px solid #9aa3b2;display:inline-block;flex:0 0 16px}
+.handy .h.ok i{background:var(--gruen);border-color:var(--gruen)}
+.handy .stempel{margin-top:10px;background:var(--gelb);color:#fff;text-align:center;border-radius:10px;padding:9px;font-weight:700}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MG Reinigungsmanager", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11", "description": "Büro-Software für Reinigungsfirmen: Kunden, Objekte, Reinigungspläne, Einsatzplanung, Handy-App mit Zeiterfassung und Leistungsnachweis, Angebote, Rechnungen und Auswertungen.", "url": "https://mgcommerce-online.de/reinigungsmanager/", "publisher": {"@type": "Organization", "name": "MG Commerce", "url": "https://mgcommerce-online.de/"}}</script>
+</head>
+<body>
+
+<header class="kopf">
+<div class="wrap">
+<a class="marke" href="../" aria-label="MG Commerce – Startseite"><img src="../bilder/marke/mg-commerce-logo.svg" alt="MG Commerce" height="26"></a><a class="produktname" href="#start">Reinigungsmanager</a>
+<nav class="nav" aria-label="Hauptmenü">
+<a href="#funktionen">Funktionen</a>
+<a href="#handy">Handy-App</a>
+<a href="#preise">Preise</a>
+<a href="#fragen">Fragen</a>
+<a class="knopf gelb klein" href="#testen">Kostenlos testen</a>
+</nav>
+</div>
+</header>
+
+<main id="start">
+
+<section class="held">
+<div class="wrap">
+<div>
+<span class="eyebrow">Für Gebäudereinigung, Unterhalts- und Büroreinigung</span>
+<h1>Das Büro für Ihre Reinigungsfirma.</h1>
+<p class="lead">Objekte und Reinigungspläne anlegen, Einsätze planen, Ihr Team arbeitet am Handy – und Sie sehen, welches Objekt sich wirklich lohnt.</p>
+<div class="knoepfe">
+<a class="knopf gelb" href="#testen">28 Tage kostenlos testen</a>
+<a class="knopf rand" href="#funktionen">Was kann das Programm?</a>
+</div>
+<div class="vertrauen">
+<span><span class="haken"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Einmal kaufen, kein Pflicht-Abo</span>
+<span><span class="haken"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Daten bleiben auf Ihrem PC</span>
+<span><span class="haken"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Persönliche Hilfe aus dem Rems-Murr-Kreis</span>
+</div>
+</div>
+<div>
+<div class="skizze" aria-hidden="true">
+<div class="leiste"><i></i><i></i><i></i></div>
+<div class="kpis">
+<div class="kpi"><small>Einsätze heute</small><b>12</b><em>7 erledigt · 3 laufen</em></div>
+<div class="kpi"><small>Gerade im Einsatz</small><b>4</b><em>eingestempelt</em></div>
+<div class="kpi"><small>Offene Mängel</small><b>1</b><em>Qualität</em></div>
+<div class="kpi"><small>Offene Rechnungen</small><b>3.480 €</b><em>5 Rechnungen</em></div>
+</div>
+<div class="zeilen">
+<div class="zeile"><div class="t">Heute</div>
+<div><span><span class="punkt" style="background:#1f7a3d"></span>06:00 Praxis Sonnenhof</span><span>erledigt</span></div>
+<div><span><span class="punkt" style="background:#EA5F00"></span>08:30 Büro Am Markt</span><span>läuft</span></div>
+<div><span><span class="punkt" style="background:#9aa3b2"></span>17:30 Treppenhaus Lindenweg</span><span>geplant</span></div></div>
+<div class="zeile"><div class="t">Was bleibt übrig? (Monat)</div>
+<div><span>Umsatz</span><b>18.940 €</b></div>
+<div><span>Lohnkosten direkt</span><span>11.210 €</span></div>
+<div><span>Deckungsbeitrag</span><b style="color:#1f7a3d">6.420 €</b></div></div>
+</div>
+</div>
+<p class="skizze-hinweis">Skizze mit Beispielwerten – keine echte Bildschirmaufnahme</p>
+</div>
+</div>
+</section>
+
+<section class="hell" id="funktionen">
+<div class="wrap">
+<div class="titel">
+<h2>Vom Objekt bis zur Rechnung – an einem Ort.</h2>
+<p>Statt Excel-Plänen, Stundenzetteln und WhatsApp-Gruppen: ein Programm, das Ihre Objekte, Ihr Team und Ihre Zahlen zusammenführt.</p>
+</div>
+<div class="raster r3">
+<div class="karte"><h3>Kunden, Objekte &amp; Schlüssel</h3>
+<p>Je Objekt Adresse, Zugang, Räume mit Fläche und eine Schlüsselliste mit Ausgabe und Rückgabe. Ein QR-Aushang im Objekt öffnet am Handy direkt den richtigen Plan.</p></div>
+<div class="karte"><h3>Reinigungspläne mit Bereichen</h3>
+<p>Treppenhaus, Büro, WC, Küche: je Bereich die Tätigkeiten mit Rhythmus (täglich, wöchentlich, monatlich). Aus dem Plan wird mit einem Klick das Leistungsverzeichnis fürs Angebot.</p></div>
+<div class="karte"><h3>Angebote richtig kalkulieren</h3>
+<p>Fläche, Leistungswert und Stundenverrechnungssatz ergeben Zeit und Preis – mit Lohnuntergrenze, Fahrt und Material. Sie sehen vor dem Versand, ob die Marge stimmt.</p></div>
+<div class="karte"><h3>Einsatzplanung mit Vertretung</h3>
+<p>Wiederkehrende Aufträge plant das Programm selbst ein, auch über Feiertage. Fällt jemand aus, schlägt es passende Vertretungen vor – ohne Doppelbuchungen.</p></div>
+<div class="karte"><h3>Rechnungen &amp; E-Rechnung</h3>
+<p>Monatsrechnung aus den erledigten Einsätzen mit Ihrem Logo. Für Firmenkunden als E-Rechnung (ZUGFeRD), dazu Mahnwesen und DATEV-Export für den Steuerberater.</p></div>
+<div class="karte"><h3>Welches Objekt lohnt sich?</h3>
+<p>Je Objekt Umsatz, Lohnkosten, Fahrt und Material – und was übrig bleibt. Das Programm weist auf Objekte hin, die unter der Zielmarge liegen.</p></div>
+</div>
+</div>
+</section>
+
+<section id="handy">
+<div class="wrap">
+<div class="raster r2" style="align-items:center">
+<div>
+<h2>Ihr Team arbeitet am Handy.</h2>
+<p style="color:var(--leise);margin-top:14px;font-size:1.08rem">Ohne App-Store: Ihre Reinigungskräfte öffnen die Seite im Handy-Browser und melden sich mit Namen und PIN an. Sie sehen nur ihre eigenen Einsätze.</p>
+<ul style="color:var(--leise);margin-top:14px;padding-left:20px">
+<li>Ein- und Ausstempeln je Objekt, mit Pausen nach Arbeitszeitgesetz</li>
+<li>Checkliste aus dem Reinigungsplan abhaken – das ist Ihr Leistungsnachweis</li>
+<li>Unterschrift des Kunden direkt am Handy</li>
+<li>Mängel und Schäden mit Foto melden</li>
+<li>Termine, Urlaubsanträge und eigene Stunden einsehen</li>
+</ul>
+<p style="margin-top:14px;font-size:.9rem;color:var(--leise)">Im Firmen-WLAN sofort nutzbar. Von unterwegs über eine gesicherte VPN-Verbindung – das richten wir auf Wunsch ein.</p>
+</div>
+<div class="handy" aria-hidden="true">
+<div class="k">Heute · Ana</div>
+<div class="e"><b>08:30 Büro Am Markt</b><small>Hauptstraße 12 · 2,5 Std.</small>
+<div class="h ok"><i></i>Büros: Papierkörbe leeren</div>
+<div class="h ok"><i></i>Büros: Böden feucht wischen</div>
+<div class="h"><i></i>WC: Sanitär reinigen</div>
+<div class="h"><i></i>Küche: Spülmaschine ausräumen</div>
+<div class="stempel">Ausstempeln</div></div>
+<p class="skizze-hinweis">Skizze mit Beispielwerten</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="pakete">
+<div class="wrap">
+<div class="titel">
+<h2>Gemacht für kleine und mittlere Reinigungsfirmen.</h2>
+<p>Ob Sie allein reinigen oder ein Team mit Objektleitung führen – Sie arbeiten mit denselben Begriffen wie im Alltag.</p>
+</div>
+<div class="raster r3">
+<div class="karte"><h3>Rollen &amp; Rechte</h3><p>Inhaber, Büro, Objektleitung, Buchhaltung und Reinigungskräfte sehen jeweils nur, was sie brauchen. Jede Änderung wird protokolliert.</p></div>
+<div class="karte"><h3>Qualitätskontrollen</h3><p>Kontrollen mit Punkten je Bereich, Reklamationen mit Frist und Nachweis, wann der Mangel behoben wurde.</p></div>
+<div class="karte"><h3>Hinweise statt Überraschungen</h3><p>Lohnuntergrenze, Arbeitszeit, offene Rechnungen, fehlende Sicherung: Das Programm erinnert rechtzeitig.</p></div>
+</div>
+<p style="margin-top:22px;font-size:.9rem">Die Hinweise im Programm sind Orientierungshilfen und ersetzen keine Steuer- oder Rechtsberatung.</p>
+</div>
+</section>
+
+<section id="daten">
+<div class="wrap">
+<div class="raster r2" style="align-items:center">
+<div>
+<h2>Ihre Daten bleiben bei Ihnen.</h2>
+<p style="color:var(--leise);margin-top:14px;font-size:1.08rem">Der Reinigungsmanager läuft auf Ihrem Windows-PC im Büro. Kunden, Mitarbeiter, Zeiten und Rechnungen liegen in Ihrem eigenen Ordner. Keine Cloud, kein Konto bei uns.</p>
+</div>
+<div class="raster" style="gap:12px">
+<div class="karte"><h3>Tägliche Sicherung</h3><p>Automatisch – auf Wunsch zusätzlich auf USB-Stick oder NAS. Vor jedem Update wird extra gesichert.</p></div>
+<div class="karte"><h3>Übungsmodus</h3><p>Ein Beispielbetrieb zum Ausprobieren und zum Einarbeiten neuer Kräfte – Ihre echten Daten bleiben unberührt.</p></div>
+<div class="karte"><h3>Hilfe mit Datenschutz-Vertrag</h3><p>Wenn wir per Fernwartung helfen, gibt es vorher einen Vertrag zur Auftragsverarbeitung (AVV) – direkt im Programm.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="hell" id="preise">
+<div class="wrap">
+<div class="titel">
+<h2>Einmal kaufen. Dauerhaft nutzen.</h2>
+<p>Kein Pflicht-Abo, keine Kosten pro Mitarbeiter oder Objekt. 12 Monate alle Neuerungen und persönliche Hilfe inklusive.</p>
+</div>
+<div class="raster r2">
+<div class="karte preis">
+<h3>Solo</h3>
+<div class="betrag">499 € <small>einmalig</small></div>
+<p>Für Inhaber, die selbst reinigen:</p>
+<ul>
+<li>Kunden, Objekte, Schlüssel, Reinigungspläne</li>
+<li>Angebote mit Kalkulation, Aufträge, Einsatzplanung</li>
+<li>Handy-Ansicht mit Zeiterfassung und Leistungsnachweis</li>
+<li>Rechnungen, E-Rechnung, Mahnwesen, DATEV-Export</li>
+</ul>
+<a class="knopf rand" style="margin-top:18px" href="#kontakt">Anfragen</a>
+</div>
+<div class="karte preis beliebt">
+<h3>Team</h3>
+<div class="betrag">799 € <small>einmalig</small></div>
+<p>Alles aus Solo, dazu:</p>
+<ul>
+<li>bis zu 20 Mitarbeiter mit eigenem Handy-Zugang</li>
+<li>Vertretungsvorschläge und Abwesenheiten</li>
+<li>Qualitätskontrollen und Reklamationen</li>
+<li>Rollen für Büro, Objektleitung und Buchhaltung</li>
+</ul>
+<a class="knopf gelb" style="margin-top:18px" href="#kontakt">Anfragen</a>
+</div>
+</div>
+<div class="zusatz">
+<p><b>Software-Pflege</b> ab dem 2. Jahr 19 € im Monat (alle neuen Funktionen und persönliche Hilfe). Ohne Pflege läuft das Programm unbegrenzt weiter; Sicherheits- und Gesetzes-Updates gibt es weiterhin. <b>Einrichtung, Datenübernahme und VPN</b> auf Wunsch nach Aufwand.</p>
+<p style="margin-top:8px">Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Angebot für Unternehmer. <a href="../agb.html">AGB &amp; Lizenzbedingungen</a></p>
+</div>
+</div>
+</section>
+
+<section id="testen">
+<div class="wrap">
+<div class="titel">
+<h2>In drei Schritten startklar.</h2>
+<p>Die Testversion ist 28 Tage lang voll freigeschaltet – mit einem Beispielbetrieb zum Ausprobieren.</p>
+</div>
+<div class="raster r3">
+<div class="schritt"><span class="nr">1</span><div><h3>Herunterladen &amp; installieren</h3><p style="color:var(--leise);margin-top:6px">Setup starten, ohne Administratorrechte. Beim ersten Mal lädt es einige Programmbausteine (wenige Minuten).</p></div></div>
+<div class="schritt"><span class="nr">2</span><div><h3>Einrichten</h3><p style="color:var(--leise);margin-top:6px">Firma anlegen, dann führt die Startklar-Liste durch die ersten Schritte: Bank, Mitarbeiter, erstes Objekt, Handy verbinden.</p></div></div>
+<div class="schritt"><span class="nr">3</span><div><h3>Freischalten</h3><p style="color:var(--leise);margin-top:6px">Gefällt es Ihnen, schicken Sie uns die Hardware-ID aus dem Programm und erhalten Ihren Freischalt-Code.</p></div></div>
+</div>
+<div class="karte" style="margin-top:30px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between">
+<div>
+<h3>MG Reinigungsmanager – Testversion</h3>
+<p>Für Windows 10 und 11 · Die Testversion erscheint in Kürze. Schon jetzt vormerken lassen oder eine Vorführung vereinbaren.</p>
+</div>
+<a class="knopf gelb" href="#kontakt">Vorführung anfragen</a>
+</div>
+</div>
+</section>
+
+<section class="hell" id="fragen">
+<div class="wrap">
+<div class="titel"><h2>Häufige Fragen</h2></div>
+<details><summary>Für wen ist der Reinigungsmanager gedacht?</summary><p>Für kleine und mittlere Reinigungsfirmen: Unterhalts-, Büro-, Praxis- und Treppenhausreinigung, vom Ein-Personen-Betrieb bis etwa 20 Mitarbeitern.</p></details>
+<details><summary>Brauchen meine Mitarbeiter eine App?</summary><p>Nein. Die Handy-Ansicht öffnet sich im normalen Browser (Android und iPhone). Auf Wunsch legt man sie wie eine App auf den Startbildschirm.</p></details>
+<details><summary>Wie lege ich ein Objekt mit mehreren Bereichen an?</summary><p>Im Reinigungsplan des Objekts tragen Sie je Bereich – etwa Treppenhaus, Büro, WC – die Tätigkeiten und den Rhythmus ein. Daraus entstehen Checkliste, Leistungsverzeichnis und Angebot.</p></details>
+<details><summary>Was passiert nach den 28 Tagen Test?</summary><p>Ihre Daten bleiben vollständig erhalten. Mit dem Freischalt-Code geht es nahtlos weiter.</p></details>
+<details><summary>Muss ich jedes Jahr zahlen?</summary><p>Nein. Sie kaufen einmal. Die ersten 12 Monate sind alle Neuerungen und persönliche Hilfe inklusive. Danach können Sie die Software-Pflege verlängern – müssen aber nicht.</p></details>
+<details><summary>Ist das eine Steuer- oder Rechtsberatung?</summary><p>Nein. Das Programm hilft bei der Organisation und weist auf typische Pflichten hin. Verbindliche Auskünfte geben Ihr Steuerberater bzw. Ihre Rechtsberatung.</p></details>
+</div>
+</section>
+
+<section id="kontakt" class="kontakt">
+<div class="wrap">
+<div class="titel"><h2>Fragen? Einfach anrufen.</h2><p>Persönliche Hilfe statt Hotline-Warteschleife.</p></div>
+<div class="raster r3">
+<div class="karte"><h3>Telefon &amp; WhatsApp</h3><a href="tel:+491795498071">0179 5498071</a></div>
+<div class="karte"><h3>E-Mail</h3><a href="#kontakt" data-mail="info" data-q="?subject=MG%20Reinigungsmanager"><span data-adr="info">info [at] mgcommerce-online.de</span></a></div>
+<div class="karte"><h3>Auch für Handwerk &amp; Handel</h3><p style="margin-top:0">Von MG Commerce gibt es außerdem den <a href="../betriebsmanager/">MG Betriebsmanager</a> und den <a href="../haendlermanager/">MG Händlermanager</a>.</p></div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer><a href="../">MG Commerce</a> · Inh. Manuela Geisler · Weissach im Tal · <a href="../agb.html">AGB &amp; Lizenzbedingungen</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></footer>
+<nav class="leiste-mobil" aria-label="Schnellkontakt"><a class="anruf" href="tel:+491795498071">Anrufen</a><a class="laden" href="#kontakt">Anfragen</a></nav>
+<script>/* E-Mail-Adressen erst im Browser zusammensetzen (Schutz vor Adress-Sammlern) */document.querySelectorAll("[data-mail]").forEach(function(a){a.href="mailto:"+a.dataset.mail+"\x40mgcommerce-online.de"+(a.dataset.q||"")});document.querySelectorAll("[data-adr]").forEach(function(e){e.textContent=e.dataset.adr+"\x40mgcommerce-online.de"});</script>
+</body>
+</html>
