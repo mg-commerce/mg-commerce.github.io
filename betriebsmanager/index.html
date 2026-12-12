@@ -274,6 +274,23 @@ html,body{overflow-x:clip}
 .schirm .tabs span{display:flex;flex-direction:column;align-items:center;gap:1px;font-size:7.5px;color:#8e8e93}
 .schirm .tabs svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .schirm .tabs .an{color:#9c3f1c}
+.gewerkbsp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:8px}
+.gewerkbsp a{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--linie);border-radius:16px;padding:12px;transition:box-shadow .2s}
+.gewerkbsp a:hover{box-shadow:0 10px 30px rgba(32,33,36,.10)}
+.gewerkbsp img{width:100%;height:120px;object-fit:cover;object-position:top left;border-radius:10px;border:1px solid var(--linie)}
+.gewerkbsp b{color:var(--navy);font-size:1.05rem;margin-top:4px}
+.gewerkbsp b::after{content:" →";color:var(--orange)}
+.gewerkbsp span{color:var(--leise);font-size:.9rem}
+@media (max-width:860px){.gewerkbsp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:460px){.gewerkbsp{grid-template-columns:1fr}.gewerkbsp img{height:140px}}
+.brauche{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:14px}
+.brauche div{background:#fff;border:1px solid var(--linie);border-radius:14px;padding:14px 16px}
+.brauche b{display:block;color:var(--navy);margin-bottom:4px}
+.brauche span{color:var(--leise);font-size:.92rem}
+@media (max-width:860px){.brauche{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:460px){.brauche{grid-template-columns:1fr}}
+.hilfestreifen{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--linie);border-radius:16px;padding:16px 20px;margin-top:22px}
+.hilfestreifen p{margin:0;color:var(--leise)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MG Betriebsmanager","applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","description":"Handwerkersoftware für Maler, Dach & Wand, Hausmeister und Entrümpelung: Aufmaß, Angebot, E-Rechnung, Zeiterfassung per Handy, Lager mit QR-Etiketten.","offers":{"@type":"Offer","price":"790","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"MG Commerce","address":{"@type":"PostalAddress","streetAddress":"Im Flieder 4","postalCode":"71554","addressLocality":"Weissach im Tal","addressCountry":"DE"},"telephone":"+49 179 5498071"}}</script>
 </head>
@@ -287,7 +304,7 @@ html,body{overflow-x:clip}
 <a href="#programm">Programm</a><a href="#funktionen">Funktionen</a>
 <a href="#preise">Preise</a><a href="#testen">Testen</a>
 <a href="#fragen">Fragen</a>
-<a href="#hilfe">Hilfe</a>
+<a href="../hilfe/">Hilfe</a>
 <a class="knopf gelb klein" href="#kontakt">Vorführung anfragen</a>
 </nav>
 <button class="menuknopf" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hauptmenue"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -370,6 +387,14 @@ html,body{overflow-x:clip}
 <div class="karte schritt"><div class="nr">2</div><div><h3>Aufmessen &amp; anbieten</h3><p>Maße eingeben, ankreuzen was gemacht wird – das Angebot mit Ihren Preisen ist fertig.</p></div></div>
 <div class="karte schritt"><div class="nr">3</div><div><h3>Ausführen &amp; abrechnen</h3><p>Ihre Leute stempeln am Handy, Material wird gebucht – die Rechnung entsteht mit einem Klick.</p></div></div>
 </div>
+<h2 style="font-size:1.6rem;margin-top:44px">Was brauchen Sie dafür?</h2>
+<div class="brauche">
+<div><b>Einen Windows-PC</b><span>im Büro, Windows 10 oder 11. Kein Server, keine Cloud.</span></div>
+<div><b>Die Handys Ihrer Leute</b><span>mit normalem Browser – keine App, kein App-Store.</span></div>
+<div><b>Internet</b><span>nur für Updates und Wetter. Ihre Daten bleiben auf dem PC.</span></div>
+<div><b>Für unterwegs</b><span>FRITZ!Box mit VPN oder das kostenlose NetBird – richten wir auf Wunsch ein.</span></div>
+</div>
+<p class="klein-hinweis">Rund um die Uhr erreichbar, auch früh um sechs? Dann reicht ein lautloser Mini-PC – <a href="#fragen">Details in den Fragen</a>.</p>
 </div>
 </section>
 
@@ -385,26 +410,13 @@ html,body{overflow-x:clip}
 <div class="appzeile"><img src="../bilder/app-symbol.png" alt="App-Symbol „MG Betrieb“ auf dem Handy-Startbildschirm" width="84" height="84" loading="lazy"><div><b>Fühlt sich an wie eine App.</b> Einmal „Zum Startbildschirm hinzufügen“ – schon liegt <b>MG Betrieb</b> mit eigenem Symbol neben WhatsApp und Co. Kein App-Store, kein Konto, keine Updates auf jedem Handy.</div></div>
 <p class="fussnote">Bildschirmfotos aus Version 1.9.6 mit dem Beispielbetrieb aus dem Übungsmodus. Auf dem Handy läuft alles im normalen Browser – keine App-Installation nötig. Bild antippen zum Vergrößern, nochmal antippen zum Schließen.</p>
 
-<div class="titel" id="beispiel" style="margin-top:56px"><h2>Ein Beispiel: Wohnzimmer und Flur streichen</h2><p>Echt mit dem Programm erstellt – für einen erfundenen Beispielbetrieb. Vom Anruf bis zum fertigen Angebot vergehen keine 15 Minuten.</p></div>
-<div class="raster r3 galerie">
-<figure><figcaption>1 · Aufmaß mit Materialbedarf</figcaption><a href="../bilder/beispiel-aufmass.jpg?v=2"><img src="../bilder/beispiel-aufmass.jpg?v=2" alt="Beispiel-Aufmaß für Wohnzimmer und Flur mit Flächen und Materialbedarf" loading="lazy" width="910" height="1287"></a></figure>
-<figure><figcaption>2 · Angebot mit Ihren Preisen</figcaption><a href="../bilder/beispiel-angebot-1.jpg?v=2"><img src="../bilder/beispiel-angebot-1.jpg?v=2" alt="Beispiel-Angebot Seite 1 mit Positionen" loading="lazy" width="910" height="1287"></a></figure>
-<figure><figcaption>3 · Summe und Steuerhinweis</figcaption><a href="../bilder/beispiel-angebot-2.jpg?v=2"><img src="../bilder/beispiel-angebot-2.jpg?v=2" alt="Beispiel-Angebot Seite 2 mit Summe und Lohnanteil" loading="lazy" width="910" height="1287"></a></figure>
+<div class="titel" id="beispiel" style="margin-top:56px"><h2 style="font-size:1.6rem">Durchgerechnete Beispiele aus Ihrem Gewerk</h2><p>Echt mit dem Programm erstellt – vom Aufmaß bis zum fertigen Angebot.</p></div>
+<div class="gewerkbsp">
+<a href="maler/"><img src="../bilder/beispiel-angebot-1.jpg?v=2" alt="" loading="lazy" width="910" height="1287"><b>Maler</b><span>Wohnzimmer und Flur streichen, Tapete mit Bild im Angebot</span></a>
+<a href="dach-wand/"><img src="../bilder/betriebsmanager/dach-kalkulation.jpg" alt="" loading="lazy" width="1827" height="756"><b>Dach &amp; Wand</b><span>Satteldach 153,8 m² mit Rinnen, Gerüst und Container</span></a>
+<a href="hausmeister/"><img src="../bilder/betriebsmanager/hausmeister-aufgabenplan.jpg" alt="" loading="lazy" width="1815" height="805"><b>Hausmeister</b><span>Wohnanlage mit Aufgabenplan und Monatspauschale</span></a>
+<a href="entruempelung/"><img src="../bilder/betriebsmanager/entruempelung-kalkulation.jpg" alt="" loading="lazy" width="1486" height="832"><b>Entrümpelung</b><span>3-Zimmer-Wohnung: 28 m³, Angebot aus der Besichtigung</span></a>
 </div>
-<p class="fussnote">Beispielbetrieb mit erfundenen Namen und Beispielpreisen. Ihr Logo, Ihr Briefkopf und Ihre Preise stellen Sie selbst ein. Bild antippen zum Vergrößern, nochmal antippen zum Schließen.</p>
-<div class="titel" id="material-im-angebot" style="margin-top:56px"><h2 style="font-size:1.6rem">Tapete, Boden, Farbton – mit Bild im Angebot</h2><p>Der Kunde sieht direkt, was er bekommt. Den Preis rechnet das Programm aus Ihrem Einkaufspreis und Ihrem Aufschlag – ändern können Sie ihn jederzeit.</p></div>
-<div class="raster r3 galerie">
-<figure><figcaption>1 · Material aus dem Lager wählen</figcaption><a href="../bilder/beispiel-material-auswahl.jpg?v=1"><img src="../bilder/beispiel-material-auswahl.jpg?v=1" alt="Auswahl eines Artikels aus dem Lager mit Preisvorschlag, Marge nur für den Betrieb und Artikelbild" loading="lazy" width="1612" height="844"></a></figure>
-<figure><figcaption>2 · Angebot mit Bildern</figcaption><a href="../bilder/beispiel-material-angebot-1.jpg?v=1"><img src="../bilder/beispiel-material-angebot-1.jpg?v=1" alt="Beispiel-Angebot mit Bildern von Tapete und Farbton bei den Positionen" loading="lazy" width="910" height="1287"></a></figure>
-<figure><figcaption>3 · Material zählt nicht als Lohn</figcaption><a href="../bilder/beispiel-material-angebot-2.jpg?v=1"><img src="../bilder/beispiel-material-angebot-2.jpg?v=1" alt="Beispiel-Angebot Seite 2 mit Bodenbelag, Summe und Steuerhinweis nur für den Arbeitslohn" loading="lazy" width="910" height="1287"></a></figure>
-</div>
-<ul class="liste" style="max-width:760px;margin:24px auto 0">
-<li>Ein Preis-Ort: Einkaufspreis beim Artikel im Lager, Aufschlag je Kategorie oder je Artikel</li>
-<li>Verkaufspreis wird vorgeschlagen – für Sonderpreise einfach überschreiben</li>
-<li>Ihre Marge sehen nur Sie, mit Warnung, wenn Sie unter den Einkaufspreis rutschen</li>
-<li>Bild nur, wo es hilft: per Häkchen je Artikel</li>
-</ul>
-<p class="fussnote">Erfundener Beispielbetrieb, gezeichnete Musterbilder und Beispielpreise. Ab Version 1.7.</p>
 </div>
 </section>
 
@@ -485,11 +497,6 @@ html,body{overflow-x:clip}
 <section id="testen">
 <div class="wrap">
 <div class="titel"><h2>Selbst ausprobieren – 28 Tage kostenlos.</h2><p>Die Testversion ist voll freigeschaltet. Zum Kennenlernen gibt es einen Beispielbetrieb mit Baustellen, Angeboten und Mitarbeitern – Ihre echten Daten bleiben davon unberührt.</p></div>
-<div class="raster r3">
-<div class="karte schritt"><div class="nr">1</div><div><h3>Herunterladen &amp; installieren</h3><p>Setup starten, ohne Administratorrechte. Beim ersten Mal lädt es einige Programmbausteine (wenige Minuten). Für den Handy-Zugang das Häkchen „Zugriff vom Handy im eigenen WLAN erlauben“ setzen.</p></div></div>
-<div class="karte schritt"><div class="nr">2</div><div><h3>Zuerst den Übungsmodus öffnen</h3><p>Im Startmenü „MG Betriebsmanager – Übungsmodus“: Hier ist schon alles ausgefüllt. Danach in der normalen Version Ihre Firma, Preise und Mitarbeiter eintragen.</p></div></div>
-<div class="karte schritt"><div class="nr">3</div><div><h3>Freischalten</h3><p>Gefällt es Ihnen, schicken Sie uns die Hardware-ID aus dem Programm und erhalten Ihren Freischalt-Code. Ihre Testdaten bleiben erhalten.</p></div></div>
-</div>
 <div class="karte downloadkarte">
 <div>
 <h3>MG Betriebsmanager – Testversion</h3>
@@ -498,17 +505,7 @@ html,body{overflow-x:clip}
 </div>
 <a class="knopf gelb" href="https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.9.exe">Setup herunterladen</a>
 </div>
-<div class="warnhilfe" id="download-warnung">
-<h3>Windows warnt beim Herunterladen? Das ist normal.</h3>
-<p>Microsoft warnt bei jedem neuen Programm, das noch nicht oft heruntergeladen wurde – auch wenn alles in Ordnung ist. So geht es weiter:</p>
-<ol class="warnschritte">
-<li><img src="../bilder/betriebsmanager/warnung_1_download.jpg" width="478" height="190" alt="Hinweis im Browser: Datei wird häufig nicht heruntergeladen" loading="lazy"><span><b>Dieser Hinweis erscheint.</b> Keine Sorge – die Datei ist noch nicht gelöscht. Mit der Maus auf die Datei, auf die <b>drei Punkte&nbsp;…</b> und <b>„Beibehalten“</b> klicken.</span></li>
-<li><img src="../bilder/betriebsmanager/warnung_2_beibehalten.jpg" width="369" height="545" alt="Fenster Stellen Sie sicher – Pfeil neben Löschen" loading="lazy"><span>Im nächsten Fenster auf den <b>kleinen Pfeil neben „Löschen“</b> und dann auf <b>„Trotzdem beibehalten“</b> klicken.</span></li>
-<li><img src="../bilder/betriebsmanager/warnung_3_smartscreen.jpg" width="555" height="524" alt="Der Computer wurde durch Windows geschützt – Weitere Informationen" loading="lazy"><span>Setup öffnen. Bei <b>„Der Computer wurde durch Windows geschützt“</b> auf <b>„Weitere Informationen“</b> klicken. Kommt kein blaues Fenster, startet das Setup direkt – dann einfach installieren.</span></li>
-<li><img src="../bilder/betriebsmanager/warnung_4_trotzdem.jpg" width="546" height="508" alt="Trotzdem ausführen" loading="lazy"><span>Dann auf <b>„Trotzdem ausführen“</b> klicken – die Installation startet.</span></li>
-</ol>
-<p class="klein-hinweis">Bilder aus Microsoft Edge – in anderen Browsern sieht es ähnlich aus. Ausführlich: <a href="../anleitungen/Windows-Warnung_beim_Setup.pdf">Anleitung (PDF)</a>. Unsicher? Einfach anrufen: <a href="tel:+491795498071">0179&nbsp;5498071</a> – wir gehen es gemeinsam am Telefon durch.</p>
-</div>
+<p class="klein-hinweis" style="text-align:center;margin-top:14px">Herunterladen, zuerst den Übungsmodus öffnen, bei Gefallen freischalten – <a href="../hilfe/#betriebsmanager">Schritt für Schritt erklärt</a>. Windows warnt beim Herunterladen? <a href="../hilfe/#windows-warnung">So geht es weiter</a>.</p>
 </div>
 </section>
 
@@ -566,15 +563,9 @@ html,body{overflow-x:clip}
 </div>
 </section>
 
-<section id="hilfe" class="weiss">
+<section id="hilfe" class="weiss" style="padding-top:30px;padding-bottom:30px">
 <div class="wrap">
-<div class="titel"><h2>Schon Kunde? So bekommen Sie Hilfe.</h2><p>Persönlich, ohne Warteschleife und ohne Ticket-Nummer – Sie sprechen mit jemandem, der Ihr Programm kennt.</p></div>
-<div class="raster r3">
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EA5F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg></div><h3>Im Programm: „🆘 Hilfe anfragen“</h3><p>Links in der Seitenleiste (als Chef angemeldet). Kurz beschreiben, was nicht klappt – das Programm macht daraus eine fertige E-Mail oder WhatsApp-Nachricht mit Version und Lizenz-Nr. Am Büro-PC auch mit Bildschirmfoto.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EA5F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></div><h3>WhatsApp oder E-Mail</h3><p><a href="https://wa.me/491795498071?text=Hilfe-Anfrage%20MG%20Betriebsmanager%0A%0ABetrieb%3A%20%0AWas%20ist%20passiert%3A%20">WhatsApp an 0179 5498071</a><br><a href="#kontakt" data-mail="support" data-q="?subject=Hilfe-Anfrage%20MG%20Betriebsmanager"><span data-adr="support">support [at] mgcommerce-online.de</span></a><br>Ein Bildschirmfoto hilft uns, schneller zu helfen.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EA5F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><h3>Anrufen</h3><p><a href="tel:+491795498071">0179 5498071</a><br>Bei Bedarf schauen wir per Fernwartung auf Ihren Bildschirm – nur, wenn Sie die Verbindung selbst freigeben.</p></div>
-</div>
-<p style="margin-top:18px;color:var(--leise)">Windows warnt beim Installieren oder beim Update? Das ist normal – <a href="../anleitungen/Windows-Warnung_beim_Setup.pdf">Anleitung mit Bildern (PDF)</a>.</p>
+<div class="hilfestreifen"><p><b style="color:var(--navy)">Schon Kunde?</b> Hilfe per WhatsApp, Telefon oder direkt im Programm über „🆘 Hilfe anfragen“ – persönlich, ohne Ticket-Nummer.</p><a class="knopf rand" href="../hilfe/#kunden">Zur Hilfe-Seite</a></div>
 </div>
 </section>
 

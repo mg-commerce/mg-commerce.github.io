@@ -146,6 +146,12 @@ h1{letter-spacing:-.02em}
 @media (min-width:961px){.heldbild{margin-right:-50px}}
 
 html,body{overflow-x:clip}
+.brauche{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:14px}
+.brauche div{background:#fff;border:1px solid var(--linie);border-radius:14px;padding:14px 16px}
+.brauche b{display:block;color:var(--navy);margin-bottom:4px}
+.brauche span{color:var(--leise);font-size:.92rem}
+@media (max-width:860px){.brauche{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:460px){.brauche{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MG Händlermanager", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11", "description": "Büro-Software für Online-Händler auf eBay, Shopify, Etsy & Co.: Verkäufe, Lager, Einkauf und Gewinn nach Gebühren und Steuern.", "url": "https://mgcommerce-online.de/haendlermanager/", "offers": {"@type": "AggregateOffer", "lowPrice": "349", "highPrice": "449", "priceCurrency": "EUR", "offerCount": "2"}, "publisher": {"@type": "Organization", "name": "MG Commerce", "url": "https://mgcommerce-online.de/"}}</script>
 </head>
@@ -315,10 +321,12 @@ html,body{overflow-x:clip}
 <h2>In drei Schritten startklar.</h2>
 <p>Die Testversion ist 28 Tage lang voll freigeschaltet – mit einem Beispielshop zum Ausprobieren, ohne Ihre echten Daten anzufassen.</p>
 </div>
-<div class="raster r3">
-<div class="schritt"><span class="nr">1</span><div><h3>Herunterladen &amp; installieren</h3><p style="color:var(--leise);margin-top:6px">Setup starten, ohne Administratorrechte. Beim ersten Mal lädt es einige Programmbausteine (wenige Minuten).</p></div></div>
-<div class="schritt"><span class="nr">2</span><div><h3>Einrichten</h3><p style="color:var(--leise);margin-top:6px">Ein Assistent fragt Firma, Umsatzsteuer-Status und Verkaufskanäle ab. Dann ersten Bericht importieren – fertig.</p></div></div>
-<div class="schritt"><span class="nr">3</span><div><h3>Freischalten</h3><p style="color:var(--leise);margin-top:6px">Gefällt es Ihnen, schicken Sie uns die Hardware-ID aus dem Programm und erhalten Ihren Freischalt-Code.</p></div></div>
+<h3 style="margin:0">Was brauchen Sie dafür?</h3>
+<div class="brauche">
+<div><b>Einen Windows-PC</b><span>Windows 10 oder 11. Kein Mac, keine Cloud, kein Konto bei uns.</span></div>
+<div><b>Ihre Verkaufsberichte</b><span>aus eBay, Shopify, PayPal &amp; Co. als Datei – das Programm liest sie ein.</span></div>
+<div><b>Internet</b><span>für Installation und Updates. Ihre Daten bleiben auf dem PC.</span></div>
+<div><b>Kurz einrichten</b><span>Ein Assistent fragt Firma, Umsatzsteuer-Status und Verkaufskanäle ab.</span></div>
 </div>
 <div class="karte" style="margin-top:30px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between">
 <div>
@@ -327,17 +335,7 @@ html,body{overflow-x:clip}
 </div>
 <a class="knopf gelb" href="https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.7.exe">Setup herunterladen</a>
 </div>
-<div class="warnhilfe" id="windows-warnung">
-<h3>Windows warnt beim Herunterladen? Das ist normal.</h3>
-<p>Microsoft warnt bei jedem neuen Programm, das noch nicht oft heruntergeladen wurde – auch wenn alles in Ordnung ist. So geht es weiter:</p>
-<ol class="warnschritte">
-<li><img src="../bilder/haendlermanager/download-1-warnung.png" width="348" height="171" alt="Hinweis im Browser: Datei wird häufig nicht heruntergeladen" loading="lazy"><span><b>Dieser Hinweis erscheint.</b> Keine Sorge – die Datei ist noch nicht gelöscht.</span></li>
-<li><img src="../bilder/haendlermanager/download-2-beibehalten.png" width="471" height="305" alt="Drei Punkte neben der Datei, im Menü Beibehalten wählen" loading="lazy"><span>Mit der Maus auf die Datei, dann auf die <b>drei Punkte&nbsp;…</b> und <b>„Beibehalten“</b> klicken.</span></li>
-<li><img src="../bilder/haendlermanager/download-3-trotzdem.png" width="405" height="115" alt="Pfeil neben Löschen, dann Trotzdem beibehalten" loading="lazy"><span>Auf den <b>kleinen Pfeil neben „Löschen“</b> und dann auf <b>„Trotzdem beibehalten“</b> klicken.</span></li>
-<li><span class="ohnebild">🛡️</span><span>Setup öffnen. Zeigt Windows <b>„Der Computer wurde durch Windows geschützt“</b>: auf <b>„Weitere Informationen“</b> und dann <b>„Trotzdem ausführen“</b> klicken.</span></li>
-</ol>
-<p class="klein-hinweis">Bilder aus Microsoft Edge – in anderen Browsern sieht es ähnlich aus. Unsicher? Einfach anrufen: <a href="tel:+491795498071">0179&nbsp;5498071</a> – wir gehen es gemeinsam am Telefon durch.</p>
-</div>
+<p class="klein-hinweis" style="text-align:center;margin-top:14px">Herunterladen, einrichten, bei Gefallen freischalten – <a href="../hilfe/#haendlermanager">Schritt für Schritt erklärt</a>. Windows warnt beim Herunterladen? <a href="../hilfe/#windows-warnung">So geht es weiter</a>. Schon Kunde? <a href="../hilfe/#kunden">Hilfe-Seite</a>.</p>
 </div>
 </section>
 

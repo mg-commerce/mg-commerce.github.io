@@ -199,6 +199,15 @@ a.zeile:active,.leiste a:active,.menue a:active{opacity:.65}
 
 
 html,body{overflow-x:clip}
+.aktuell{padding:34px 0 0}
+.aktuell .zwei{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.aktuell a{display:flex;gap:14px;align-items:flex-start;text-decoration:none;color:inherit;background:#FFF6EF;border:1px solid #f6d3b8;border-radius:16px;padding:16px 18px;transition:box-shadow .2s}
+.aktuell a:hover{box-shadow:0 10px 30px rgba(32,33,36,.08)}
+.aktuell .ic{flex:0 0 36px;height:36px;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center}
+.aktuell small{display:block;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--orange)}
+.aktuell b{display:block;color:#202124;margin:2px 0 3px}
+.aktuell span{color:#5f6368;font-size:.92rem}
+@media (max-width:760px){.aktuell .zwei{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://mgcommerce-online.de/#firma", "name": "MG Commerce", "url": "https://mgcommerce-online.de/", "logo": "https://mgcommerce-online.de/bilder/marke/mg-symbol-512.png", "founder": {"@type": "Person", "name": "Manuela Geisler"}, "telephone": "+49 179 5498071", "email": "info@mgcommerce-online.de", "address": {"@type": "PostalAddress", "streetAddress": "Im Flieder 4", "postalCode": "71554", "addressLocality": "Weissach im Tal", "addressRegion": "Baden-Württemberg", "addressCountry": "DE"}, "areaServed": ["Weissach im Tal", "Backnang", "Rems-Murr-Kreis", "Stuttgart", "Deutschland"]}, {"@type": "WebSite", "@id": "https://mgcommerce-online.de/#website", "url": "https://mgcommerce-online.de/", "name": "MG Commerce", "inLanguage": "de-DE", "publisher": {"@id": "https://mgcommerce-online.de/#firma"}}]}</script>
 </head>
@@ -272,6 +281,12 @@ html,body{overflow-x:clip}
 </section>
 
 
+<section class="aktuell" aria-label="Gerade aktuell">
+<div class="wrap zwei">
+<a href="ratgeber/e-rechnung-handwerk/"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF6C00" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg></span><div><small>Für Handwerksbetriebe</small><b>E-Rechnung: Pflicht ab 2027 bzw. 2028</b><span>Wer betroffen ist, was ausgenommen ist und was Sie jetzt tun sollten →</span></div></a>
+<a href="ratgeber/verpackungsregister-lucid/"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF6C00" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><div><small>Für Online-Händler</small><b>Verpackungsregister: Vertrag für 2027 prüfen</b><span>Alte Systembeteiligungen laufen zum 31.12.2026 aus – das ist jetzt zu tun →</span></div></a>
+</div>
+</section>
 <section class="ablauf" id="ablauf">
 <div class="wrap">
 <div class="zierlinie"><h2>So funktioniert's</h2></div>
@@ -359,7 +374,7 @@ html,body{overflow-x:clip}
 <footer>
 <div class="wrap">
 <img src="bilder/marke/mg-commerce-logo.svg" alt="MG Commerce" width="150" height="22">
-<nav aria-label="Fußzeile"><a href="betriebsmanager/">MG Betriebsmanager</a><a href="haendlermanager/">MG Händlermanager</a><a href="ratgeber/">Ratgeber</a><a href="bestellen/">Bestellen</a><a href="agb.html">AGB &amp; Lizenz</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+<nav aria-label="Fußzeile"><a href="betriebsmanager/">MG Betriebsmanager</a><a href="haendlermanager/">MG Händlermanager</a><a href="ratgeber/">Ratgeber</a><a href="hilfe/">Hilfe</a><a href="bestellen/">Bestellen</a><a href="agb.html">AGB &amp; Lizenz</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
 </div>
 </footer>
 
