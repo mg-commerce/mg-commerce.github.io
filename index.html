@@ -211,6 +211,32 @@ html,body{overflow-x:clip}
 .aktuell b{display:block;color:#202124;margin:2px 0 3px}
 .aktuell span{color:#5f6368;font-size:.92rem}
 @media (max-width:760px){.aktuell .zwei{grid-template-columns:1fr}}
+.dreh{grid-template-areas:"kopf laptop" "reiter laptop" "tafeln laptop" "b2b laptop";grid-template-rows:auto auto auto 1fr;align-items:start}.held .dreh{row-gap:0}
+.d-tafeln{display:grid}.d-tafel{grid-area:1/1}.d-tafel[hidden]{display:block;visibility:hidden}
+.d-tafel .knoepfe{gap:12px}.d-tafel .knopf{font-size:1rem;padding:11px 20px;min-height:48px}
+.d-kopf{grid-area:kopf}.d-reiter{grid-area:reiter}.d-tafeln{grid-area:tafeln}.d-laptop{grid-area:laptop;align-self:center}.dreh .b2b{grid-area:b2b;margin:18px 0 0;font-size:.8rem;color:#5f6368;max-width:520px}
+.dreh .lead{margin:20px 0 18px}
+.d-reiter{display:inline-flex;gap:4px;padding:4px;background:#fff;border:1px solid var(--linie);border-radius:12px;max-width:100%}
+.d-reiter button{font:inherit;font-weight:600;font-size:.98rem;border:0;background:transparent;color:var(--text);padding:10px 16px;min-height:44px;border-radius:9px;cursor:pointer;white-space:nowrap;transition:background-color .2s,color .2s}
+.d-reiter button:hover{background:var(--grau)}
+.d-reiter button[aria-selected="true"]{background:var(--knopf);color:#fff}
+.d-reiter button:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.d-tafel{padding-top:22px}.d-tafel h2{font-size:1.5rem;margin:0 0 6px}.d-tafel p{color:#3c4043;margin:0 0 20px;max-width:540px}
+.d-tafel:not([hidden]){animation:d-ein .45s ease-out}
+@keyframes d-ein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.d-laptop{padding:0 6% 18px}
+.d-schirm{background:#1b1c1f;border-radius:16px 16px 6px 6px;padding:2.2% 2.2% 2.8%;box-shadow:0 30px 60px rgba(32,33,36,.18)}
+.d-buehne{position:relative;aspect-ratio:16/10;overflow:hidden;border-radius:4px;background:#fff;perspective:1600px}
+.d-prisma{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.33,.8,.25,1)}
+.d-seite{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.d-seite:not(:first-child){visibility:hidden}.dreh.js .d-seite{visibility:visible}
+.d-basis{height:14px;margin:0 -8%;background:linear-gradient(#e2e3e6,#a9abb0);border-radius:0 0 14px 14px;position:relative}
+.d-basis::before{content:"";position:absolute;left:50%;top:0;width:16%;height:5px;transform:translateX(-50%);background:#c4c5c9;border-radius:0 0 6px 6px}
+@media (max-width:960px){.dreh{grid-template-areas:"kopf" "reiter" "laptop" "tafeln" "b2b";grid-template-rows:none}.d-laptop{padding:22px 4% 8px}}
+@media (max-width:480px){.d-reiter{display:flex}.d-reiter button{flex:1;padding:10px 8px;font-size:.92rem}}
+@media (prefers-reduced-motion:reduce){.d-prisma{transition:none}.d-tafel:not([hidden]){animation:none}}
+.produkte .wrap{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.produkte .produkt{display:flex;flex-direction:column;align-items:stretch;padding:26px}.produkte .produkt h2{font-size:1.4rem;white-space:normal}.produkte .produkt>div:first-child{display:flex;flex-direction:column;align-items:flex-start;flex:1}.produkte .produkt .mehr{align-self:flex-start;margin-top:auto}.produkte .produkt p{margin-bottom:18px}.produkte .laptop{margin:4px 8% 12px}
+@media (max-width:960px){.produkte .wrap{grid-template-columns:1fr}.produkte .laptop{max-width:420px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://mgcommerce-online.de/#firma", "name": "MG Commerce", "legalName": "MG Commerce, Inh. Manuela Geisler", "url": "https://mgcommerce-online.de/", "logo": "https://mgcommerce-online.de/bilder/marke/mg-symbol-512.png", "founder": {"@type": "Person", "name": "Manuela Geisler"}, "telephone": "+49 179 5498071", "email": "info@mgcommerce-online.de", "address": {"@type": "PostalAddress", "streetAddress": "Im Flieder 4", "postalCode": "71554", "addressLocality": "Weissach im Tal", "addressRegion": "Baden-Württemberg", "addressCountry": "DE"}, "areaServed": ["Weissach im Tal", "Backnang", "Rems-Murr-Kreis", "Stuttgart", "Deutschland"], "description": "Business-Software zum Einmalkauf ohne Abo, lokal auf Windows: MG Betriebsmanager für Handwerks- und Servicebetriebe und MG Händlermanager für Online-Händler."}, {"@type": "WebSite", "@id": "https://mgcommerce-online.de/#website", "url": "https://mgcommerce-online.de/", "name": "MG Commerce", "inLanguage": "de-DE", "publisher": {"@id": "https://mgcommerce-online.de/#firma"}}]}</script>
 </head>
@@ -238,18 +264,42 @@ html,body{overflow-x:clip}
 <main>
 
 <section class="held" id="start">
-<div class="wrap">
-<div>
+<div class="wrap dreh" id="dreh">
+<div class="d-kopf">
 <h1>Software für Ihren Betrieb – einmal <em>kaufen</em>, kein Abo.</h1>
-<p class="lead">Für Online-Händler, Handwerksbetriebe und Reinigungsfirmen: Büro, Zahlen, Aufträge und Alltag an einem Ort – lokal auf Ihrem Windows-PC. Ihre Daten bleiben bei Ihnen.</p>
-<div class="knoepfe">
-<a class="knopf voll" href="haendlermanager/">Für Online-Händler</a>
-<a class="knopf rand" href="betriebsmanager/">Für Handwerksbetriebe</a>
-<a class="knopf rand" href="reinigungsmanager/">Für Reinigungsfirmen</a>
+<p class="lead">Büro, Zahlen, Aufträge und Alltag an einem Ort – lokal auf Ihrem Windows-PC. Ihre Daten bleiben bei Ihnen. Wählen Sie Ihre Branche:</p>
 </div>
-<p class="b2b" style="margin:16px 0 0;font-size:.8rem;color:#5f6368;max-width:520px">Angebot ausschließlich für Unternehmer (§ 14 BGB), Gewerbetreibende und Freiberufler – kein Verkauf an Verbraucher.</p>
+<div class="d-reiter" role="tablist" aria-label="Programm auswählen">
+<button type="button" role="tab" id="dr-0" aria-controls="dp-0" aria-selected="true">Online-Händler</button>
+<button type="button" role="tab" id="dr-1" aria-controls="dp-1" aria-selected="false" tabindex="-1">Handwerk</button>
+<button type="button" role="tab" id="dr-2" aria-controls="dp-2" aria-selected="false" tabindex="-1">Reinigung</button>
 </div>
-<div class="heldbild"><img src="bilder/hero-mgcommerce-mobil.jpg" alt="MG Betriebsmanager auf dem Laptop und die Handy-Ansicht für Mitarbeiter" width="1100" height="581"></div>
+<div class="d-laptop" aria-hidden="true">
+<div class="d-schirm"><div class="d-buehne"><div class="d-prisma" id="d-prisma">
+<img class="d-seite" src="bilder/start/dreh-haendlermanager.jpg" alt="" width="1280" height="800">
+<img class="d-seite" src="bilder/start/dreh-betriebsmanager.jpg" alt="" width="1250" height="781">
+<img class="d-seite" src="bilder/start/dreh-reinigungsmanager.jpg" alt="" width="800" height="500">
+</div></div></div>
+<div class="d-basis"></div>
+</div>
+<div class="d-tafeln">
+<div class="d-tafel" role="tabpanel" id="dp-0" aria-labelledby="dr-0">
+<h2>MG Händlermanager</h2>
+<p>Verkäufe, Lager, Einkauf und Gewinn im Blick – für eBay, Shopify, Amazon &amp; Etsy. 28 Tage kostenlos testen.</p>
+<div class="knoepfe"><a class="knopf voll" href="haendlermanager/">Händlermanager ansehen →</a><a class="knopf rand" href="bestellen/?p=hm">Preise &amp; Bestellen</a></div>
+</div>
+<div class="d-tafel" role="tabpanel" id="dp-1" aria-labelledby="dr-1" hidden>
+<h2>MG Betriebsmanager</h2>
+<p>Angebote, Baustellen, Mitarbeiter, Material und Rechnungen in einem Ablauf – für Maler, Dach &amp; Wand, Hausmeister und Entrümpelung.</p>
+<div class="knoepfe"><a class="knopf voll" href="betriebsmanager/">Betriebsmanager ansehen →</a><a class="knopf rand" href="#kontakt">Vorführung anfragen</a></div>
+</div>
+<div class="d-tafel" role="tabpanel" id="dp-2" aria-labelledby="dr-2" hidden>
+<h2>MG Reinigungsmanager</h2>
+<p>Objekte, Reinigungspläne, Einsatzplanung und Monatsrechnungen – Ihr Team arbeitet am Handy, auch auf Polnisch, Rumänisch, Türkisch oder Ukrainisch.</p>
+<div class="knoepfe"><a class="knopf voll" href="reinigungsmanager/">Reinigungsmanager ansehen →</a><a class="knopf rand" href="bestellen/?p=rm">Preise &amp; Bestellen</a></div>
+</div>
+</div>
+<p class="b2b">Angebot ausschließlich für Unternehmer (§ 14 BGB), Gewerbetreibende und Freiberufler – kein Verkauf an Verbraucher.</p>
 </div>
 </section>
 
@@ -282,7 +332,7 @@ html,body{overflow-x:clip}
 </div>
 <div class="laptop"><img src="bilder/programm-rechnung.png?v=5" alt="Neue Rechnung im MG Betriebsmanager mit Summen-Karte" width="1213" height="865" loading="lazy"></div>
 </a>
-<a class="produkt breit" href="reinigungsmanager/">
+<a class="produkt" href="reinigungsmanager/">
 <div>
 <span class="etikett">Für Reinigungsfirmen</span>
 <h2>MG Reinigungsmanager</h2>
@@ -305,7 +355,7 @@ html,body{overflow-x:clip}
 <div class="wrap">
 <div class="zierlinie"><h2>So funktioniert's</h2></div>
 <div class="schritte">
-<div><span class="nr">1</span><h3>Kennenlernen</h3><p>Online-Händler laden die Testversion und probieren 28 Tage kostenlos. Handwerksbetrieben zeigen wir das Programm in 20 Minuten – bei Ihnen vor Ort oder am Bildschirm.</p></div>
+<div><span class="nr">1</span><h3>Kennenlernen</h3><p>Online-Händler und Reinigungsfirmen laden die Testversion und probieren 28 Tage kostenlos. Handwerksbetrieben zeigen wir das Programm in 20 Minuten – bei Ihnen vor Ort oder am Bildschirm.</p></div>
 <div><span class="nr">2</span><h3>Einrichten</h3><p>Das Programm kommt auf Ihren Windows-PC. Auf Wunsch richten wir es mit Ihren Preisen, Mitarbeitern und Geräten ein – vor Ort oder per Fernwartung.</p></div>
 <div><span class="nr">3</span><h3>Einmal kaufen, loslegen</h3><p>Freischalt-Code eingeben und weiterarbeiten. 12 Monate Neuerungen und persönliche Hilfe sind inklusive – danach läuft das Programm unbegrenzt weiter.</p></div>
 </div>
@@ -344,7 +394,7 @@ html,body{overflow-x:clip}
 
 <section class="anspruch">
 <div class="wrap">
-<div class="zierlinie"><h2>Zwei Lösungen. Ein Anspruch.</h2></div>
+<div class="zierlinie"><h2>Drei Lösungen. Ein Anspruch.</h2></div>
 <div class="drei">
 <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
 <div><h3>Weniger Büroarbeit</h3><p>Was einmal erfasst ist, wandert von selbst weiter – vom Auftrag bis zur Rechnung und zum Steuerberater.</p></div></div>
@@ -407,5 +457,26 @@ var d=document.querySelector('.loesungen');document.addEventListener('click',fun
 })();
 </script>
 <script>/* E-Mail-Adressen erst im Browser zusammensetzen (Schutz vor Adress-Sammlern) */document.querySelectorAll("[data-mail]").forEach(function(a){a.href="mailto:"+a.dataset.mail+"\x40mgcommerce-online.de"+(a.dataset.q||"")});document.querySelectorAll("[data-adr]").forEach(function(e){e.textContent=e.dataset.adr+"\x40mgcommerce-online.de"});</script>
+<script>
+(function(){
+var w=document.getElementById('dreh');if(!w)return;
+var p=document.getElementById('d-prisma'),bu=p.parentNode,s=p.children,r=w.querySelectorAll('[role=tab]'),t=w.querySelectorAll('[role=tabpanel]');
+var n=r.length,akt=0,winkel=0,auto=true,uhr=null,ruhe=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+w.classList.add('js');
+function tz(){return bu.offsetWidth/(2*Math.tan(Math.PI/n))}
+function lage(){var z=tz();for(var i=0;i<n;i++)s[i].style.transform='rotateY('+(i*360/n)+'deg) translateZ('+z+'px)';p.style.transform='translateZ('+(-z)+'px) rotateY('+winkel+'deg)'}
+function zeige(i,fokus){i=(i+n)%n;var d=((i-akt)%n+n)%n;if(d>n/2)d-=n;winkel-=d*360/n;akt=i;
+for(var k=0;k<n;k++){var an=k===i;r[k].setAttribute('aria-selected',an);r[k].tabIndex=an?0:-1;t[k].hidden=!an}
+if(fokus)r[i].focus();lage()}
+function stopp(){auto=false;clearInterval(uhr)}
+for(var i=0;i<n;i++)(function(i){r[i].addEventListener('click',function(){stopp();zeige(i)})})(i);
+w.querySelector('[role=tablist]').addEventListener('keydown',function(e){var k=e.key;if(k==='ArrowRight'||k==='ArrowLeft'||k==='Home'||k==='End'){e.preventDefault();stopp();zeige(k==='Home'?0:k==='End'?n-1:akt+(k==='ArrowRight'?1:-1),true)}});
+var x0=null;bu.parentNode.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+bu.parentNode.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40){stopp();zeige(akt+(dx<0?1:-1))}});
+var pause=false;w.addEventListener('mouseenter',function(){pause=true});w.addEventListener('mouseleave',function(){pause=false});w.addEventListener('focusin',function(){pause=true});
+if(!ruhe)uhr=setInterval(function(){if(auto&&!pause&&!document.hidden)zeige(akt+1)},6000);
+window.addEventListener('resize',lage);lage();
+})();
+</script>
 </body>
 </html>
