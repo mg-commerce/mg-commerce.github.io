@@ -6,13 +6,13 @@
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://mgcommerce-online.de/bestellen/">
 <meta property="og:title" content="Bestellen – MG Commerce">
-<meta property="og:description" content="MG Betriebsmanager oder MG Händlermanager bestellen – einmal kaufen, per Überweisung, PayPal oder in Raten.">
+<meta property="og:description" content="MG Betriebsmanager, MG Händlermanager oder MG Reinigungsmanager bestellen – einmal kaufen, per Überweisung, PayPal oder in Raten.">
 <meta property="og:image" content="https://mgcommerce-online.de/bilder/og-start.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://mgcommerce-online.de/bestellen/">
-<meta name="description" content="MG Betriebsmanager oder MG Händlermanager bestellen – einmal kaufen, per Überweisung, PayPal oder in Raten.">
+<meta name="description" content="MG Betriebsmanager, MG Händlermanager oder MG Reinigungsmanager bestellen – einmal kaufen, per Überweisung, PayPal oder in Raten.">
 <style>
 :root{--orange:#FF6C00;--knopf:#EA5F00;--knopf-hover:#D95400;--orange-text:#C2410C;--zart:#FFF1E6;--anthrazit:#202124;--leise:#5f6368;--linie:#e7e7ea;--grau:#f5f5f7}
 *{box-sizing:border-box}
@@ -30,6 +30,8 @@ h1{font-size:clamp(1.8rem,4vw,2.4rem);margin:0 0 6px;letter-spacing:-.01em}
 .karte h2{font-size:1.15rem;margin:0 0 14px}
 .karte+.karte{margin-top:18px}
 .wahl{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.wahl.drei{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:700px){.wahl.drei{grid-template-columns:1fr}}
 .option{position:relative;display:block;border:1.5px solid var(--linie);border-radius:12px;padding:14px 16px;cursor:pointer;background:#fff}
 .option input{position:absolute;opacity:0;pointer-events:none}
 .option b{display:block;font-size:1.02rem}
@@ -66,10 +68,10 @@ h1{font-size:clamp(1.8rem,4vw,2.4rem);margin:0 0 6px;letter-spacing:-.01em}
 .ok .wahl a,.ok .wahl button{flex:1 1 calc(50% - 4px);display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border-radius:8px;border:1.5px solid var(--anthrazit);background:#fff;color:var(--anthrazit);font:inherit;font-weight:700;font-size:.88rem;line-height:1.2;text-decoration:none;cursor:pointer;text-align:center}
 .ok .adr{display:block;font-weight:700;font-size:.95rem;margin-top:4px;overflow-wrap:anywhere}
 .ok.zeigen{display:block}
-.nur-bm,.nur-hm{display:none}
-body.bm .nur-bm,body.hm .nur-hm{display:block}
-body.bm .wahl.nur-bm,body.hm .wahl.nur-hm{display:grid}
-body.bm .haken.nur-bm,body.hm .haken.nur-hm{display:flex}
+.nur-bm,.nur-hm,.nur-rm{display:none}
+body.bm .nur-bm,body.hm .nur-hm,body.rm .nur-rm{display:block}
+body.bm .wahl.nur-bm,body.hm .wahl.nur-hm,body.rm .wahl.nur-rm{display:grid}
+body.bm .haken.nur-bm,body.hm .haken.nur-hm,body.rm .haken.nur-rm{display:flex}
 footer{border-top:1px solid var(--linie);background:#fff;padding:22px;text-align:center;color:var(--leise);font-size:.9rem}
 @media (max-width:860px){.raster{grid-template-columns:1fr}.summe{position:static}.wahl,.zwei{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.knopf:active{transform:none}}
@@ -85,9 +87,10 @@ footer{border-top:1px solid var(--linie);background:#fff;padding:22px;text-align
 <div>
 <div class="karte">
 <h2>1. Programm</h2>
-<div class="wahl">
+<div class="wahl drei">
 <label class="option"><input type="radio" name="programm" value="bm" checked><b>MG Betriebsmanager</b><span>Für Handwerk &amp; Service</span></label>
 <label class="option"><input type="radio" name="programm" value="hm"><b>MG Händlermanager</b><span>Für Online-Händler</span></label>
+<label class="option"><input type="radio" name="programm" value="rm"><b>MG Reinigungsmanager</b><span>Für Reinigungsfirmen</span></label>
 </div>
 </div>
 
@@ -103,7 +106,11 @@ footer{border-top:1px solid var(--linie);background:#fff;padding:22px;text-align
 <label class="haken"><input type="checkbox" name="gewerk" value="Dach &amp; Wand"><span>Dach &amp; Wand</span></label>
 <label class="haken"><input type="checkbox" name="gewerk" value="Hausmeister &amp; Entrümpelung"><span>Hausmeister &amp; Entrümpelung</span></label>
 </div>
-<div class="nur-bm" style="margin-top:12px">
+<div class="wahl nur-rm">
+<label class="option"><input type="radio" name="rm_paket" value="solo" checked><span class="p">499 €</span><b>Solo</b><span>Für Inhaber, die selbst reinigen · 1 Mitarbeiter am Handy</span></label>
+<label class="option"><input type="radio" name="rm_paket" value="team"><span class="p">799 €</span><b>Team</b><span>Bis 20 Mitarbeiter, Objektleitung, Qualität · statt 999 €</span></label>
+</div>
+<div class="nur-bm nur-rm" style="margin-top:12px">
 <p style="margin:0 0 4px;font-weight:600">Einrichtung <span class="klein">(optional)</span></p>
 <label class="haken"><input type="radio" name="einrichtung" value="keine" checked><span>Richte ich selbst ein</span></label>
 <label class="haken"><input type="radio" name="einrichtung" value="fern"><span>Per Fernwartung – 149 €<small>bis 2 Stunden</small></span></label>
@@ -141,7 +148,7 @@ footer{border-top:1px solid var(--linie);background:#fff;padding:22px;text-align
 <label class="feld">Telefon<input name="telefon" type="tel" autocomplete="tel"></label>
 </div>
 <label class="feld">USt-IdNr. <small>(falls vorhanden)</small><input name="ustid"></label>
-<label class="feld">Rechner-Kennung <small>(falls das Programm schon installiert ist: im Programm unter „Freischalten“ – sonst schicken wir Ihnen eine kurze Anleitung)</small><input name="hwid" placeholder="z. B. A1B2-C3D4-…"></label>
+<label class="feld">Rechner-Kennung <small>(falls das Programm schon installiert ist: im Programm unter „Freischalten“, beim Reinigungsmanager unter Einstellungen › Lizenz – sonst schicken wir Ihnen eine kurze Anleitung)</small><input name="hwid" placeholder="z. B. A1B2-C3D4-…"></label>
 <label class="feld">Nachricht <small>(optional)</small><textarea name="nachricht" rows="3"></textarea></label>
 <label class="haken"><input type="checkbox" name="agb" required><span>Ich bestelle als Unternehmer (§ 14 BGB) für meine gewerbliche oder selbstständige berufliche Tätigkeit und akzeptiere die <a href="../agb.html" target="_blank">AGB &amp; Lizenzbedingungen</a>.*</span></label>
 <p class="fehler" id="fehler" hidden>Bitte die markierten Felder ausfüllen und die AGB bestätigen.</p>
@@ -153,7 +160,7 @@ footer{border-top:1px solid var(--linie);background:#fff;padding:22px;text-align
 <div id="posten"></div>
 <div class="gesamt"><span>Summe</span><strong id="summe">790 €</strong></div>
 <div class="rate" id="ratentext" hidden></div>
-<p class="klein">Einmalpreis. Betriebsmanager zum Einführungspreis für die ersten 20 Betriebe bzw. bis 30.06.2027. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. 12 Monate Neuerungen &amp; Support inklusive. Weiterer PC mit eigenem Datenbestand (Zweitplatz): Betriebsmanager 190 €, Händlermanager 99 € – bitte unter „Nachricht“ angeben. Weitere Büro-PCs im selben Netzwerk arbeiten beim Betriebsmanager im Browser und kosten nichts.</p>
+<p class="klein">Einmalpreis. Betriebsmanager und Reinigungsmanager Team zum Einführungspreis für die ersten 20 Betriebe bzw. bis 30.06.2027. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. 12 Monate Neuerungen &amp; Support inklusive. Weiterer PC mit eigenem Datenbestand (Zweitplatz): Betriebsmanager 190 €, Händlermanager 99 € – bitte unter „Nachricht“ angeben. Weitere Büro-PCs im selben Netzwerk arbeiten beim Betriebs- und Reinigungsmanager im Browser und kosten nichts.</p>
 <button type="submit" class="knopf voll" data-weg="mail">Bestellung per E-Mail senden</button>
 <button type="submit" class="knopf rand" data-weg="whatsapp">Per WhatsApp senden</button>
 <button type="submit" class="knopf rand" data-weg="kopieren">Bestelltext kopieren</button>
@@ -175,6 +182,8 @@ footer{border-top:1px solid var(--linie);background:#fff;padding:22px;text-align
 var f=document.getElementById('bestellung'),weg='mail';
 var p=new URLSearchParams(location.search);
 if(p.get('p')==='hm'){f.elements.programm.value='hm';}
+if(p.get('p')==='rm'){f.elements.programm.value='rm';}
+if(p.get('paket')==='team'){f.elements.rm_paket.value='team';}
 if(p.get('paket')==='komplett'){f.elements.bm_paket.value='komplett';f.elements.hm_paket.value='komplett';}
 if(p.get('zahlung')==='raten'){f.elements.zahlung.value='Ratenzahlung (12 Monatsraten)';}
 function eur(n){return n===0?'inklusive':n.toLocaleString('de-DE')+' €'}
@@ -189,10 +198,16 @@ function daten(){
       for(var i=1;i<g.length;i++)posten.push(['Weiteres Gewerk: '+g[i],250]);
       posten.push(['Finanzen & Personalkosten (Einführungsaktion, dauerhaft inklusive)',0]);
     }
+  }else if(prog==='rm'){
+    if(f.elements.rm_paket.value==='team'){posten.push(['MG Reinigungsmanager Team (Einführungspreis statt 999 €)',799]);}
+    else{posten.push(['MG Reinigungsmanager Solo',499]);}
+  }
+  if(prog==='bm'||prog==='rm'){
     var e=f.elements.einrichtung.value;
     if(e==='fern')posten.push(['Einrichtung per Fernwartung',149]);
     if(e==='vorort')posten.push(['Einrichtung vor Ort (inkl. 25 km Anfahrt, darüber 0,50 €/km)',249]);
-  }else{
+  }
+  if(prog==='hm'){
     var bs=[].slice.call(f.querySelectorAll('input[name=baustein]:checked'));
     if(bs.length===2){f.elements.hm_paket.value='komplett';bs.forEach(function(x){x.checked=false});}
     if(f.elements.hm_paket.value==='komplett'){posten.push(['MG Händlermanager Komplett',449]);}
@@ -205,7 +220,7 @@ function zeigen(){
   var d=daten();document.body.className=d.prog;
   document.getElementById('gewerke').style.display=(d.prog==='bm'&&f.elements.bm_paket.value==='grund')?'block':'none';
   document.getElementById('bausteine').style.display=(d.prog==='hm'&&f.elements.hm_paket.value==='grund')?'block':'none';
-  if(d.prog==='hm'&&f.elements.zahlung.value.indexOf('Raten')===0)f.elements.zahlung.value='Überweisung';
+  if(d.prog!=='bm'&&f.elements.zahlung.value.indexOf('Raten')===0)f.elements.zahlung.value='Überweisung';
   document.getElementById('posten').innerHTML=d.posten.map(function(x){return '<div class="zeile"><span>'+x[0]+'</span><b>'+eur(x[1])+'</b></div>'}).join('');
   document.getElementById('summe').textContent=eur(d.summe);
   var rt=document.getElementById('ratentext'),r=f.elements.zahlung.value.indexOf('Raten')===0;
@@ -223,7 +238,7 @@ f.addEventListener('submit',function(ev){ev.preventDefault();
   'Zahlung: '+f.elements.zahlung.value+(f.elements.zahlung.value.indexOf('Raten')===0?' – '+document.getElementById('ratentext').textContent:'')+'\n\n'+
   'Firma: '+v('firma')+'\nAnsprechpartner: '+v('name')+'\nAnschrift: '+v('strasse')+', '+v('plz')+' '+v('ort')+'\nE-Mail: '+v('email')+'\nTelefon: '+v('telefon')+'\nUSt-IdNr.: '+v('ustid')+'\nRechner-Kennung: '+v('hwid')+'\n\nNachricht:\n'+v('nachricht')+
   '\n\nBesteller-Status: Unternehmer i. S. d. § 14 BGB (kein Verbraucher)\nAGB & Lizenzbedingungen (Stand 29.11.2026, https://mgcommerce-online.de/agb.html) wurden akzeptiert.\nPreisangabe: Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.\n';
-  var titel='Bestellung '+(d.prog==='bm'?'MG Betriebsmanager':'MG Händlermanager')+' – '+v('firma');
+  var titel='Bestellung '+({bm:'MG Betriebsmanager',hm:'MG Händlermanager',rm:'MG Reinigungsmanager'}[d.prog])+' – '+v('firma');
   var okbox=document.getElementById('ok'),adr='bestellung\x40mgcommerce-online.de',voll=titel+'\n\n'+t,mailtext='Guten Tag,\n\nhiermit bestelle ich:\n\n'+t;
   function esc(x){return x.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
   function kopie(text,dann){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(function(){dann(true)},function(){dann(false)});}else{dann(false);}}
