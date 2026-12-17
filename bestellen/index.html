@@ -234,7 +234,7 @@ f.addEventListener('submit',function(ev){ev.preventDefault();
   var agb=f.elements.agb.checked;f.elements.agb.parentNode.style.color=agb?'':'#c0392b';if(!agb)ok=false;
   document.getElementById('fehler').hidden=ok;if(!ok){var x=f.querySelector('.falsch');(x||f.elements.agb).focus();return;}
   var d=daten();function v(n){return (f.elements[n].value||'').trim()||'–'}
-  var t='Bestellung\n\n'+d.posten.map(function(x){return '• '+x[0]+': '+eur(x[1])}).join('\n')+'\nSumme: '+eur(d.summe)+' (einmalig, gemäß § 19 UStG ohne USt.)\n'+
+  var t='Bestellung\n\n'+d.posten.map(function(x){return '• '+x[0]+': '+eur(x[1])}).join('\n')+'\n'+(f.elements.zahlung.value.indexOf('Raten')===0?'Summe bei Einmalzahlung: '+eur(d.summe)+' (gemäß § 19 UStG ohne USt.)':'Summe: '+eur(d.summe)+' (einmalig, gemäß § 19 UStG ohne USt.)')+'\n'+
   'Zahlung: '+f.elements.zahlung.value+(f.elements.zahlung.value.indexOf('Raten')===0?' – '+document.getElementById('ratentext').textContent:'')+'\n\n'+
   'Firma: '+v('firma')+'\nAnsprechpartner: '+v('name')+'\nAnschrift: '+v('strasse')+', '+v('plz')+' '+v('ort')+'\nE-Mail: '+v('email')+'\nTelefon: '+v('telefon')+'\nUSt-IdNr.: '+v('ustid')+'\nRechner-Kennung: '+v('hwid')+'\n\nNachricht:\n'+v('nachricht')+
   '\n\nBesteller-Status: Unternehmer i. S. d. § 14 BGB (kein Verbraucher)\nAGB & Lizenzbedingungen (Stand 29.11.2026, https://mgcommerce-online.de/agb.html) wurden akzeptiert.\nPreisangabe: Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.\n';
