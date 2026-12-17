@@ -21,7 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Ratgeber von MG Commerce: E-Rechnung im Handwerk, Software kaufen oder mieten und weitere Fragen aus dem Büroalltag – verständlich erklärt.">
 <style>
-:root{--navy:#202124;--blau:#C2410C;--gelb:#EA5F00;--orange:#FF6C00;--grund:#ffffff;--karte:#ffffff;--linie:#e7e7ea;--text:#202124;--leise:#5f6368;--hell:#FFF1E6}
+:root{--navy:#202124;--blau:#C2410C;--gelb:#C84F00;--orange:#FF6C00;--grund:#ffffff;--karte:#ffffff;--linie:#e7e7ea;--text:#202124;--leise:#5f6368;--hell:#FFF1E6}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--text);background:var(--grund);font-size:17px;line-height:1.6}
@@ -43,7 +43,7 @@ section{padding:80px 0;scroll-margin-top:70px}
 .nav a:hover{color:var(--blau)}
 .knopf{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:1rem}
 .knopf.gelb{background:var(--gelb);color:#fff;font-size:1.1rem}
-.knopf.gelb:hover{background:#D95400;color:#fff}
+.knopf.gelb:hover{background:#B04400;color:#fff}
 .knopf.rand{border:1.5px solid var(--navy);color:var(--navy);background:transparent}
 .knopf.klein{min-height:40px;padding:8px 16px;font-size:.92rem}
 @media (max-width:860px){.nav a:not(.knopf){display:none}}
@@ -102,7 +102,7 @@ details p{color:var(--leise);padding:0 0 18px}
 .df-titel{font-weight:800;color:var(--navy);font-size:1.1rem}
 .demoform label{display:flex;flex-direction:column;gap:4px;font-size:.9rem;font-weight:600;color:var(--navy)}
 .demoform input,.demoform select,.demoform textarea{font:inherit;font-weight:400;font-size:1rem;padding:10px 12px;border:1.5px solid var(--linie);border-radius:10px;background:#fff;color:var(--text);width:100%;box-sizing:border-box}
-.demoform input:focus,.demoform select:focus,.demoform textarea:focus{outline:none;border-color:var(--blau)}
+.demoform input:focus,.demoform select:focus,.demoform textarea:focus{outline:none;border-color:var(--blau);box-shadow:0 0 0 3px rgba(200,79,0,.3)}
 .demoform .falsch{border-color:#c0392b}
 .df-zwei{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media (max-width:340px){.df-zwei{grid-template-columns:1fr}}
@@ -151,16 +151,16 @@ footer{padding:28px 0;text-align:center;font-size:.88rem;color:var(--leise)}
 #buerozeit h2{color:#fff}#buerozeit .titel p{color:#d0d0d6}
 .zahlen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .zahl{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:24px}
-.zahl b{display:block;font-size:2.6rem;line-height:1.05;color:var(--gelb);font-weight:800}
+.zahl b{display:block;font-size:2.6rem;line-height:1.05;color:#FF9A52;font-weight:800}
 .zahl p{margin:8px 0 0;color:#e2e2e6;font-size:.98rem}.zahl small{display:block;margin-top:8px;color:#b8b8be;font-size:.8rem}
 .rechner{margin-top:40px;background:#fff;color:var(--text,#1f2a3d);border-radius:20px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
 .rechner h3{margin:0 0 6px;color:var(--navy);font-size:1.3rem}.rechner label{display:block;margin-top:18px;font-weight:600;color:var(--navy)}
-.rechner input[type=range]{width:100%;accent-color:#EA5F00;margin-top:8px}.rechner output{font-weight:800;color:var(--blau)}
+.rechner input[type=range]{width:100%;accent-color:#C84F00;margin-top:8px}.rechner output{font-weight:800;color:var(--blau)}
 .m-bar{height:12px;background:#eef0f4;border-radius:99px;overflow:hidden;padding:0!important;border:0!important;margin:-4px 0 6px}
 .m-bar i{display:block;height:100%;background:#c0392b;border-radius:99px;transition:width .3s}.m-bar.mg i{background:#22a05a}
 .m-balken{border:0!important;padding-bottom:4px!important}
 .rechner label.m-check{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:.95rem;color:var(--text)}
-.m-check input{width:20px;height:20px;accent-color:#EA5F00;flex:none;margin-top:2px}
+.m-check input{width:20px;height:20px;accent-color:#C84F00;flex:none;margin-top:2px}
 .ergebnis{background:#f7f7f8;border:1px solid var(--linie);border-radius:16px;padding:22px}
 .ergebnis div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--linie);font-size:1.02rem}.ergebnis div:last-of-type{border:0}
 .ergebnis strong{color:var(--navy);font-size:1.2rem;white-space:nowrap}.ergebnis .gross strong{color:#22a05a;font-size:1.5rem}
@@ -215,7 +215,7 @@ body{padding-bottom:70px}
 .stromtab td:nth-child(2)::before{content:"Verbrauch: ";color:var(--leise)}.stromtab td:nth-child(3)::before{content:"Strom im Jahr: ";color:var(--leise)}
 .stromtab td:nth-child(4)::before{content:"Kosten im Jahr: ";color:var(--leise)}}
 details.aufklapp{margin-top:28px;background:#fff;border:1px solid var(--linie);border-radius:14px;padding:4px 20px}
-details.aufklapp>summary{cursor:pointer;font-weight:700;font-size:1.1rem;padding:14px 0;color:var(--blau,#EA5F00)}
+details.aufklapp>summary{cursor:pointer;font-weight:700;font-size:1.1rem;padding:14px 0;color:var(--blau,#C84F00)}
 details.aufklapp[open]{padding-bottom:20px}
 /* Rückmeldung beim Antippen (Apple-Stil): sofort beim Drücken, nicht erst beim Loslassen */
 .knopf,.produkt,a.zeile,.leiste a,.nav a,.menue a,summary{-webkit-tap-highlight-color:transparent}
@@ -281,7 +281,7 @@ html,body{overflow-x:clip}
 
 <header class="kopf">
 <div class="wrap">
-<a class="marke" href="../" aria-label="MG Commerce – Startseite"><img src="../bilder/marke/mg-commerce-logo.svg" alt="MG Commerce" height="26"></a><a class="produktname" href="./">Ratgeber</a>
+<a class="marke" href="../" aria-label="MG Commerce – Startseite"><img src="../bilder/marke/mg-commerce-logo.svg" alt="MG Commerce" width="120" height="26"></a><a class="produktname" href="./">Ratgeber</a>
 <nav class="nav" id="hauptmenue" aria-label="Hauptmenü">
 <a href="./">Alle Artikel</a><a href="../betriebsmanager/">Betriebsmanager</a><a href="../haendlermanager/">Händlermanager</a>
 <a class="knopf gelb klein" href="../betriebsmanager/#kontakt">Vorführung anfragen</a>

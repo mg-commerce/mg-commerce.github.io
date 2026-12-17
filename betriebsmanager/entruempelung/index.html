@@ -21,7 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Software für Entrümpelung und Haushaltsauflösung: Besichtigung mit m³, Angebot mit Ihren Preisen, Entsorgungsnachweise, Übergabeprotokoll. Kein Abo.">
 <style>
-:root{--navy:#202124;--blau:#C2410C;--gelb:#EA5F00;--orange:#FF6C00;--grund:#ffffff;--karte:#ffffff;--linie:#e7e7ea;--text:#202124;--leise:#5f6368;--hell:#FFF1E6}
+:root{--navy:#202124;--blau:#C2410C;--gelb:#C84F00;--orange:#FF6C00;--grund:#ffffff;--karte:#ffffff;--linie:#e7e7ea;--text:#202124;--leise:#5f6368;--hell:#FFF1E6}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--text);background:var(--grund);font-size:17px;line-height:1.6}
@@ -43,7 +43,7 @@ section{padding:80px 0;scroll-margin-top:70px}
 .nav a:hover{color:var(--blau)}
 .knopf{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:1rem}
 .knopf.gelb{background:var(--gelb);color:#fff;font-size:1.1rem}
-.knopf.gelb:hover{background:#D95400;color:#fff}
+.knopf.gelb:hover{background:#B04400;color:#fff}
 .knopf.rand{border:1.5px solid var(--navy);color:var(--navy);background:transparent}
 .knopf.klein{min-height:40px;padding:8px 16px;font-size:.92rem}
 @media (max-width:860px){.nav a:not(.knopf){display:none}}
@@ -102,7 +102,7 @@ details p{color:var(--leise);padding:0 0 18px}
 .df-titel{font-weight:800;color:var(--navy);font-size:1.1rem}
 .demoform label{display:flex;flex-direction:column;gap:4px;font-size:.9rem;font-weight:600;color:var(--navy)}
 .demoform input,.demoform select,.demoform textarea{font:inherit;font-weight:400;font-size:1rem;padding:10px 12px;border:1.5px solid var(--linie);border-radius:10px;background:#fff;color:var(--text);width:100%;box-sizing:border-box}
-.demoform input:focus,.demoform select:focus,.demoform textarea:focus{outline:none;border-color:var(--blau)}
+.demoform input:focus,.demoform select:focus,.demoform textarea:focus{outline:none;border-color:var(--blau);box-shadow:0 0 0 3px rgba(200,79,0,.3)}
 .demoform .falsch{border-color:#c0392b}
 .df-zwei{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media (max-width:340px){.df-zwei{grid-template-columns:1fr}}
@@ -151,16 +151,16 @@ footer{padding:28px 0;text-align:center;font-size:.88rem;color:var(--leise)}
 #buerozeit h2{color:#fff}#buerozeit .titel p{color:#d0d0d6}
 .zahlen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .zahl{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:24px}
-.zahl b{display:block;font-size:2.6rem;line-height:1.05;color:var(--gelb);font-weight:800}
+.zahl b{display:block;font-size:2.6rem;line-height:1.05;color:#FF9A52;font-weight:800}
 .zahl p{margin:8px 0 0;color:#e2e2e6;font-size:.98rem}.zahl small{display:block;margin-top:8px;color:#b8b8be;font-size:.8rem}
 .rechner{margin-top:40px;background:#fff;color:var(--text,#1f2a3d);border-radius:20px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
 .rechner h3{margin:0 0 6px;color:var(--navy);font-size:1.3rem}.rechner label{display:block;margin-top:18px;font-weight:600;color:var(--navy)}
-.rechner input[type=range]{width:100%;accent-color:#EA5F00;margin-top:8px}.rechner output{font-weight:800;color:var(--blau)}
+.rechner input[type=range]{width:100%;accent-color:#C84F00;margin-top:8px}.rechner output{font-weight:800;color:var(--blau)}
 .m-bar{height:12px;background:#eef0f4;border-radius:99px;overflow:hidden;padding:0!important;border:0!important;margin:-4px 0 6px}
 .m-bar i{display:block;height:100%;background:#c0392b;border-radius:99px;transition:width .3s}.m-bar.mg i{background:#22a05a}
 .m-balken{border:0!important;padding-bottom:4px!important}
 .rechner label.m-check{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:.95rem;color:var(--text)}
-.m-check input{width:20px;height:20px;accent-color:#EA5F00;flex:none;margin-top:2px}
+.m-check input{width:20px;height:20px;accent-color:#C84F00;flex:none;margin-top:2px}
 .ergebnis{background:#f7f7f8;border:1px solid var(--linie);border-radius:16px;padding:22px}
 .ergebnis div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--linie);font-size:1.02rem}.ergebnis div:last-of-type{border:0}
 .ergebnis strong{color:var(--navy);font-size:1.2rem;white-space:nowrap}.ergebnis .gross strong{color:#22a05a;font-size:1.5rem}
@@ -215,7 +215,7 @@ body{padding-bottom:70px}
 .stromtab td:nth-child(2)::before{content:"Verbrauch: ";color:var(--leise)}.stromtab td:nth-child(3)::before{content:"Strom im Jahr: ";color:var(--leise)}
 .stromtab td:nth-child(4)::before{content:"Kosten im Jahr: ";color:var(--leise)}}
 details.aufklapp{margin-top:28px;background:#fff;border:1px solid var(--linie);border-radius:14px;padding:4px 20px}
-details.aufklapp>summary{cursor:pointer;font-weight:700;font-size:1.1rem;padding:14px 0;color:var(--blau,#EA5F00)}
+details.aufklapp>summary{cursor:pointer;font-weight:700;font-size:1.1rem;padding:14px 0;color:var(--blau,#C84F00)}
 details.aufklapp[open]{padding-bottom:20px}
 /* Rückmeldung beim Antippen (Apple-Stil): sofort beim Drücken, nicht erst beim Loslassen */
 .knopf,.produkt,a.zeile,.leiste a,.nav a,.menue a,summary{-webkit-tap-highlight-color:transparent}
@@ -300,7 +300,7 @@ html,body{overflow-x:clip}
 
 <header class="kopf">
 <div class="wrap">
-<a class="marke" href="../../" aria-label="MG Commerce – Startseite"><img src="../../bilder/marke/mg-commerce-logo.svg" alt="MG Commerce" height="26"></a><a class="produktname" href="../">Betriebsmanager</a>
+<a class="marke" href="../../" aria-label="MG Commerce – Startseite"><img src="../../bilder/marke/mg-commerce-logo.svg" alt="MG Commerce" width="120" height="26"></a><a class="produktname" href="../">Betriebsmanager</a>
 <nav class="nav" id="hauptmenue" aria-label="Hauptmenü">
 <a href="#beispiel">Beispiel</a><a href="#funktionen">Funktionen</a><a href="#preise">Preise</a><a href="#fragen">Fragen</a><a href="../#gewerke">Alle Gewerke</a>
 <a class="knopf gelb klein" href="#kontakt">Vorführung anfragen</a>
@@ -330,7 +330,7 @@ html,body{overflow-x:clip}
 <div class="buehne" aria-label="Handy bei der Wohnungsauflösung: Besichtigung, Kalkulation und Übergabe" role="img">
 <img class="buehnebild" src="../../bilder/betriebsmanager/held-entruempelung.jpg" alt="" width="1100" height="1096">
 <div class="toast t1"><span class="ic" style="background:#e3f2e6"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22a05a" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Besichtigung gespeichert</div>
-<div class="toast t2"><span class="ic" style="background:#FFF1E6"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#EA5F00" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M17 6a7 7 0 1 0 0 12"/><path d="M4 10h9M4 14h9"/></svg></span>Angebot ANG-2026-007 erstellt</div>
+<div class="toast t2"><span class="ic" style="background:#FFF1E6"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M17 6a7 7 0 1 0 0 12"/><path d="M4 10h9M4 14h9"/></svg></span>Angebot ANG-2026-007 erstellt</div>
 <div class="toast t3"><span class="ic" style="background:#fff4d9"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#b7791f" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg></span>Übergabeprotokoll als PDF</div>
 <div class="flaeche" aria-hidden="true"><div class="schirm ohne-tabs" style="height:397px;transform:matrix3d(1.61519,0,0,0,0,1.61529,0,0,0,0,1,0,403.017,267.888,0,1)"><span class="insel"></span><div class="bs"><div class="kl">Besichtigung · Hoffmann</div><div class="gr2">Waldweg 8</div><div class="kt"><div class="zl"><span>Räume</span><b>3 Zi., Küche, Bad, Keller</b></div><div class="zl"><span>Fläche</span><b>75 m²</b></div><div class="zl"><span>Volumen geschätzt</span><b>28 m³</b></div><div class="zl"><span>Etage</span><b>2. OG, ohne Aufzug</b></div><div class="zl"><span>Trageweg</span><b>25 m</b></div></div><div class="kt"><div class="auf ok"><i></i><span style="text-decoration:none;color:#1d1d1f">Halteverbotszone nötig</span></div><div class="auf ok"><i></i><span style="text-decoration:none;color:#1d1d1f">Besenreine Übergabe</span></div></div><div class="pf voll">Speichern &amp; kalkulieren</div></div><div class="bs"><div class="kl">Kalkulation</div><div class="gr2">2.683,50 € netto</div><div class="kt"><div class="zl"><span>Räumung 28 m³</span><b>1.176,00 €</b></div><div class="zl"><span>Entsorgung 28 m³</span><b>1.260,00 €</b></div><div class="zl"><span>Halteverbotszone</span><b>120,00 €</b></div><div class="zl"><span>Besenrein 75 m²</span><b>187,50 €</b></div><div class="zl"><span>Wertanrechnung</span><b>−150,00 €</b></div></div><div class="pf voll">Angebot erstellen</div></div><div class="bs"><div class="kl">Übergabe · Waldweg 8</div><div class="gr2">Übergabeprotokoll</div><div class="kt"><span class="ub">Zustand</span><b>Geräumt und besenrein</b></div><div class="kt"><div class="zl"><span>Strom</span><b>48.213 kWh</b></div><div class="zl"><span>Wasser</span><b>1.042 m³</b></div><div class="zl"><span>Schlüssel übergeben</span><b>2</b></div><div class="zl"><span>Übernommen von</span><b>S. Hoffmann</b></div></div><div class="pf voll">Protokoll erzeugen</div></div></div></div>
 </div>
@@ -416,8 +416,8 @@ html,body{overflow-x:clip}
 </div>
 <div class="kontaktkarte">
 <div style="font-weight:700;font-size:1.2rem;color:var(--navy)">MG Commerce</div>
-<a class="zeile" href="tel:+491795498071"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EA5F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>0179 5498071</a>
-<a class="zeile" href="#kontakt" data-mail="info" data-q="?subject=Vorf%C3%BChrung%20MG%20Betriebsmanager%20Entr%C3%BCmpelung"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EA5F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><span data-adr="info">info [at] mgcommerce-online.de</span></a>
+<a class="zeile" href="tel:+491795498071"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>0179 5498071</a>
+<a class="zeile" href="#kontakt" data-mail="info" data-q="?subject=Vorf%C3%BChrung%20MG%20Betriebsmanager%20Entr%C3%BCmpelung"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><span data-adr="info">info [at] mgcommerce-online.de</span></a>
 <form id="demoform" class="demoform" novalidate>
 <div class="df-titel">Demo anfragen</div>
 <div class="df-zwei">

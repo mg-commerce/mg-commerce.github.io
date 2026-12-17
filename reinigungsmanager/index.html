@@ -17,7 +17,7 @@
 <meta property="og:description" content="Software für Gebäudereinigung: Objekte, Reinigungspläne, Einsatzplanung, Handy-App mit Leistungsnachweis und Rechnungen. Einmal kaufen, kein Abo.">
 <meta name="description" content="Software für Gebäudereinigung: Objekte, Reinigungspläne, Einsatzplanung, Handy-App mit Leistungsnachweis und Rechnungen. Einmal kaufen, kein Abo.">
 <style>
-:root{--navy:#202124;--blau:#C2410C;--gelb:#EA5F00;--orange:#FF6C00;--grund:#ffffff;--karte:#ffffff;--linie:#e7e7ea;--text:#202124;--leise:#5f6368;--hell:#FFF1E6;--gruen:#1f7a3d;--gruenhell:#e3f2e6;--rot:#b42318}
+:root{--navy:#202124;--blau:#C2410C;--gelb:#C84F00;--orange:#FF6C00;--grund:#ffffff;--karte:#ffffff;--linie:#e7e7ea;--text:#202124;--leise:#5f6368;--hell:#FFF1E6;--gruen:#1f7a3d;--gruenhell:#e3f2e6;--rot:#b42318}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--text);background:var(--grund);font-size:17px;line-height:1.6}
@@ -39,7 +39,7 @@ section{padding:76px 0;scroll-margin-top:70px}
 .nav a:hover{color:var(--blau)}
 .knopf{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:1rem}
 .knopf.gelb{background:var(--gelb);color:#fff;font-size:1.1rem}
-.knopf.gelb:hover{background:#D95400;color:#fff}
+.knopf.gelb:hover{background:#B04400;color:#fff}
 .knopf.rand{border:1.5px solid var(--navy);color:var(--navy);background:transparent}
 .knopf.klein{min-height:40px;padding:8px 16px;font-size:.92rem}
 @media (max-width:860px){.nav a:not(.knopf){display:none}}
@@ -121,7 +121,7 @@ footer{padding:34px 0 90px;text-align:center;color:var(--leise);font-size:.92rem
 .leiste-mobil{display:none}
 @media (max-width:860px){.leiste-mobil{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--linie);padding:10px 12px;gap:10px}
 .leiste-mobil a{flex:1;text-align:center;padding:12px;border-radius:12px;font-weight:700;text-decoration:none}
-.leiste-mobil .anruf{border:1.5px solid var(--navy);color:var(--navy)}.leiste-mobil .laden{background:var(--gelb);color:var(--navy)}}
+.leiste-mobil .anruf{border:1.5px solid var(--navy);color:var(--navy)}.leiste-mobil .laden{background:var(--gelb);color:#fff}}
 /* Rückmeldung beim Antippen (Apple-Stil): sofort beim Drücken, nicht erst beim Loslassen */
 .knopf,.produkt,a.zeile,.leiste a,.nav a,.menue a,summary{-webkit-tap-highlight-color:transparent}
 .knopf{transition:transform 100ms ease-out,background-color 120ms ease-out,box-shadow 120ms ease-out}
@@ -160,7 +160,7 @@ html,body{overflow-x:clip}
 
 <header class="kopf">
 <div class="wrap">
-<a class="marke" href="../" aria-label="MG Commerce – Startseite"><img src="../bilder/marke/mg-commerce-logo.svg" alt="MG Commerce" height="26"></a><a class="produktname" href="#start">Reinigungsmanager</a>
+<a class="marke" href="../" aria-label="MG Commerce – Startseite"><img src="../bilder/marke/mg-commerce-logo.svg" alt="MG Commerce" width="120" height="26"></a><a class="produktname" href="#start">Reinigungsmanager</a>
 <nav class="nav" aria-label="Hauptmenü">
 <a href="#funktionen">Funktionen</a>
 <a href="#handy">Handy-App</a>

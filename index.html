@@ -28,7 +28,7 @@ if(alt.indexOf(h)>=0)location.replace('betriebsmanager/'+location.hash);})();
 <meta name="description" content="Software ohne Abo für Handwerk, Online-Handel und Reinigungsfirmen: einmal kaufen, Daten auf Ihrem PC, persönliche Hilfe aus dem Rems-Murr-Kreis.">
 <meta name="theme-color" content="#FF6C00">
 <style>
-:root{--orange:#FF6C00;--knopf:#EA5F00;--knopf-hover:#D95400;--orange-text:#C2410C;--zart:#FFF1E6;--anthrazit:#202124;--text:#202124;--leise:#5f6368;--linie:#e7e7ea;--grau:#f5f5f7}
+:root{--orange:#FF6C00;--knopf:#C84F00;--knopf-hover:#B04400;--orange-text:#C2410C;--zart:#FFF1E6;--anthrazit:#202124;--text:#202124;--leise:#5f6368;--linie:#e7e7ea;--grau:#f5f5f7}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--text);background:#fff;font-size:17px;line-height:1.6}
@@ -62,7 +62,7 @@ section{scroll-margin-top:72px}
 .held::before{content:"";position:absolute;right:-180px;top:-120px;width:760px;height:760px;background:linear-gradient(135deg,rgba(255,108,0,.16),rgba(255,108,0,0) 60%);transform:rotate(18deg);border-radius:80px}
 .held .wrap{position:relative;display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
 .held h1{font-size:clamp(2.1rem,3.8vw,3.1rem);font-weight:800}
-.held h1 em{font-style:normal;color:var(--orange)}
+.held h1 em{font-style:normal;color:var(--knopf)}
 .held .lead{font-size:1.2rem;color:#3c4043;margin:22px 0 30px;max-width:540px}
 .knoepfe{display:flex;flex-wrap:wrap;gap:14px}
 /* Geräte */
@@ -79,7 +79,7 @@ section{scroll-margin-top:72px}
 .produkt.breit{grid-column:1/-1;grid-template-columns:1fr 1.15fr}
 .produkt{position:relative;display:grid;grid-template-columns:1fr 205px;gap:22px;align-items:center;background:#fff;border:1px solid var(--linie);border-radius:22px;padding:30px;box-shadow:0 10px 30px rgba(32,33,36,.06);text-decoration:none;color:var(--text);transition:box-shadow .2s,transform .2s}
 .produkt:hover{box-shadow:0 18px 40px rgba(32,33,36,.12);transform:translateY(-2px)}
-.etikett{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:6px}
+.etikett{display:inline-block;background:var(--knopf);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:6px}
 .produkt h2{font-size:1.65rem;white-space:nowrap;margin:14px 0 10px}
 .produkt p{color:#3c4043;font-size:1rem}
 .mehr{white-space:nowrap;display:inline-flex;gap:8px;align-items:center;margin-top:20px;font-weight:700;color:#fff;background:var(--knopf);border-radius:10px;padding:10px 16px;min-height:44px;font-size:.95rem;transition:background-color 120ms ease-out}.produkt:hover .mehr{background:var(--knopf-hover)}
@@ -110,7 +110,7 @@ section{scroll-margin-top:72px}
 .team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:32px;max-width:900px}
 .mensch{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--linie,#e7e7ea);border-radius:18px;padding:18px}
 .mensch img{width:104px;height:104px;border-radius:50%;object-fit:cover;flex:0 0 auto}
-.mensch b{display:block;font-size:1.08rem;color:#202124}.mensch .rolle{display:block;color:var(--orange);font-weight:600;font-size:.9rem;margin-top:2px}
+.mensch b{display:block;font-size:1.08rem;color:#202124}.mensch .rolle{display:block;color:var(--orange-text);font-weight:600;font-size:.9rem;margin-top:2px}
 .ueber .mensch p{margin-top:6px;font-size:.95rem}
 @media (max-width:760px){.team{grid-template-columns:1fr}.mensch img{width:84px;height:84px}}
 .siegel{width:150px;height:150px;border-radius:36px;background:var(--orange);display:flex;align-items:center;justify-content:center;box-shadow:0 18px 40px rgba(255,108,0,.25)}
@@ -207,7 +207,7 @@ html,body{overflow-x:clip}
 .aktuell a{display:flex;gap:14px;align-items:flex-start;text-decoration:none;color:inherit;background:#FFF6EF;border:1px solid #f6d3b8;border-radius:16px;padding:16px 18px;transition:box-shadow .2s}
 .aktuell a:hover{box-shadow:0 10px 30px rgba(32,33,36,.08)}
 .aktuell .ic{flex:0 0 36px;height:36px;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center}
-.aktuell small{display:block;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--orange)}
+.aktuell small{display:block;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--orange-text)}
 .aktuell b{display:block;color:#202124;margin:2px 0 3px}
 .aktuell span{color:#5f6368;font-size:.92rem}
 @media (max-width:760px){.aktuell .zwei{grid-template-columns:1fr}}
@@ -293,7 +293,7 @@ html,body{overflow-x:clip}
 </div>
 <div class="d-laptop" aria-hidden="true">
 <div class="d-schirm"><div class="d-buehne"><div class="d-prisma" id="d-prisma">
-<img class="d-seite" src="bilder/start/dreh-haendlermanager.jpg" alt="" width="1280" height="800">
+<img class="d-seite" src="bilder/start/dreh-haendlermanager.jpg" alt="" width="1280" height="800" fetchpriority="high">
 <img class="d-seite" src="bilder/start/dreh-betriebsmanager.jpg" alt="" width="1250" height="781">
 <img class="d-seite" src="bilder/start/dreh-reinigungsmanager.jpg" alt="" width="800" height="500">
 </div></div></div>
@@ -470,7 +470,7 @@ html,body{overflow-x:clip}
 <li>Vor jedem Update werden Ihre Daten automatisch gesichert</li>
 </ul>
 <div class="team">
-<div class="mensch"><img src="bilder/team/manuela-geisler.jpg" alt="Manuela Geisler" width="400" height="400" loading="lazy"><div><b>Manuela Geisler</b><span class="rolle">Inhaberin</span><p>Führt selbst den Online-Handel <a href="https://helmfuchs.de/" target="_blank" rel="noopener" style="color:var(--orange);font-weight:600">helmfuchs.de</a> und weiß, wie viel Zeit Belege, Gebühren und Steuer kosten. Daraus entstand der Händlermanager.</p></div></div>
+<div class="mensch"><img src="bilder/team/manuela-geisler.jpg" alt="Manuela Geisler" width="400" height="400" loading="lazy"><div><b>Manuela Geisler</b><span class="rolle">Inhaberin</span><p>Führt selbst den Online-Handel <a href="https://helmfuchs.de/" target="_blank" rel="noopener" style="color:var(--orange-text);font-weight:600">helmfuchs.de</a> und weiß, wie viel Zeit Belege, Gebühren und Steuer kosten. Daraus entstand der Händlermanager.</p></div></div>
 <div class="mensch"><img src="bilder/team/dirk.jpg" alt="Dirk S., Lackierermeister" width="400" height="400" loading="lazy"><div><b>Dirk S.</b><span class="rolle">Maler &amp; Lackierer, Lackierermeister, Messtechniker</span><p>Hat den Betriebsmanager federführend entwickelt – zusammen mit Malergeselle Maurice aus der Praxis.</p></div></div>
 </div>
 </div>
