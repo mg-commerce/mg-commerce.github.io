@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js');</script>
 <link rel="canonical" href="https://mgcommerce-online.de/haendlermanager/">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
@@ -19,284 +20,119 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="eBay, Shopify, Amazon &amp; Etsy im Griff: Verkäufe, Lager, Rechnungen und Gewinn nach Gebühren. Einmal kaufen, Daten auf Ihrem PC. 28 Tage kostenlos testen.">
-<style>
-:root{--navy:#202124;--blau:#C2410C;--gelb:#C84F00;--orange:#FF6C00;--grund:#ffffff;--karte:#ffffff;--linie:#e7e7ea;--text:#202124;--leise:#5f6368;--hell:#FFF1E6;--gruen:#1f7a3d;--gruenhell:#e3f2e6;--rot:#b42318}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--text);background:var(--grund);font-size:17px;line-height:1.6}
-a{color:var(--blau)}a:hover{color:#9A3412}
-h1,h2,h3{color:var(--navy);line-height:1.15;margin:0}
-h1{font-size:clamp(2.2rem,5vw,3.3rem);letter-spacing:-.01em}
-h2{font-size:clamp(1.7rem,3.4vw,2.3rem);letter-spacing:-.01em}
-h3{font-size:1.12rem}
-p{margin:0}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-section{padding:76px 0;scroll-margin-top:70px}
-.kopf{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linie)}
-.kopf .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.produktname{font-weight:700;color:var(--navy);text-decoration:none;border-left:1px solid var(--linie);padding-left:14px;margin-right:auto;white-space:nowrap}.marke img{display:block;height:26px;width:auto}
-.marke{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy);text-decoration:none;font-size:1.05rem}
-.marke .icon{width:34px;height:34px;border-radius:9px;background:var(--navy);display:flex;align-items:center;justify-content:center}
-.nav{display:flex;gap:22px;align-items:center}
-.nav a{color:var(--text);text-decoration:none;font-size:.95rem}
-.nav a:hover{color:var(--blau)}
-.knopf{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:1rem}
-.knopf.gelb{background:var(--gelb);color:#fff;font-size:1.1rem}
-.knopf.gelb:hover{background:#B04400;color:#fff}
-.knopf.rand{border:1.5px solid var(--navy);color:var(--navy);background:transparent}
-.knopf.klein{min-height:40px;padding:8px 16px;font-size:.92rem}
-@media (max-width:860px){.nav a:not(.knopf){display:none}}
-.marke,.knopf{white-space:nowrap}
-@media (max-width:420px){.marke{font-size:.95rem}.kopf .knopf.klein{padding:8px 12px;font-size:.85rem}}
-@media (max-width:560px){.kopf .nav{display:none}}
-.held{padding:64px 0 60px}
-.held .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-@media (max-width:900px){.held .wrap{grid-template-columns:1fr}}
-.eyebrow{display:inline-block;background:var(--hell);color:var(--blau);font-weight:600;font-size:.9rem;padding:6px 12px;border-radius:999px;margin-bottom:18px}
-.held p.lead{font-size:1.18rem;color:var(--leise);margin:18px 0 28px;max-width:560px}
-.knoepfe{display:flex;flex-wrap:wrap;gap:12px}
-.vertrauen{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:24px;color:var(--leise);font-size:.95rem}
-.vertrauen span{display:flex;align-items:center;gap:8px}
-.haken{width:20px;height:20px;border-radius:50%;background:var(--gruenhell);display:inline-flex;align-items:center;justify-content:center;flex:0 0 20px}
-.klein-hinweis{font-size:.85rem;color:var(--leise);margin-top:10px}
-.warnhilfe{margin-top:22px;background:var(--hell);border:1px solid #f6d3b8;border-radius:16px;padding:22px 24px}
-.warnhilfe h3{margin:0 0 6px;font-size:1.1rem}.warnhilfe>p{margin:0;color:var(--leise)}
-.warnschritte{list-style:none;counter-reset:s;margin:16px 0 4px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.warnschritte li{counter-increment:s;background:#fff;border:1px solid var(--linie);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;position:relative}
-.warnschritte li:before{content:counter(s);position:absolute;top:-10px;left:-10px;width:28px;height:28px;border-radius:50%;background:var(--orange);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
-.warnschritte img{width:100%;max-width:340px;height:auto;border:1px solid var(--linie);border-radius:8px;align-self:center}
-.warnschritte .ohnebild{font-size:2rem;text-align:center}
-@media (max-width:700px){.warnschritte{grid-template-columns:1fr}}
-/* Programm-Skizze (keine echte Bildschirmaufnahme) */
-.skizze{background:#f3f5f9;border:1px solid var(--linie);border-radius:18px;padding:16px;box-shadow:0 12px 40px rgba(32,33,36,.10)}
-.skizze .leiste{display:flex;gap:6px;margin-bottom:12px}.skizze .leiste i{width:10px;height:10px;border-radius:50%;background:#d5d9e1;display:block}
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.kpi{background:#fff;border-radius:12px;padding:10px 12px;border:1px solid #e8ebf1}
-.kpi small{display:block;color:var(--leise);font-size:.72rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.kpi b{display:block;font-size:1.15rem;color:var(--navy)}
-.kpi em{font-style:normal;font-size:.7rem;color:var(--gruen);white-space:nowrap}
-.fin{background:#fff;border-radius:12px;padding:12px 14px;border:1px solid #e8ebf1;margin-top:8px}
-.fin .k{font-weight:700;font-size:.85rem;color:var(--navy);margin-bottom:6px}
-.fin .reihe{display:grid;grid-template-columns:auto auto auto auto auto 1fr;align-items:center;gap:8px}
-.fin .z small{display:block;color:var(--leise);font-size:.7rem}.fin .z b{font-size:.98rem;color:var(--navy);white-space:nowrap}
-.fin .op{color:#9aa3b2;font-size:1.2rem}
-.fin .gewinn b{background:var(--gruenhell);color:var(--gruen);padding:1px 8px;border-radius:8px}
-.fin .steuer{justify-self:end;border-left:1px solid #e8ebf1;padding-left:12px;font-size:.72rem;color:var(--leise);min-width:128px}
-.fin .steuer div{display:flex;justify-content:space-between;gap:10px}.fin .steuer b{color:var(--navy)}
-.zeilen{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
-.zeile{background:#fff;border-radius:12px;padding:10px 12px;border:1px solid #e8ebf1;font-size:.75rem}
-.zeile .t{font-weight:700;color:var(--navy);font-size:.8rem;margin-bottom:4px}
-.zeile div{display:flex;justify-content:space-between;gap:8px;color:var(--leise);padding:2px 0}
-.punkt{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
-.skizze-hinweis{text-align:center;color:var(--leise);font-size:.8rem;margin-top:8px}
-@media (max-width:620px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.zeilen{grid-template-columns:1fr}.fin .reihe{grid-template-columns:auto auto auto auto auto}.fin .steuer{grid-column:1/-1;justify-self:stretch;border-left:0;padding-left:0;border-top:1px solid #e8ebf1;padding-top:6px}}
-.titel{max-width:700px;margin-bottom:38px}
-.titel p{color:var(--leise);margin-top:12px;font-size:1.08rem}
-.raster{display:grid;gap:20px}
-.r3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.r2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.r4{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media (max-width:900px){.r3,.r2,.r4{grid-template-columns:1fr}}
-.karte{background:var(--karte);border:1px solid var(--linie);border-radius:16px;padding:24px}
-.karte p{color:var(--leise);margin-top:8px}
-.karte ul{margin:10px 0 0;padding-left:18px;color:var(--leise)}
-.symbol{width:44px;height:44px;border-radius:12px;background:var(--hell);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
-.hell{background:#fff;border-top:1px solid var(--linie);border-bottom:1px solid var(--linie)}
-.band{background:var(--navy);color:#fff}
-.band h2{color:#fff}.band p{color:#cdd6e6}
-.band .karte{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
-.band .karte h3{color:#fff}.band .karte p{color:#cdd6e6}.band .karte a{color:#FF9A52}
-.schritt{display:flex;gap:16px;align-items:flex-start}
-.nr{flex:0 0 40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
-.preis{display:flex;flex-direction:column}
-.preis .betrag{font-size:2.3rem;font-weight:800;color:var(--navy);margin:8px 0 2px}
-.preis .betrag small{font-size:1rem;font-weight:600;color:var(--leise)}
-.preis ul{flex:1}
-.preis.beliebt{border:2px solid var(--gelb);position:relative}
-.preis.beliebt:before{content:"Beliebt";position:absolute;top:-13px;left:20px;background:var(--gelb);color:var(--navy);font-weight:700;font-size:.8rem;padding:3px 10px;border-radius:999px}
-.zusatz{margin-top:22px;color:var(--leise);font-size:.95rem}
-.zusatz b{color:var(--text)}
-details{background:#fff;border:1px solid var(--linie);border-radius:14px;padding:16px 20px;margin-bottom:12px}
-summary{cursor:pointer;font-weight:700;color:var(--navy)}
-details p{color:var(--leise);margin-top:10px}
-.kontakt .karte{display:flex;flex-direction:column;gap:6px}
-footer{padding:34px 0 90px;text-align:center;color:var(--leise);font-size:.92rem;border-top:1px solid var(--linie)}
-.leiste-mobil{display:none}
-@media (max-width:860px){.leiste-mobil{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--linie);padding:10px 12px;gap:10px}
-.leiste-mobil a{flex:1;text-align:center;padding:12px;border-radius:12px;font-weight:700;text-decoration:none}
-.leiste-mobil .anruf{border:1.5px solid var(--navy);color:var(--navy)}.leiste-mobil .laden{background:var(--gelb);color:#fff}}
-/* Rückmeldung beim Antippen (Apple-Stil): sofort beim Drücken, nicht erst beim Loslassen */
-.knopf,.produkt,a.zeile,.leiste a,.nav a,.menue a,summary{-webkit-tap-highlight-color:transparent}
-.knopf{transition:transform 100ms ease-out,background-color 120ms ease-out,box-shadow 120ms ease-out}
-.knopf:active{transform:scale(.97)}
-a.zeile,.leiste a,.menue a{transition:opacity 100ms ease-out}
-a.zeile:active,.leiste a:active,.menue a:active{opacity:.65}
-.galerie{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:30px}
-.galerie figure{margin:0}.galerie .gross{grid-column:1/-1}
-.galerie img{width:100%;height:auto;border:1px solid var(--linie);border-radius:12px;display:block;box-shadow:0 6px 20px rgba(32,33,36,.07)}
-.galerie figcaption{font-weight:600;margin-bottom:10px;color:var(--navy);font-size:.95rem}
-@media (max-width:860px){.galerie{grid-template-columns:1fr}}
-.galerie a:active img,.bild a:active img{transform:scale(.99)}
-:focus-visible{outline:3px solid rgba(255,108,0,.55);outline-offset:3px;border-radius:6px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}
-.knopf,.produkt,a.zeile,.leiste a,.menue a{transition:none!important}
-.knopf:active,.produkt:active,.produkt:hover{transform:none!important}}
-h1{letter-spacing:-.02em}
-.heldbild img{display:block;width:100%;height:auto}
-@media (min-width:961px){.heldbild{margin-right:-50px}}
-
-html,body{overflow-x:clip}
-.brauche{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:14px}
-.brauche div{background:#fff;border:1px solid var(--linie);border-radius:14px;padding:14px 16px}
-.brauche b{display:block;color:var(--navy);margin-bottom:4px}
-.brauche span{color:var(--leise);font-size:.92rem}
-@media (max-width:860px){.brauche{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:460px){.brauche{grid-template-columns:1fr}}
-</style>
+<meta name="theme-color" content="#0E1116">
+<link rel="preload" href="../schrift/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../bilder/haendlermanager/hm-uebersicht.jpg?v=1" as="image" fetchpriority="high">
+<link rel="stylesheet" href="../design.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MG Händlermanager", "url": "https://mgcommerce-online.de/haendlermanager/", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11", "description": "Software für Online-Händler (eBay, Shopify, Amazon, Etsy): Verkäufe, Lager, Einkauf und Gewinn im Blick. Einmalkauf ohne Abo, keine Kosten pro Verkauf, läuft lokal auf einem Windows-PC. 28 Tage kostenlos testen. 12 Monate Neuerungen & Support inklusive.", "publisher": {"@type": "Organization", "@id": "https://mgcommerce-online.de/#firma", "name": "MG Commerce", "url": "https://mgcommerce-online.de/"}, "offers": [{"@type": "Offer", "name": "Grundpaket", "price": "349.00", "priceCurrency": "EUR", "url": "https://mgcommerce-online.de/bestellen/?p=hm", "availability": "https://schema.org/InStock", "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business"}, {"@type": "Offer", "name": "Komplett (inkl. Compliance sowie Steuer & Abschluss)", "price": "449.00", "priceCurrency": "EUR", "url": "https://mgcommerce-online.de/bestellen/?p=hm&paket=komplett", "availability": "https://schema.org/InStock", "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Für wen ist der Händlermanager gedacht?", "acceptedAnswer": {"@type": "Answer", "text": "Für kleine Online-Händler und Nebengewerbe, die über eBay, Shopify, Etsy, Amazon, Kaufland oder den eigenen Shop verkaufen – als Kleinunternehmer oder mit Umsatzsteuer. Das Programm ersetzt Excel-Listen und Zettelwirtschaft, nicht den Steuerberater."}}, {"@type": "Question", "name": "Brauche ich einen Mac oder läuft es im Browser?", "acceptedAnswer": {"@type": "Answer", "text": "Der Händlermanager ist ein Windows-Programm (Windows 10 oder 11). Die Bedienung sieht aus wie eine Webseite, läuft aber vollständig auf Ihrem PC."}}, {"@type": "Question", "name": "Was passiert nach den 28 Tagen Test?", "acceptedAnswer": {"@type": "Answer", "text": "Ihre Daten bleiben vollständig erhalten: Sie liegen als Excel-Tabellen und PDFs in Ihrem Ordner, und die Datensicherung im Programm bleibt erreichbar. Mit dem Freischalt-Code geht es nahtlos weiter – alles, was Sie im Test eingetragen haben, ist sofort wieder da."}}, {"@type": "Question", "name": "Muss ich jedes Jahr zahlen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Sie kaufen einmal. Die ersten 12 Monate sind alle Neuerungen und persönliche Hilfe inklusive. Danach können Sie die Software-Pflege verlängern – müssen aber nicht. Das Programm läuft unbegrenzt weiter."}}, {"@type": "Question", "name": "Kann ich meinen Shopify-Shop direkt anbinden?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Mit einer kleinen eigenen App in Ihrem Shopify-Konto (Anleitung im Programm, ca. 5 Minuten) holt der Händlermanager Bestellungen, Artikel und Shopify-Payments-Gebühren mit einem Klick – nur lesend. Im Shopify-Tarif Basic gibt Shopify eigenen Apps keine Kundenanschrift; die kommt dann über den Bestellungs-Export, den das Programm ebenfalls einliest."}}, {"@type": "Question", "name": "Funktioniert es auch mit Amazon und FBA?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Amazon-Gebührenrechnungen werden eingelesen und richtig als Inland mit 19 % gebucht, FBA-Sendungen über die Karton-Etiketten erfasst, und das Lager zeigt, wie viel Ware bei Amazon liegt."}}, {"@type": "Question", "name": "Kann ich meine bisherigen Daten übernehmen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Verkäufe übernehmen Sie über die Berichte von eBay, Shopify und PayPal oder direkt aus Shopify. Bestehende Excel-Tabellen für Einnahmen und Ausgaben lassen sich hochladen. Bei Fragen helfen wir gern."}}, {"@type": "Question", "name": "Kann ich die Software von der Steuer absetzen?", "acceptedAnswer": {"@type": "Answer", "text": "In der Regel ja, und zwar komplett im Jahr des Kaufs: Software für den Betrieb ist eine Betriebsausgabe. Für „Betriebs- und Anwendersoftware“ darf seit 2021 eine Nutzungsdauer von einem Jahr angesetzt werden (BMF-Schreiben vom 22.02.2022); zudem liegen die Pakete unter der Grenze für geringwertige Wirtschaftsgüter von 800 €. Die Software-Pflege ist eine laufende Betriebsausgabe. Weil MG Commerce Kleinunternehmer ist, enthält die Rechnung keine Umsatzsteuer – es gibt also keinen Vorsteuerabzug, abgesetzt wird der volle Betrag. Im Einzelfall entscheidet Ihr Steuerberater."}}, {"@type": "Question", "name": "Ist das eine Steuerberatung?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Das Programm bereitet Ihre Zahlen auf und erklärt typische Pflichten verständlich. Verbindliche Auskünfte gibt Ihr Steuerberater bzw. Ihr Finanzamt."}}]}</script>
 </head>
 <body>
-
 <header class="kopf">
 <div class="wrap">
-<a class="marke" href="../" aria-label="MG Commerce – Startseite"><img src="../bilder/marke/mg-commerce-logo.svg" alt="MG Commerce" width="120" height="26"></a><a class="produktname" href="#start">Händlermanager</a>
-<nav class="nav" aria-label="Hauptmenü">
+<div class="links"><a class="marke" href="../" aria-label="MG Commerce – Startseite"><img src="../bilder/marke/mg-commerce-logo-weiss.svg" alt="MG Commerce" width="150" height="33"></a><a class="produktname" href="#start">Händlermanager</a></div>
+<nav class="nav" id="hauptmenue" aria-label="Hauptmenü">
 <a href="#funktionen">Funktionen</a>
 <a href="#steuer">Steuer &amp; Pflichten</a>
 <a href="#preise">Preise</a>
 <a href="#fragen">Fragen</a>
-<a class="knopf gelb klein" href="#testen">Kostenlos testen</a>
+<a class="knopf voll klein" href="#testen">Kostenlos testen</a>
 </nav>
+<button class="menuknopf" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hauptmenue"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 </header>
 
 <main id="start">
-
-<section class="held">
-<div class="wrap">
+<section class="held produkt dunkel">
+<div class="wrap tour" id="tour">
 <div>
-<span class="eyebrow">Buchhaltungs- &amp; Lager-Software für eBay, Shopify, Amazon &amp; Etsy</span>
+<span class="plakette">Buchhaltungs- &amp; Lager-Software für eBay, Shopify, Amazon &amp; Etsy</span>
 <h1>Das Büro für Ihren Online-Handel.</h1>
 <p class="lead">Verkäufe aus eBay, Shopify, Amazon und PayPal übernehmen, Lager und Einkauf führen – und endlich sehen, was nach Gebühren, Porto und Steuern wirklich übrig bleibt.</p>
 <div class="knoepfe">
-<a class="knopf gelb" href="#testen">28 Tage kostenlos testen</a>
+<a class="knopf voll" href="#testen">28 Tage kostenlos testen</a>
 <a class="knopf rand" href="#funktionen">Was kann das Programm?</a>
 </div>
-<div class="vertrauen">
-<span><span class="haken"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Einmal kaufen, kein Pflicht-Abo</span>
-<span><span class="haken"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Daten bleiben auf Ihrem PC</span>
-<span><span class="haken"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Persönliche Hilfe aus dem Rems-Murr-Kreis</span>
+<div class="checks">
+<span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Einmal kaufen, kein Pflicht-Abo</span>
+<span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Daten bleiben auf Ihrem PC</span>
+<span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Persönliche Hilfe aus dem Rems-Murr-Kreis</span>
 </div>
 </div>
-
-<div class="heldbild"><img src="../bilder/haendlermanager/hm-monitor.jpg" alt="Übersicht im MG Händlermanager auf dem Bildschirm: Umsatz, Rohertrag, Gebühren, Lagerwert und was nach Steuern übrig bleibt" width="1000" height="647"><p class="skizze-hinweis">Echtes Bildschirmfoto mit dem Demo-Handel</p></div>
-</div>
-</section>
-
-<section class="hell" id="funktionen">
-<div class="wrap">
-<div class="titel">
-<h2>Alles, was neben dem Verkaufen anfällt – an einem Ort.</h2>
-<p>Statt Excel-Listen, Ordnern und fünf Browser-Tabs: ein Programm, das Ihre Zahlen zusammenführt und Sie an das Wichtige erinnert.</p>
-</div>
-<div class="raster r3">
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg></div>
-<h3>Verkäufe importieren statt abtippen</h3>
-<p>Berichte von eBay, Shopify, PayPal und Shopify Payments hochladen – oder Shopify direkt anbinden. Heruntergeladene Berichte findet das Programm selbst. Verkäufe, Gebühren, Porto und Erstattungen landen an der richtigen Stelle, ohne Doppelbuchungen.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
-<h3>Sehen, was wirklich übrig bleibt</h3>
-<p>Einnahmen minus Ausgaben, dazu Gebühren &amp; Porto je Plattform, Rohertrag, Marge je Kanal und eine Schätzung der Steuern. Der Preisrechner sagt, welchen Preis Sie für Ihre Wunschmarge brauchen.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><path d="M3.3 7L12 12l8.7-5"/><path d="M12 22V12"/></svg></div>
-<h3>Lager &amp; Einkauf mit Produktfotos</h3>
-<p>Bestand mit Ampel und Foto, Einkäufe mit Versand, Zoll und Einfuhr-USt – daraus der echte Stückpreis. Verkäufe buchen den Bestand automatisch ab.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg></div>
-<h3>Rechnungen aus dem Verkauf</h3>
-<p>Verkauf auswählen – Kunde, Anschrift, Bestellnummer, Betrag und Produktfoto sind schon eingetragen. Mit Ihrem Logo, Google-Bewertungs-QR-Code, als Kleinunternehmer oder mit Umsatzsteuer. Storno, Erstattung und Gutschrift mit einem Klick – mit Minus-Buchung und Ware zurück ins Lager.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
-<h3>Monatsabschluss für den Steuerberater</h3>
-<p>Ein Klick: Monatsbericht, Buchungslisten, Belege und – wenn Ihr Steuerberater DATEV nutzt – der Buchungsstapel als fertiges Paket. Mit GoBD-Protokoll und Verfahrensdokumentation.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4"/><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18"/></svg></div>
-<h3>Erinnert an Fristen und Aufgaben</h3>
-<p>Nachbestellen, Umsatzsteuer-Voranmeldung, Meldungen ans Verpackungsregister – und Ihre eigene To-do-Liste. Alles auf der Startseite unter „Zu erledigen“.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6M9 15l3 3 3-3"/></svg></div>
-<h3>Rechnungen hineinziehen statt abtippen</h3>
-<p>Eingangsrechnungen von Lieferanten, eBay, Amazon, Shopify oder Google als PDF hineinziehen – Datum, Betrag, Lieferant, Rechnungsnummer und Steuerart werden erkannt, auch viele auf einmal. Schon Gebuchtes wird nicht doppelt gebucht.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div>
-<h3>Amazon FBA im Blick</h3>
-<p>Karton-Etiketten aus Seller Central hineinziehen: Sendung, Kartons und Mengen werden erkannt, die Amazon-SKU dem Lagerartikel zugeordnet. Das Lager zeigt, wie viel Ware gerade bei Amazon liegt.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
-<h3>Marktplatz-Pflichten ohne Suchen</h3>
-<p>Ein Spickzettel für Amazon, Shopify und eBay zeigt, wo EPR-Nummern, Hersteller und verantwortliche Person (GPSR) einzutragen sind – mit Ihren Daten zum Kopieren. Das GPSR-Datenblatt entsteht per Klick.</p></div>
-</div>
-</div>
-</section>
-
-<section id="programm">
-<div class="wrap">
-<div class="titel" style="max-width:760px">
-<h2>Alles auf einen Blick.</h2>
-<p style="color:var(--leise);margin-top:14px;font-size:1.08rem">Die Startseite zeigt, was diesen Monat los ist: Umsatz, Rohertrag, Gebühren und Lagerwert, was nach Ausgaben und Steuern übrig bleibt, die letzten Verkäufe, den Lagerbestand und was als Nächstes zu erledigen ist. Ein Klick führt direkt zum Verkauf, zur Ausgabe oder zur Rechnung. Sechs Farbwelten und eine einstellbare Schriftgröße – so, wie es für Sie angenehm ist.</p>
-</div>
-<div class="galerie">
-<figure class="gross"><figcaption>Startseite: Zahlen des Monats, was übrig bleibt und was zu erledigen ist</figcaption><a href="../bilder/haendlermanager/hm-uebersicht.jpg?v=1"><img src="../bilder/haendlermanager/hm-uebersicht.jpg?v=1" width="1440" height="900" alt="Startseite des MG Händlermanagers mit Umsatz, Rohertrag, Gebühren, Lagerwert, Gewinn mit Steuer-Schätzung, Schnellzugriff, letzten Verkäufen, Lagerübersicht und Aufgaben" loading="lazy"></a></figure>
-<figure><figcaption>eBay-Bericht hochladen: erkennt neue Verkäufe, fehlende Gebühren und schon Gebuchtes</figcaption><a href="../bilder/haendlermanager/hm-import.jpg?v=1"><img src="../bilder/haendlermanager/hm-import-ausschnitt.jpg?v=1" width="900" height="900" alt="Import-Assistent mit erkanntem eBay-Transaktionsbericht, drei neuen Verkäufen und Kosten ohne Bestellung (Beispielnamen)" loading="lazy"></a></figure>
-<figure><figcaption>Auslandsrechnungen (§ 13b): was zu melden ist, mit ELSTER-Kennzahlen und Frist</figcaption><a href="../bilder/haendlermanager/hm-steuer-13b.jpg?v=1"><img src="../bilder/haendlermanager/hm-steuer-13b-ausschnitt.jpg?v=1" width="900" height="900" alt="Übersicht Auslandsrechnungen nach § 13b mit Betrag je Quartal, Kennzahl 46 und 47 und Fälligkeit" loading="lazy"></a></figure>
-<figure><figcaption>Pflichten-Check: Verpackung, Elektro, Batterien, Auslandsrechnungen</figcaption><a href="../bilder/haendlermanager/hm-pflichten.jpg?v=1"><img src="../bilder/haendlermanager/hm-pflichten-ausschnitt.jpg?v=1" width="900" height="900" alt="Pflichten-Check mit Fragen zum eigenen Handel und dem Stand bei LUCID, dualem System und Reverse-Charge" loading="lazy"></a></figure>
-<figure><figcaption>Lager mit Produktfotos und Bestandsampel</figcaption><a href="../bilder/haendlermanager/hm-lager.jpg?v=2"><img src="../bilder/haendlermanager/hm-lager-ausschnitt.jpg?v=2" width="900" height="900" alt="Lagerbestand mit Produktfotos, Artikeln, Kategorie, Bestand, Meldebestand und Hinweis auf knappe Artikel" loading="lazy"></a></figure>
-</div>
-<p style="text-align:center;color:var(--leise);font-size:.85rem;margin-top:14px">Aufnahmen aus dem Übungsmodus mit Beispieldaten · zum Vergrößern antippen</p>
-</div>
-</section>
-
-<section class="band" id="steuer">
-<div class="wrap">
-<div class="titel">
-<h2>Die Stolperfallen, die kaum jemand erklärt.</h2>
-<p>Viele kleine Händler erfahren erst vom Steuerberater oder vom Abmahnanwalt, was sie hätten tun müssen. Der Händlermanager erkennt die typischen Fälle und erklärt sie in einfachen Worten.</p>
-</div>
-<div class="raster r3">
-<div class="karte"><h3>Rechnungen aus dem Ausland</h3>
-<p>Werbung bei Meta und Google, oft auch Gebühren von Shopify oder Etsy: Diese Rechnungen kommen aus Irland ohne deutsche Umsatzsteuer – die 19 % müssen Sie selbst ans Finanzamt melden, auch als Kleinunternehmer. Das Programm liest Ihre Rechnungs-PDFs, erkennt den Fall, erinnert an die Voranmeldung und zeigt, welche Zahl in welches ELSTER-Feld gehört. eBay- und Amazon-Gebühren erkennt es richtig als Inland mit 19 %. <a href="../ratgeber/reverse-charge-online-haendler/">Mehr dazu im Ratgeber →</a></p></div>
-<div class="karte"><h3>Verpackung, Elektro, Batterien</h3>
-<p>Der Pflichten-Check fragt ein paar einfache Dinge und zeigt nur, was für Sie gilt: Verpackungsregister LUCID und duales System, Stiftung EAR für Elektrogeräte und Batterien – mit Ampel, Fristen und den Mengen aus Ihren Verkäufen. <a href="../ratgeber/verpackungsregister-lucid/">Ratgeber: Verpackungsregister LUCID →</a></p></div>
-<div class="karte"><h3>Produktsicherheit (GPSR)</h3>
-<p>Herstellerangaben, Warnhinweise, Etiketten und Zertifikate je Artikel an einem Ort, das Produktsicherheits-Datenblatt als PDF per Klick – und auf einen Blick, welche Artikel auf welchem Marktplatz noch nicht vollständig sind.</p></div>
-</div>
-<p style="margin-top:22px;font-size:.9rem">Die Hinweise im Programm sind Orientierungshilfen und ersetzen keine Steuer- oder Rechtsberatung.</p>
-</div>
-</section>
-
-<section id="daten">
-<div class="wrap">
-<div class="raster r2" style="align-items:center">
 <div>
-<h2>Ihre Daten bleiben bei Ihnen.</h2>
-<p style="color:var(--leise);margin-top:14px;font-size:1.08rem">Der Händlermanager läuft auf Ihrem Windows-PC. Ihre Verkäufe, Kunden und Belege liegen in Ihrem eigenen Ordner – als Excel-Tabellen und PDFs, die Sie jederzeit selbst öffnen können. Keine Cloud, kein Konto bei uns.</p>
+<div class="geraete buehne3d">
+<div class="kippen">
+<div class="laptop"><div class="schirm"><img src="../bilder/haendlermanager/hm-uebersicht.jpg?v=1" alt="Startseite des MG Händlermanagers mit Umsatz, Rohertrag, Gebühren, Lagerwert und Gewinn mit Steuer-Schätzung" width="1440" height="900" fetchpriority="high" class="an"><img src="../bilder/haendlermanager/hm-import.jpg?v=1" alt="Import-Assistent mit erkanntem eBay-Transaktionsbericht und drei neuen Verkäufen (Beispielnamen)" width="1430" height="900" decoding="async" loading="lazy"><img src="../bilder/haendlermanager/hm-lager.jpg?v=2" alt="Lagerbestand mit Produktfotos, Bestand, Meldebestand und Hinweis auf knappe Artikel" width="1430" height="900" decoding="async" loading="lazy"><img src="../bilder/haendlermanager/hm-steuer-13b.jpg?v=1" alt="Übersicht Auslandsrechnungen nach § 13b mit Betrag je Quartal, Kennzahl 46 und 47 und Fälligkeit" width="1440" height="900" decoding="async" loading="lazy"><img src="../bilder/haendlermanager/hm-pflichten.jpg?v=1" alt="Pflichten-Check mit Fragen zum eigenen Handel und dem Stand bei LUCID, dualem System und Reverse-Charge" width="1440" height="900" decoding="async" loading="lazy"></div></div>
+<div class="sockel"></div>
 </div>
-<div class="raster" style="gap:12px">
-<div class="karte"><h3>Tägliche Sicherung</h3><p>Automatisch als ZIP – auf Wunsch zusätzlich auf USB-Stick, NAS oder OneDrive.</p></div>
-<div class="karte"><h3>Nichts geht verloren</h3><p>Auch beim Deinstallieren werden Ihre Daten nie gelöscht, sondern gesichert.</p></div>
-<div class="karte"><h3>Hilfe mit Datenschutz-Vertrag</h3><p>Wenn wir per Fernwartung helfen, gibt es vorher einen Vertrag zur Auftragsverarbeitung (AVV) – direkt im Programm.</p></div>
+<div class="meldung an" aria-hidden="true"><span class="haken"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Was bleibt übrig?</b><small>Gewinn nach Gebühren, Porto und Steuern</small></span></div><div class="meldung" aria-hidden="true"><span class="haken"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>3 neue Verkäufe erkannt</b><small>Schon Gebuchtes wird nicht doppelt gebucht</small></span></div><div class="meldung" aria-hidden="true"><span class="haken"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Knappe Artikel markiert</b><small>Bestandsampel mit Meldebestand</small></span></div><div class="meldung" aria-hidden="true"><span class="haken"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Kennzahl 46 und 47</b><small>Was ins ELSTER-Feld gehört, mit Frist</small></span></div><div class="meldung" aria-hidden="true"><span class="haken"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Pflichten-Check</b><small>Zeigt nur, was für Ihren Handel gilt</small></span></div>
 </div>
+<div class="reiter quer" role="tablist" aria-label="Ansicht im Programm auswählen"><button type="button" role="tab" id="tr-0" aria-controls="tp-0" aria-selected="true" data-handy="nein">Startseite<span class="r-balken"><i></i></span></button><button type="button" role="tab" id="tr-1" aria-controls="tp-1" aria-selected="false" tabindex="-1" data-handy="nein">Import<span class="r-balken"><i></i></span></button><button type="button" role="tab" id="tr-2" aria-controls="tp-2" aria-selected="false" tabindex="-1" data-handy="nein">Lager<span class="r-balken"><i></i></span></button><button type="button" role="tab" id="tr-3" aria-controls="tp-3" aria-selected="false" tabindex="-1" data-handy="nein">Steuer § 13b<span class="r-balken"><i></i></span></button><button type="button" role="tab" id="tr-4" aria-controls="tp-4" aria-selected="false" tabindex="-1" data-handy="nein">Pflichten<span class="r-balken"><i></i></span></button></div>
+<div class="tafel unter"><div role="tabpanel" id="tp-0" aria-labelledby="tr-0"><p>Startseite: Zahlen des Monats, was übrig bleibt und was zu erledigen ist</p></div><div role="tabpanel" id="tp-1" aria-labelledby="tr-1" hidden><p>eBay-Bericht hochladen: erkennt neue Verkäufe, fehlende Gebühren und schon Gebuchtes</p></div><div role="tabpanel" id="tp-2" aria-labelledby="tr-2" hidden><p>Lager mit Produktfotos und Bestandsampel</p></div><div role="tabpanel" id="tp-3" aria-labelledby="tr-3" hidden><p>Auslandsrechnungen (§ 13b): was zu melden ist, mit ELSTER-Kennzahlen und Frist</p></div><div role="tabpanel" id="tp-4" aria-labelledby="tr-4" hidden><p>Pflichten-Check: Verpackung, Elektro, Batterien, Auslandsrechnungen</p></div></div>
+<div class="t-steuer"><button type="button" class="t-pause" aria-pressed="false" aria-label="Automatischen Wechsel anhalten"><svg class="p-an" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg><svg class="p-aus" hidden width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button><span>Echte Bildschirmfotos aus dem Übungsmodus mit Beispieldaten</span></div>
 </div>
 </div>
 </section>
 
-<section class="hell" id="preise">
+<section class="hellgrau abschnitt" id="funktionen">
 <div class="wrap">
-<div class="titel">
-<h2>Einmal kaufen. Dauerhaft nutzen.</h2>
-<p>Kein Pflicht-Abo, keine Kosten pro Verkauf. 12 Monate alle Neuerungen und persönliche Hilfe inklusive.</p>
+<p class="oberzeile">Funktionen</p>
+<h2 class="gross">Alles, was neben dem Verkaufen anfällt – an einem Ort.</h2>
+<p class="lead">Statt Excel-Listen, Ordnern und fünf Browser-Tabs: ein Programm, das Ihre Zahlen zusammenführt und Sie an das Wichtige erinnert.</p>
+<div class="karten"><div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></div><h3>Verkäufe importieren statt abtippen</h3><p>Berichte von eBay, Shopify, PayPal und Shopify Payments hochladen – oder Shopify direkt anbinden. Heruntergeladene Berichte findet das Programm selbst. Verkäufe, Gebühren, Porto und Erstattungen landen an der richtigen Stelle, ohne Doppelbuchungen.</p></div><div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div><h3>Sehen, was wirklich übrig bleibt</h3><p>Einnahmen minus Ausgaben, dazu Gebühren &amp; Porto je Plattform, Rohertrag, Marge je Kanal und eine Schätzung der Steuern. Der Preisrechner sagt, welchen Preis Sie für Ihre Wunschmarge brauchen.</p></div><div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 8-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div><h3>Lager &amp; Einkauf mit Produktfotos</h3><p>Bestand mit Ampel und Foto, Einkäufe mit Versand, Zoll und Einfuhr-USt – daraus der echte Stückpreis. Verkäufe buchen den Bestand automatisch ab.</p></div><div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg></div><h3>Rechnungen aus dem Verkauf</h3><p>Verkauf auswählen – Kunde, Anschrift, Bestellnummer, Betrag und Produktfoto sind schon eingetragen. Mit Ihrem Logo, Google-Bewertungs-QR-Code, als Kleinunternehmer oder mit Umsatzsteuer. Storno, Erstattung und Gutschrift mit einem Klick – mit Minus-Buchung und Ware zurück ins Lager.</p></div><div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="m9 15 2 2 4-4"/></svg></div><h3>Monatsabschluss für den Steuerberater</h3><p>Ein Klick: Monatsbericht, Buchungslisten, Belege und – wenn Ihr Steuerberater DATEV nutzt – der Buchungsstapel als fertiges Paket. Mit GoBD-Protokoll und Verfahrensdokumentation.</p></div><div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div><h3>Erinnert an Fristen und Aufgaben</h3><p>Nachbestellen, Umsatzsteuer-Voranmeldung, Meldungen ans Verpackungsregister – und Ihre eigene To-do-Liste. Alles auf der Startseite unter „Zu erledigen“.</p></div><div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M12 11v6m-3-3 3 3 3-3"/></svg></div><h3>Rechnungen hineinziehen statt abtippen</h3><p>Eingangsrechnungen von Lieferanten, eBay, Amazon, Shopify oder Google als PDF hineinziehen – Datum, Betrag, Lieferant, Rechnungsnummer und Steuerart werden erkannt, auch viele auf einmal. Schon Gebuchtes wird nicht doppelt gebucht.</p></div><div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="13" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></div><h3>Amazon FBA im Blick</h3><p>Karton-Etiketten aus Seller Central hineinziehen: Sendung, Kartons und Mengen werden erkannt, die Amazon-SKU dem Lagerartikel zugeordnet. Das Lager zeigt, wie viel Ware gerade bei Amazon liegt.</p></div><div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3 6 1 1 2-2M3 12l1 1 2-2M3 18l1 1 2-2"/></svg></div><h3>Marktplatz-Pflichten ohne Suchen</h3><p>Ein Spickzettel für Amazon, Shopify und eBay zeigt, wo EPR-Nummern, Hersteller und verantwortliche Person (GPSR) einzutragen sind – mit Ihren Daten zum Kopieren. Das GPSR-Datenblatt entsteht per Klick.</p></div></div>
 </div>
-<div class="karte" style="display:flex;gap:14px;align-items:flex-start;margin-bottom:20px;background:var(--gruenhell);border-color:#cfe6d4">
-<span class="haken" style="width:28px;height:28px;flex:0 0 28px;background:#fff"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>
-<p style="color:var(--text);margin:0"><b>Steuerlich in der Regel im Kaufjahr voll absetzbar.</b> Software für den Betrieb ist eine Betriebsausgabe und kann meist sofort im Jahr des Kaufs abgesetzt werden. Sie erhalten eine ordentliche Rechnung. Fragen Sie im Zweifel Ihren Steuerberater.</p>
+</section>
+
+<section class="geschichte dunkel abschnitt" id="programm" aria-labelledby="g-titel">
+<div class="wrap">
+<div>
+<p class="oberzeile">Im Programm</p>
+<h2 class="gross" id="g-titel">Vom Bericht<br>bis zur Steuer.</h2>
+<p class="g-hinweis">Sechs Farbwelten und eine einstellbare Schriftgröße – so, wie es für Sie angenehm ist.</p>
+<div class="g-schritte"><div class="g-schritt an" data-i="0"><span class="nr">01 · ÜBERSICHT</span><h3>Alles auf einen Blick.</h3><p>Umsatz, Rohertrag, Gebühren und Lagerwert, was nach Ausgaben und Steuern übrig bleibt, die letzten Verkäufe und was als Nächstes zu erledigen ist. Ein Klick führt direkt zum Verkauf, zur Ausgabe oder zur Rechnung.</p><img class="mobilbild" src="../bilder/haendlermanager/hm-uebersicht.jpg?v=1" alt="Startseite des MG Händlermanagers" width="1440" height="900" loading="lazy"></div><div class="g-schritt" data-i="1"><span class="nr">02 · IMPORT</span><h3>Bericht rein, Verkäufe drin.</h3><p>eBay-, Shopify- und PayPal-Berichte hochladen. Das Programm erkennt neue Verkäufe, fehlende Gebühren und was schon gebucht ist.</p><img class="mobilbild" src="../bilder/haendlermanager/hm-import.jpg?v=1" alt="Import-Assistent mit eBay-Bericht" width="1430" height="900" loading="lazy"></div><div class="g-schritt" data-i="2"><span class="nr">03 · LAGER</span><h3>Ihr Lager mit Fotos.</h3><p>Bestand mit Produktfoto und Ampel. Verkäufe buchen automatisch ab, knappe Artikel landen unter „Zu erledigen“.</p><img class="mobilbild" src="../bilder/haendlermanager/hm-lager.jpg?v=2" alt="Lager mit Produktfotos und Bestandsampel" width="1430" height="900" loading="lazy"></div><div class="g-schritt" data-i="3"><span class="nr">04 · STEUER</span><h3>Auslandsrechnungen ohne Rätselraten.</h3><p>Werbung bei Meta und Google kommt aus Irland ohne deutsche Umsatzsteuer. Das Programm erkennt den Fall und zeigt, welche Zahl in welches ELSTER-Feld gehört.</p><img class="mobilbild" src="../bilder/haendlermanager/hm-steuer-13b.jpg?v=1" alt="Auslandsrechnungen nach § 13b mit Kennzahlen" width="1440" height="900" loading="lazy"></div></div>
 </div>
-<div class="raster r2">
-<div class="karte preis">
+<div class="g-buehne" aria-hidden="true"><div class="g-szene an"><div class="fenster"><div class="leiste-o"><i></i><i></i><i></i></div><img src="../bilder/haendlermanager/hm-uebersicht.jpg?v=1" alt="" width="1440" height="900" loading="lazy"></div><div class="marker" style="right:-2%;bottom:10%"><span class="punkt"></span>Gewinn nach Steuern geschätzt</div></div><div class="g-szene"><div class="fenster"><div class="leiste-o"><i></i><i></i><i></i></div><img src="../bilder/haendlermanager/hm-import.jpg?v=1" alt="" width="1430" height="900" loading="lazy"></div><div class="marker" style="left:-2%;bottom:10%"><span class="punkt"></span>3 neue Verkäufe erkannt</div></div><div class="g-szene"><div class="fenster"><div class="leiste-o"><i></i><i></i><i></i></div><img src="../bilder/haendlermanager/hm-lager.jpg?v=2" alt="" width="1430" height="900" loading="lazy"></div><div class="marker" style="right:-2%;bottom:10%"><span class="punkt"></span>Meldebestand erreicht</div></div><div class="g-szene"><div class="fenster"><div class="leiste-o"><i></i><i></i><i></i></div><img src="../bilder/haendlermanager/hm-steuer-13b.jpg?v=1" alt="" width="1440" height="900" loading="lazy"></div><div class="marker" style="left:-2%;bottom:10%"><span class="punkt"></span>Kennzahl 46 und 47 mit Frist</div></div></div>
+</div>
+</section>
+
+<section class="abschnitt" id="steuer">
+<div class="wrap">
+<p class="oberzeile">Steuer &amp; Pflichten</p>
+<h2 class="gross">Die Stolperfallen, die kaum jemand erklärt.</h2>
+<p class="lead">Viele kleine Händler erfahren erst vom Steuerberater oder vom Abmahnanwalt, was sie hätten tun müssen. Der Händlermanager erkennt die typischen Fälle und erklärt sie in einfachen Worten.</p>
+<div class="karten">
+<div class="karte auftauchen"><h3>Rechnungen aus dem Ausland</h3><p>Werbung bei Meta und Google, oft auch Gebühren von Shopify oder Etsy: Diese Rechnungen kommen aus Irland ohne deutsche Umsatzsteuer – die 19 % müssen Sie selbst ans Finanzamt melden, auch als Kleinunternehmer. Das Programm liest Ihre Rechnungs-PDFs, erkennt den Fall, erinnert an die Voranmeldung und zeigt, welche Zahl in welches ELSTER-Feld gehört. eBay- und Amazon-Gebühren erkennt es richtig als Inland mit 19 %. <a href="../ratgeber/reverse-charge-online-haendler/">Mehr dazu im Ratgeber →</a></p></div>
+<div class="karte auftauchen"><h3>Verpackung, Elektro, Batterien</h3><p>Der Pflichten-Check fragt ein paar einfache Dinge und zeigt nur, was für Sie gilt: Verpackungsregister LUCID und duales System, Stiftung EAR für Elektrogeräte und Batterien – mit Ampel, Fristen und den Mengen aus Ihren Verkäufen. <a href="../ratgeber/verpackungsregister-lucid/">Ratgeber: Verpackungsregister LUCID →</a></p></div>
+<div class="karte auftauchen"><h3>Produktsicherheit (GPSR)</h3><p>Herstellerangaben, Warnhinweise, Etiketten und Zertifikate je Artikel an einem Ort, das Produktsicherheits-Datenblatt als PDF per Klick – und auf einen Blick, welche Artikel auf welchem Marktplatz noch nicht vollständig sind.</p></div>
+</div>
+<p class="hinweis">Die Hinweise im Programm sind Orientierungshilfen und ersetzen keine Steuer- oder Rechtsberatung.</p>
+</div>
+</section>
+
+<section class="hellgrau abschnitt" id="daten">
+<div class="wrap zweispaltig">
+<div>
+<p class="oberzeile">Datenschutz</p>
+<h2 class="gross">Ihre Daten bleiben bei Ihnen.</h2>
+<p class="lead">Der Händlermanager läuft auf Ihrem Windows-PC. Ihre Verkäufe, Kunden und Belege liegen in Ihrem eigenen Ordner – als Excel-Tabellen und PDFs, die Sie jederzeit selbst öffnen können. Keine Cloud, kein Konto bei uns.</p>
+</div>
+<div class="stapel">
+<div class="karte auftauchen"><h3>Tägliche Sicherung</h3><p>Automatisch als ZIP – auf Wunsch zusätzlich auf USB-Stick, NAS oder OneDrive.</p></div>
+<div class="karte auftauchen"><h3>Nichts geht verloren</h3><p>Auch beim Deinstallieren werden Ihre Daten nie gelöscht, sondern gesichert.</p></div>
+<div class="karte auftauchen"><h3>Hilfe mit Datenschutz-Vertrag</h3><p>Wenn wir per Fernwartung helfen, gibt es vorher einen Vertrag zur Auftragsverarbeitung (AVV) – direkt im Programm.</p></div>
+</div>
+</div>
+</section>
+
+<section class="abschnitt" id="preise">
+<div class="wrap">
+<p class="oberzeile">Preise</p>
+<h2 class="gross">Einmal kaufen. Dauerhaft nutzen.</h2>
+<p class="lead">Kein Pflicht-Abo, keine Kosten pro Verkauf. 12 Monate alle Neuerungen und persönliche Hilfe inklusive.</p>
+<div class="preise2">
+<div class="preiskarte auftauchen">
 <h3>Grundpaket</h3>
-<div class="betrag">349 € <small>einmalig</small></div>
+<div class="preis">349 €<small>einmalig</small></div>
 <p>Alles für den täglichen Handel:</p>
 <ul>
 <li>Import von eBay, Shopify, PayPal, Shopify Payments – Shopify direkt, Amazon FBA</li>
@@ -305,53 +141,53 @@ html,body{overflow-x:clip}
 <li>Finanzen, Buchhaltung, Auslandsrechnungen (§ 13b)</li>
 <li>Projekte und Aufgaben</li>
 </ul>
-<a class="knopf rand" style="margin-top:18px" href="../bestellen/?p=hm">Bestellen</a>
+<a class="knopf randhell" href="../bestellen/?p=hm">Bestellen</a>
 </div>
-<div class="karte preis beliebt">
+<div class="preiskarte beliebt auftauchen">
+<span class="flagge">Unsere Empfehlung</span>
 <h3>Komplett</h3>
-<div class="betrag">449 € <small>einmalig</small></div>
+<div class="preis">449 €<small>einmalig</small></div>
 <p>Grundpaket plus beide Zusatzbausteine:</p>
 <ul>
 <li><b>Compliance:</b> Pflichten-Check (Verpackung, Elektro, Batterien), GPSR, Etiketten, Marktplatz-Spickzettel</li>
 <li><b>Steuer &amp; Abschluss:</b> Monatspaket, DATEV-Export, GoBD-Protokoll, Verfahrensdokumentation</li>
 </ul>
-<a class="knopf gelb" style="margin-top:18px" href="../bestellen/?p=hm&amp;paket=komplett">Jetzt bestellen</a>
+<a class="knopf voll" href="../bestellen/?p=hm&amp;paket=komplett">Jetzt bestellen</a>
 </div>
 </div>
+<div class="absetzbar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><p style="margin:0"><b>Steuerlich in der Regel im Kaufjahr voll absetzbar.</b> Software für den Betrieb ist eine Betriebsausgabe und kann meist sofort im Jahr des Kaufs abgesetzt werden. Sie erhalten eine ordentliche Rechnung. Fragen Sie im Zweifel Ihren Steuerberater.</p></div>
 <div class="zusatz">
 <p><b>Einzelne Bausteine</b> zum Grundpaket: Compliance oder Steuer &amp; Abschluss je 79 € · <b>Zweiter Arbeitsplatz</b> 99 € · <b>Software-Pflege</b> ab dem 2. Jahr 99 € im Jahr oder 9 € im Monat (alle neuen Funktionen und persönliche Hilfe). Ohne Pflege läuft das Programm unbegrenzt weiter; Sicherheits- und Gesetzes-Updates gibt es weiterhin. Wiedereinstieg nach einer Pause: einmalig 99 € Reaktivierung, danach wieder 99 € im Jahr.</p>
-<p style="margin-top:8px">Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Angebot für Unternehmer. Erst ausprobieren? <a href="#testen">28 Tage kostenlos testen</a> · <a href="../agb.html">AGB &amp; Lizenzbedingungen</a></p>
+<p>Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Angebot für Unternehmer. Erst ausprobieren? <a href="#testen">28 Tage kostenlos testen</a> · <a href="../agb.html">AGB &amp; Lizenzbedingungen</a></p>
 </div>
 </div>
 </section>
 
-<section id="testen">
+<section class="hellgrau abschnitt" id="testen">
 <div class="wrap">
-<div class="titel">
-<h2>In drei Schritten startklar.</h2>
-<p>Die Testversion ist 28 Tage lang voll freigeschaltet – mit einem Beispielshop zum Ausprobieren, ohne Ihre echten Daten anzufassen.</p>
-</div>
-<h3 style="margin:0">Was brauchen Sie dafür?</h3>
+<p class="oberzeile">Kostenlos testen</p>
+<h2 class="gross">In drei Schritten startklar.</h2>
+<p class="lead">Die Testversion ist 28 Tage lang voll freigeschaltet – mit einem Beispielshop zum Ausprobieren, ohne Ihre echten Daten anzufassen.</p>
+<h3 style="margin:40px 0 0;font-size:20px">Was brauchen Sie dafür?</h3>
 <div class="brauche">
 <div><b>Einen Windows-PC</b><span>Windows 10 oder 11. Kein Mac, keine Cloud, kein Konto bei uns.</span></div>
 <div><b>Ihre Verkaufsberichte</b><span>aus eBay, Shopify, PayPal &amp; Co. als Datei – das Programm liest sie ein.</span></div>
 <div><b>Internet</b><span>für Installation und Updates. Ihre Daten bleiben auf dem PC.</span></div>
 <div><b>Kurz einrichten</b><span>Ein Assistent fragt Firma, Umsatzsteuer-Status und Verkaufskanäle ab.</span></div>
 </div>
-<div class="karte" style="margin-top:30px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between">
-<div>
-<h3>MG Händlermanager – Testversion</h3>
-<p>Für Windows 10 und 11 · Internetverbindung bei der Installation nötig</p>
+<div class="download">
+<div><h3>MG Händlermanager – Testversion</h3><p>Für Windows 10 und 11 · Internetverbindung bei der Installation nötig</p></div>
+<a class="knopf voll" href="https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.8.exe">Setup herunterladen</a>
 </div>
-<a class="knopf gelb" href="https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.8.exe">Setup herunterladen</a>
-</div>
-<p class="klein-hinweis" style="text-align:center;margin-top:14px">Herunterladen, einrichten, bei Gefallen freischalten – <a href="../hilfe/#haendlermanager">Schritt für Schritt erklärt</a>. Windows warnt beim Herunterladen? <a href="../hilfe/#windows-warnung">So geht es weiter</a>. Schon Kunde? <a href="../hilfe/#kunden">Hilfe-Seite</a>.</p>
+<p class="klein-hinweis">Herunterladen, einrichten, bei Gefallen freischalten – <a href="../hilfe/#haendlermanager">Schritt für Schritt erklärt</a>. Windows warnt beim Herunterladen? <a href="../hilfe/#windows-warnung">So geht es weiter</a>. Schon Kunde? <a href="../hilfe/#kunden">Hilfe-Seite</a>.</p>
 </div>
 </section>
 
-<section class="hell" id="fragen">
+<section class="abschnitt" id="fragen">
 <div class="wrap">
-<div class="titel"><h2>Häufige Fragen</h2></div>
+<p class="oberzeile">Häufige Fragen</p>
+<h2 class="gross">Gut zu wissen.</h2>
+<div class="f-liste">
 <details><summary>Für wen ist der Händlermanager gedacht?</summary><p>Für kleine Online-Händler und Nebengewerbe, die über eBay, Shopify, Etsy, Amazon, Kaufland oder den eigenen Shop verkaufen – als Kleinunternehmer oder mit Umsatzsteuer. Das Programm ersetzt Excel-Listen und Zettelwirtschaft, nicht den Steuerberater.</p></details>
 <details><summary>Brauche ich einen Mac oder läuft es im Browser?</summary><p>Der Händlermanager ist ein Windows-Programm (Windows 10 oder 11). Die Bedienung sieht aus wie eine Webseite, läuft aber vollständig auf Ihrem PC.</p></details>
 <details><summary>Was passiert nach den 28 Tagen Test?</summary><p>Ihre Daten bleiben vollständig erhalten: Sie liegen als Excel-Tabellen und PDFs in Ihrem Ordner, und die Datensicherung im Programm bleibt erreichbar. Mit dem Freischalt-Code geht es nahtlos weiter – alles, was Sie im Test eingetragen haben, ist sofort wieder da.</p></details>
@@ -362,24 +198,39 @@ html,body{overflow-x:clip}
 <details><summary>Kann ich die Software von der Steuer absetzen?</summary><p>In der Regel ja, und zwar komplett im Jahr des Kaufs: Software für den Betrieb ist eine Betriebsausgabe. Für „Betriebs- und Anwendersoftware“ darf seit 2021 eine Nutzungsdauer von einem Jahr angesetzt werden (BMF-Schreiben vom 22.02.2022); zudem liegen die Pakete unter der Grenze für geringwertige Wirtschaftsgüter von 800 €. Die Software-Pflege ist eine laufende Betriebsausgabe. Weil MG Commerce Kleinunternehmer ist, enthält die Rechnung keine Umsatzsteuer – es gibt also keinen Vorsteuerabzug, abgesetzt wird der volle Betrag. Im Einzelfall entscheidet Ihr Steuerberater.</p></details>
 <details><summary>Ist das eine Steuerberatung?</summary><p>Nein. Das Programm bereitet Ihre Zahlen auf und erklärt typische Pflichten verständlich. Verbindliche Auskünfte gibt Ihr Steuerberater bzw. Ihr Finanzamt.</p></details>
 </div>
+</div>
 </section>
 
-<section id="kontakt" class="kontakt">
+<section class="kontakt dunkel abschnitt" id="kontakt">
 <div class="wrap">
-<div class="titel"><h2>Fragen? Einfach anrufen.</h2><p>Persönliche Hilfe statt Hotline-Warteschleife.</p></div>
-<div class="raster r3">
-<div class="karte"><h3>Telefon &amp; WhatsApp</h3><a href="tel:+491795498071">0179 5498071</a></div>
-<div class="karte"><h3>E-Mail</h3><a href="#kontakt" data-mail="info"><span data-adr="info">info [at] mgcommerce-online.de</span></a></div>
-<div class="karte"><h3>Auch für Handwerker</h3><p style="margin-top:0">Von MG Commerce gibt es außerdem den <a href="../betriebsmanager/">MG Betriebsmanager</a> für Handwerksbetriebe.</p></div>
+<div>
+<h2 class="gross">Fragen? Einfach anrufen.</h2>
+<p class="lead">Persönliche Hilfe statt Hotline-Warteschleife. Von MG Commerce gibt es außerdem den <a href="../betriebsmanager/">MG Betriebsmanager</a> für Handwerksbetriebe und den <a href="../reinigungsmanager/">MG Reinigungsmanager</a> für Reinigungsfirmen.</p>
+</div>
+<div class="k-karte">
+<a class="k-zeile" href="tel:+491795498071"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>0179 5498071<small>Anrufen oder WhatsApp</small></span></a>
+<a class="k-zeile" href="#kontakt" data-mail="info"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span><span data-adr="info">info [at] mgcommerce-online.de</span><small>Allgemeine Anfragen</small></span></a>
+<a class="k-zeile" href="#kontakt" data-mail="support" data-q="?subject=Hilfe-Anfrage"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg><span><span data-adr="support">support [at] mgcommerce-online.de</span><small>Hilfe für Kunden</small></span></a>
+<div class="k-adresse">MG Commerce · Inh. Manuela Geisler · Im Flieder 4 · 71554 Weissach im Tal</div>
 </div>
 </div>
 </section>
-
 </main>
 
-<footer><a href="../">MG Commerce</a> · Inh. Manuela Geisler · Weissach im Tal · <a href="../ratgeber/">Ratgeber</a> · <a href="../agb.html">AGB &amp; Lizenzbedingungen</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></footer>
-<nav class="leiste-mobil" aria-label="Schnellkontakt"><a class="anruf" href="tel:+491795498071">Anrufen</a><a class="laden" href="#testen">Testen</a></nav>
-<script>/* E-Mail-Adressen erst im Browser zusammensetzen (Schutz vor Adress-Sammlern) */document.querySelectorAll("[data-mail]").forEach(function(a){a.href="mailto:"+a.dataset.mail+"\x40mgcommerce-online.de"+(a.dataset.q||"")});document.querySelectorAll("[data-adr]").forEach(function(e){e.textContent=e.dataset.adr+"\x40mgcommerce-online.de"});</script>
-<script src="/leuchtkasten.js" defer></script>
+<footer class="fuss dunkel">
+<div class="wrap">
+<div>
+<img src="../bilder/marke/mg-commerce-logo-weiss.svg" alt="MG Commerce" width="150" height="33" loading="lazy">
+<p>Angebot ausschließlich für Unternehmer (§ 14 BGB), Gewerbetreibende und Freiberufler – kein Verkauf an Verbraucher. Preise gemäß § 19 UStG ohne Umsatzsteuer.</p>
+</div>
+<nav aria-label="Fußzeile"><a href="../">Startseite</a><a href="../betriebsmanager/">MG Betriebsmanager</a><a href="../reinigungsmanager/">MG Reinigungsmanager</a><a href="../ratgeber/">Ratgeber</a><a href="../hilfe/">Hilfe</a><a href="../bestellen/">Bestellen</a><a href="../agb.html">AGB &amp; Lizenz</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a></nav>
+</div>
+</footer>
+
+<div class="schnell" aria-label="Schnellzugriff">
+<a class="knopf voll" href="#testen">Kostenlos testen</a>
+<a class="rund" href="https://wa.me/491795498071" rel="noopener" aria-label="WhatsApp schreiben"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg></a>
+</div>
+<script src="../seite.js" defer></script>
 </body>
 </html>
