@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js');</script>
 <link rel="canonical" href="https://mgcommerce-online.de/betriebsmanager/">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
@@ -20,518 +21,261 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Aufmaß, Angebot, E-Rechnung und Zeiterfassung per Handy für Maler, Dach &amp; Wand und Hausmeister. Einmal kaufen, kein Abo. Vorführung im Rems-Murr-Kreis.">
-<style>
-:root{--navy:#202124;--blau:#C2410C;--gelb:#C84F00;--orange:#FF6C00;--grund:#ffffff;--karte:#ffffff;--linie:#e7e7ea;--text:#202124;--leise:#5f6368;--hell:#FFF1E6}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--text);background:var(--grund);font-size:17px;line-height:1.6}
-a{color:var(--blau)}a:hover{color:#9A3412}
-h1,h2,h3{color:var(--navy);line-height:1.15;margin:0}
-h1{font-size:clamp(2.2rem,5vw,3.4rem);letter-spacing:-.01em}
-h2{font-size:clamp(1.7rem,3.4vw,2.3rem);letter-spacing:-.01em}
-h3{font-size:1.15rem}
-p{margin:0}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-section{padding:80px 0;scroll-margin-top:70px}
-.kopf{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linie)}
-.kopf .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.produktname{font-weight:700;color:var(--navy);text-decoration:none;border-left:1px solid var(--linie);padding-left:14px;margin-right:auto;white-space:nowrap}.marke img{display:block;height:26px;width:auto}
-.marke{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy);text-decoration:none;font-size:1.05rem}
-.marke span.icon{width:34px;height:34px;border-radius:9px;background:var(--navy);display:flex;align-items:center;justify-content:center}
-.nav{display:flex;gap:18px;align-items:center}
-.nav a{color:var(--text);text-decoration:none;font-size:.95rem}
-.nav a:hover{color:var(--blau)}
-.knopf{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:1rem}
-.knopf.gelb{background:var(--gelb);color:#fff;font-size:1.1rem}
-.knopf.gelb:hover{background:#B04400;color:#fff}
-.knopf.rand{border:1.5px solid var(--navy);color:var(--navy);background:transparent}
-.knopf.klein{min-height:40px;padding:8px 16px;font-size:.92rem;white-space:nowrap}
-@media (max-width:860px){.nav a:not(.knopf){display:none}}
-@media (min-width:861px) and (max-width:1180px){.nav{gap:13px}.nav a{font-size:.88rem}.nav a[href="#video"],.nav a[href="#hilfe"]{display:none}}
-@media (min-width:861px) and (max-width:980px){.nav a[href="#buerozeit"],.nav a[href="#fragen"]{display:none}}
-.held{padding:72px 0 64px}
-.held .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-@media (max-width:860px){.held .wrap{grid-template-columns:1fr}}
-.eyebrow{display:inline-block;background:var(--hell);color:var(--blau);font-weight:600;font-size:.9rem;padding:6px 12px;border-radius:999px;margin-bottom:18px}
-.held p.lead{font-size:1.2rem;color:var(--leise);margin:18px 0 28px;max-width:560px}
-.knoepfe{display:flex;flex-wrap:wrap;gap:12px}
-.vertrauen{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;color:var(--leise);font-size:.95rem}
-.vertrauen span{display:flex;align-items:center;gap:8px}
-.haken{width:20px;height:20px;border-radius:50%;background:#e3f2e6;display:inline-flex;align-items:center;justify-content:center;flex:0 0 20px}
-.bild{background:var(--karte);border:1px solid var(--linie);border-radius:18px;padding:14px;box-shadow:0 12px 40px rgba(32,33,36,.10)}
-.bild img{width:100%;height:auto;display:block;border-radius:10px}
-.bild small{display:block;text-align:center;color:var(--leise);margin-top:8px;font-size:.85rem}
-.titel{max-width:680px;margin-bottom:40px}
-.titel p{color:var(--leise);margin-top:12px;font-size:1.1rem}
-.raster{display:grid;gap:20px}
-.r3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.r2{grid-template-columns:repeat(2,minmax(0,1fr))}
-@media (max-width:860px){.r3,.r2{grid-template-columns:1fr}}
-.karte{background:var(--karte);border:1px solid var(--linie);border-radius:16px;padding:26px}
-.karte p{color:var(--leise);margin-top:8px}
-.symbol{width:44px;height:44px;border-radius:12px;background:var(--hell);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
-.schritt{display:flex;gap:16px;align-items:flex-start}
-.nr{flex:0 0 40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
-.weiss{background:#ffffff;border-top:1px solid var(--linie);border-bottom:1px solid var(--linie)}
-.liste{list-style:none;padding:0;margin:14px 0 0}
-.liste li{display:flex;gap:10px;padding:5px 0;color:var(--text)}
-.liste li::before{content:"";flex:0 0 8px;height:8px;border-radius:50%;background:var(--gelb);margin-top:10px}
-.galerie figure{margin:0}
-.galerie img{width:100%;height:auto;border:1px solid var(--linie);border-radius:12px;display:block;box-shadow:0 6px 20px rgba(32,33,36,.07)}
-.galerie figcaption{font-weight:600;margin-bottom:10px;color:var(--navy)}
-.person{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
-@media (max-width:640px){.person{grid-template-columns:1fr}}
-.avatar{width:120px;height:120px;border-radius:50%;background:var(--navy);color:var(--orange);display:flex;align-items:center;justify-content:center;font-size:2.4rem;font-weight:700}
-.preise .karte{display:flex;flex-direction:column;gap:6px}
-.preis{font-size:2.4rem;font-weight:800;color:var(--navy);line-height:1.1}
-.alt{color:var(--leise);text-decoration:line-through;font-size:.95rem}
-.hervor{border:2px solid var(--navy);position:relative}
-.band{position:absolute;top:-13px;left:24px;background:var(--gelb);color:#fff;font-weight:700;font-size:.82rem;padding:4px 12px;border-radius:999px}
-.fussnote{color:var(--leise);font-size:.9rem;margin-top:22px}
-details{background:var(--karte);border:1px solid var(--linie);border-radius:14px;padding:4px 22px;margin-bottom:12px}
-summary{cursor:pointer;font-weight:600;color:var(--navy);padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--blau)}
-details[open] summary::after{content:"–"}
-details p{color:var(--leise);padding:0 0 18px}
-.kontakt{background:var(--navy);color:#fff}
-.kontakt h2{color:#fff}
-.kontakt .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-@media (max-width:860px){.kontakt .wrap{grid-template-columns:1fr}}
-.kontakt p{color:#d6d6db}
-.kontaktkarte{background:#fff;color:var(--text);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:12px}
-.demoform{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--linie);padding-top:14px}
-.df-titel{font-weight:800;color:var(--navy);font-size:1.1rem}
-.demoform label{display:flex;flex-direction:column;gap:4px;font-size:.9rem;font-weight:600;color:var(--navy)}
-.demoform input,.demoform select,.demoform textarea{font:inherit;font-weight:400;font-size:1rem;padding:10px 12px;border:1.5px solid var(--linie);border-radius:10px;background:#fff;color:var(--text);width:100%;box-sizing:border-box}
-.demoform input:focus,.demoform select:focus,.demoform textarea:focus{outline:none;border-color:var(--blau);box-shadow:0 0 0 3px rgba(200,79,0,.3)}
-.demoform .falsch{border-color:#c0392b}
-.df-zwei{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-@media (max-width:340px){.df-zwei{grid-template-columns:1fr}}
-.df-knoepfe{display:flex;flex-wrap:wrap;gap:10px}.df-knoepfe .knopf{flex:1 1 180px;cursor:pointer;border:0}.df-knoepfe .knopf.rand{border:1.5px solid var(--navy)}
-.kontakt .df-fehler{color:#c0392b;font-weight:600;margin:0}
-.kontakt .df-hinweis{font-size:.82rem;color:var(--leise);margin:0}
-.kontaktkarte a.zeile{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--navy);font-weight:600;font-size:1.1rem}
-footer{padding:28px 0;text-align:center;font-size:.88rem;color:var(--leise)}
-.hinweisbox{background:var(--hell);border-radius:16px;padding:26px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
-@media (max-width:640px){.hinweisbox{grid-template-columns:1fr}}
-.zeitleiste{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
-@media (max-width:860px){.zeitleiste{grid-template-columns:1fr}}
-.zeitleiste .karte{border-top:4px solid var(--gelb)}
-.jahr{font-size:1.6rem;font-weight:800;color:var(--navy)}
-.quelle{font-size:.85rem;color:var(--leise);margin-top:14px}
-
-/* ---- Bühne mit Handy ---- */
-.buehne{position:relative;height:560px;border-radius:24px;background:linear-gradient(180deg,#fff3ea 0%,#fff8f2 55%,#efeeec 55%,#e8e6e3 100%);overflow:hidden;border:1px solid var(--linie)}
-.buehne svg.szene{position:absolute;inset:0;width:100%;height:100%}
-.handy{position:absolute;left:50%;top:72px;transform:translateX(-50%) rotate(-4deg);width:206px;height:400px;background:#16171a;border-radius:38px;padding:12px;box-shadow:0 30px 60px rgba(32,33,36,.35),inset 0 0 0 2px #3a3b40}
-.handy::before{content:"";position:absolute;top:18px;left:50%;transform:translateX(-50%);width:70px;height:18px;border-radius:10px;background:#16171a;z-index:3}
-.bildschirm{position:relative;width:100%;height:100%;border-radius:28px;background:#202124;overflow:hidden;color:#fff;font-size:13px}
-.bs{position:absolute;inset:0;padding:44px 16px 16px;display:flex;flex-direction:column;gap:10px;opacity:0;animation:wechsel 12s infinite}
-.bs:nth-of-type(2){animation-delay:4s}.bs:nth-of-type(3){animation-delay:8s}
-@keyframes wechsel{0%{opacity:0;transform:translateY(8px)}4%{opacity:1;transform:none}30%{opacity:1}34%{opacity:0}100%{opacity:0}}
-.bs .kl{font-size:11px;color:#b8b8be}
-.bs .gr{font-size:17px;font-weight:700}
-.bs .feld{background:#fff;color:#1f2a3d;border-radius:10px;padding:9px 11px;font-size:12.5px}
-.bs .btn{margin-top:auto;border-radius:12px;padding:13px;text-align:center;font-weight:700;font-size:14px}
-.bs .gruen{background:#22a05a}.bs .gelb2{background:var(--gelb);color:#fff}
-.bs .chip{display:inline-block;background:#3a3b40;border-radius:999px;padding:5px 10px;font-size:11.5px}
-.bs .foto{height:54px;border-radius:8px;background:linear-gradient(135deg,#ffd2b0,#ff9a4d)}
-.toast{position:absolute;z-index:5;max-width:80%;white-space:nowrap;background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 10px 30px rgba(32,33,36,.18);font-size:14px;font-weight:600;color:var(--navy);display:flex;gap:10px;align-items:center;opacity:0;animation:popp 12s infinite}
-.toast .ic{width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;flex:0 0 28px}
-.t1{right:4%;top:4%}.t2{right:4%;top:4%;animation-delay:4s}.t3{right:4%;top:4%;animation-delay:8s}
-@keyframes popp{0%{opacity:0;transform:scale(.9) translateY(6px)}3%{opacity:1;transform:none}28%{opacity:1}33%{opacity:0}100%{opacity:0}}
-.etikett{position:absolute;z-index:5;right:12px;bottom:12px;background:#fff;border-radius:10px;padding:10px;box-shadow:0 8px 24px rgba(32,33,36,.15);display:flex;gap:10px;align-items:center;transform:rotate(3deg)}
-.etikett small{display:block;font-size:11px;color:var(--leise)}
-.etikett b{font-size:13px;color:var(--navy)}
-@media (max-width:860px){}
-@media (prefers-reduced-motion:reduce){.bs,.toast{animation:none}.bs:first-of-type,.toast.t1{opacity:1}}
-.videos{display:grid;grid-template-columns:1fr 1fr;gap:24px}.videos figure{margin:0}.videos figcaption{margin-top:10px;font-size:15px;color:var(--leise)}.videos figcaption b{display:block;color:var(--navy);font-size:17px;margin-bottom:2px}@media (max-width:860px){.videos{grid-template-columns:1fr}}
-.appzeile{display:flex;gap:18px;align-items:center;margin:30px auto 0;max-width:720px;background:#fff;border:1px solid var(--linie);border-radius:18px;padding:16px 20px;color:var(--text)}.appzeile img{width:84px;height:84px;flex:none;border-radius:20px;box-shadow:0 8px 20px rgba(32,33,36,.18)}.appzeile b{color:var(--navy)}@media (max-width:520px){.appzeile{gap:14px;padding:14px;font-size:.93rem}.appzeile img{width:64px;height:64px;border-radius:15px}}
-.handys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:40px}.handys figure{margin:0;text-align:center}.handys .rahmen{background:#16171a;border-radius:30px;padding:9px;box-shadow:0 18px 40px rgba(32,33,36,.18)}.handys img{width:100%;display:block;border-radius:22px}.handys figcaption{margin-top:12px;font-weight:600;color:var(--navy);font-size:15px}.handys figcaption span{display:block;font-weight:400;color:var(--leise);font-size:14px}@media (max-width:860px){.handys{grid-template-columns:repeat(2,minmax(0,1fr))}}
-#buerozeit{background:var(--navy);color:#fff;padding:72px 0}
-#buerozeit h2{color:#fff}#buerozeit .titel p{color:#d0d0d6}
-.zahlen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.zahl{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:24px}
-.zahl b{display:block;font-size:2.6rem;line-height:1.05;color:#FF9A52;font-weight:800}
-.zahl p{margin:8px 0 0;color:#e2e2e6;font-size:.98rem}.zahl small{display:block;margin-top:8px;color:#b8b8be;font-size:.8rem}
-.rechner{margin-top:40px;background:#fff;color:var(--text,#1f2a3d);border-radius:20px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
-.rechner h3{margin:0 0 6px;color:var(--navy);font-size:1.3rem}.rechner label{display:block;margin-top:18px;font-weight:600;color:var(--navy)}
-.rechner input[type=range]{width:100%;accent-color:#C84F00;margin-top:8px}.rechner output{font-weight:800;color:var(--blau)}
-.m-bar{height:12px;background:#eef0f4;border-radius:99px;overflow:hidden;padding:0!important;border:0!important;margin:-4px 0 6px}
-.m-bar i{display:block;height:100%;background:#c0392b;border-radius:99px;transition:width .3s}.m-bar.mg i{background:#22a05a}
-.m-balken{border:0!important;padding-bottom:4px!important}
-.rechner label.m-check{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:.95rem;color:var(--text)}
-.m-check input{width:20px;height:20px;accent-color:#C84F00;flex:none;margin-top:2px}
-.ergebnis{background:#f7f7f8;border:1px solid var(--linie);border-radius:16px;padding:22px}
-.ergebnis div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--linie);font-size:1.02rem}.ergebnis div:last-of-type{border:0}
-.ergebnis strong{color:var(--navy);font-size:1.2rem;white-space:nowrap}.ergebnis .gross strong{color:#22a05a;font-size:1.5rem}
-.spart{margin-top:40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px}
-.spart div{display:flex;gap:12px;color:#e2e2e6}.spart div:before{content:"✓";color:var(--gelb);font-weight:800}
-.spart b{color:#fff}
-#buerozeit .quelle{color:#b8b8be}#buerozeit .ergebnis .quelle{color:var(--leise)}#buerozeit .quelle a{color:#d0d0d6}
-@media (max-width:860px){.zahlen,.rechner,.spart{grid-template-columns:1fr}}
-.menuknopf{display:none;background:none;border:1px solid var(--linie);border-radius:10px;width:44px;height:40px;align-items:center;justify-content:center;cursor:pointer;color:var(--navy)}
-.leiste{display:none}
-.wischhinweis{display:none}
-@media (max-width:860px){
-section{padding:48px 0}.held{padding:28px 0 36px}.titel{margin-bottom:22px}
-#buerozeit{padding:48px 0}
-.menuknopf{display:inline-flex}
-.kopf .nav .knopf{display:none}.marke{white-space:nowrap}
-.kopf.offen .nav{display:flex;position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;border-bottom:1px solid var(--linie);box-shadow:0 18px 30px rgba(32,33,36,.12);padding:6px 0}
-.kopf.offen .nav a:not(.knopf){display:block;padding:14px 22px;font-size:1.05rem;border-top:1px solid var(--linie)}
-.kopf.offen .nav .knopf{display:none}
-.kopf .wrap{position:relative}
-.raster,.zahlen,.zeitleiste,.handys,.videos{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:6px;margin-right:-20px;padding-right:20px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-.raster::-webkit-scrollbar,.zahlen::-webkit-scrollbar,.zeitleiste::-webkit-scrollbar,.handys::-webkit-scrollbar,.videos::-webkit-scrollbar{display:none}
-.raster>*,.zahlen>*,.zeitleiste>*,.videos>*{flex:0 0 84%;scroll-snap-align:start}
-.handys>*{flex:0 0 62%;scroll-snap-align:start}
-.handys{margin-top:20px}
-.wischhinweis{display:block;font-size:.82rem;color:var(--leise);margin-top:8px}
-#buerozeit .wischhinweis{color:#b8b8be}
-.zahl b{font-size:2.1rem}
-.rechner{padding:20px;gap:18px;margin-top:24px}
-.spart{display:none}
-
-.handy{transform:translateX(-50%) rotate(-4deg) scale(.84);transform-origin:top center;top:62px}
-.leiste{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--linie);box-shadow:0 -6px 20px rgba(32,33,36,.08)}
-.leiste a{flex:1;text-align:center;padding:11px 8px;font-size:.98rem;white-space:nowrap;border-radius:12px;font-weight:700;text-decoration:none}
-.leiste .anruf{border:1.5px solid var(--navy);color:var(--navy)}
-.leiste .vorf{background:var(--gelb);color:#fff}
-body{padding-bottom:70px}
-#preise .raster{padding-top:16px}
-}
-#bildbox{position:fixed;inset:0;z-index:9999;background:rgba(20,20,22,.94);display:none;align-items:center;justify-content:center;padding:56px 12px 24px;flex-direction:column}
-#bildbox.offen{display:flex}
-#bildbox img{max-width:100%;max-height:calc(100% - 40px);object-fit:contain;border-radius:10px;box-shadow:0 10px 40px rgba(0,0,0,.5);background:#fff}
-#bildbox p{color:#e6e6ea;font-size:.95rem;margin:12px 0 0;text-align:center}
-#bildbox button{position:absolute;top:12px;right:12px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#202124;font-size:26px;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}
-.stromtab{width:100%;border-collapse:collapse;margin-top:18px;font-size:.95rem;background:#fff;border-radius:10px;overflow:hidden}
-.stromtab th{background:#FFF1E6;text-align:left;padding:10px 12px;font-weight:600}
-.stromtab td{padding:10px 12px;border-top:1px solid #e3e8f0;vertical-align:top}
-.stromtab .empf td{background:#ecfdf3}
-.stromtab .leise{color:var(--leise);font-size:.85rem}
-@media (max-width:640px){.stromtab thead{display:none}.stromtab tr{display:block;border-top:1px solid #e3e8f0;padding:10px 14px}
-.stromtab td{display:block;border:0;padding:2px 0}.stromtab td:first-child{font-weight:600;margin-bottom:4px}
-.stromtab td:nth-child(2)::before{content:"Verbrauch: ";color:var(--leise)}.stromtab td:nth-child(3)::before{content:"Strom im Jahr: ";color:var(--leise)}
-.stromtab td:nth-child(4)::before{content:"Kosten im Jahr: ";color:var(--leise)}}
-details.aufklapp{margin-top:28px;background:#fff;border:1px solid var(--linie);border-radius:14px;padding:4px 20px}
-details.aufklapp>summary{cursor:pointer;font-weight:700;font-size:1.1rem;padding:14px 0;color:var(--blau,#C84F00)}
-details.aufklapp[open]{padding-bottom:20px}
-/* Rückmeldung beim Antippen (Apple-Stil): sofort beim Drücken, nicht erst beim Loslassen */
-.knopf,.produkt,a.zeile,.leiste a,.nav a,.menue a,summary{-webkit-tap-highlight-color:transparent}
-.knopf{transition:transform 100ms ease-out,background-color 120ms ease-out,box-shadow 120ms ease-out}
-.knopf:active{transform:scale(.97)}
-a.zeile,.leiste a,.menue a{transition:opacity 100ms ease-out}
-a.zeile:active,.leiste a:active,.menue a:active{opacity:.65}
-.galerie a:active img,.bild a:active img{transform:scale(.99)}
-:focus-visible{outline:3px solid rgba(255,108,0,.55);outline-offset:3px;border-radius:6px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}
-.knopf,.produkt,a.zeile,.leiste a,.menue a{transition:none!important}
-.knopf:active,.produkt:active,.produkt:hover{transform:none!important}}
-h1{letter-spacing:-.02em}
-.warnhilfe{margin-top:22px;background:var(--hell);border:1px solid #f6d3b8;border-radius:16px;padding:22px 24px}
-.warnhilfe h3{margin:0 0 6px;font-size:1.1rem}.warnhilfe>p{margin:0;color:var(--leise)}
-.warnschritte{list-style:none;counter-reset:s;margin:16px 0 4px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.warnschritte li{counter-increment:s;background:#fff;border:1px solid var(--linie);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;position:relative}
-.warnschritte li:before{content:counter(s);position:absolute;top:-10px;left:-10px;width:28px;height:28px;border-radius:50%;background:var(--orange);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
-.warnschritte img{width:auto;max-width:100%;max-height:240px;height:auto;border:1px solid var(--linie);border-radius:8px;align-self:center}
-.warnschritte .ohnebild{font-size:2rem;text-align:center}
-.klein-hinweis{font-size:.85rem;color:var(--leise);margin-top:10px}
-.downloadkarte{margin-top:30px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
-.downloadkarte p{margin:4px 0 0;color:var(--leise)}
-@media (max-width:700px){.warnschritte{grid-template-columns:1fr}}
-
-html,body{overflow-x:clip}
-@media (max-width:400px){.produktname{font-size:.9rem;padding-left:10px}.kopf .marke img{height:22px;width:auto}}
-.handys .geraet img{border-radius:0;height:auto;filter:drop-shadow(0 14px 22px rgba(32,33,36,.16))}.handybild{display:block;width:100%;max-width:820px;height:auto;margin:22px auto 0}
-.buehne{position:relative;height:auto;border-radius:24px;overflow:hidden;border:0;background:#eee;aspect-ratio:1100/1215}
-.buehnebild{display:block;width:100%;height:100%;object-fit:cover}
-.flaeche{position:absolute;left:0;top:0;width:1100px;height:1215px;transform-origin:0 0;transform:scale(var(--s,0));display:none}
-.js-buehne .flaeche{display:block}
-.schirm{position:absolute;left:0;top:0;width:182px;height:376px;transform-origin:0 0;transform:matrix3d(2.41375,-0.0933724,0,5.72348e-05,0.153097,2.36165,0,-2.82415e-05,0,0,1,0,302.049,227.1,0,1);border-radius:19px;background:#1c1e22;overflow:hidden;color:#fff;font-size:13px}
-.schirm .insel{position:absolute;z-index:3;top:7px;left:50%;transform:translateX(-50%);width:58px;height:17px;border-radius:10px;background:#050506}
-.toast{font-size:clamp(11px,1.25vw,14px)}
-.schirm{background:#f5f5f7!important;color:#1d1d1f!important;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
-.schirm .bs{padding:30px 11px 46px;gap:7px}
-.schirm .kl{font-size:9.5px;color:#6e6e73}
-.schirm .gr{font-size:21px;font-weight:800;letter-spacing:-.4px;margin:-2px 0 2px}
-.schirm .gr2{font-size:16px;font-weight:800;letter-spacing:-.3px;margin:-2px 0 2px}
-.schirm .kt{background:#fff;border-radius:11px;padding:8px 10px;display:flex;flex-direction:column;gap:2px;font-size:10px;color:#1d1d1f;box-shadow:0 1px 2px rgba(0,0,0,.04)}
-.schirm .kt b{font-size:12.5px;font-weight:700;display:flex;align-items:center;gap:6px}
-.schirm .lz{color:#6e6e73}
-.schirm .ub{font-size:8px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#6e6e73}
-.schirm .punkt{width:7px;height:7px;border-radius:50%;background:#3f7a3e;display:inline-block}
-.schirm .zwei{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:5px}
-.schirm .pf{background:#fbf1e7;color:#9c3f1c;border-radius:9px;padding:7px 4px;text-align:center;font-weight:700;font-size:10.5px}
-.schirm .pf.voll{margin-top:auto;padding:10px;font-size:12px;background:#9c3f1c;color:#fff}
-.schirm .menge{display:flex;align-items:center;justify-content:space-between;margin-top:5px;background:#f5f5f7;border-radius:8px;padding:4px 6px}
-.schirm .menge span{width:20px;height:20px;border-radius:6px;background:#fbf1e7;color:#9c3f1c;display:flex;align-items:center;justify-content:center;font-weight:700}
-.schirm .foto{display:block;height:40px;border-radius:7px;background:linear-gradient(135deg,#e9e4da,#cfc6b4)}
-.schirm .foto.f2{background:linear-gradient(135deg,#f1ebe0,#b9ab92)}
-.schirm .tabs{position:absolute;left:0;right:0;bottom:0;height:38px;background:#f9f9fb;border-top:1px solid #e3e3e8;display:grid;grid-template-columns:repeat(4,1fr);z-index:2;padding-top:5px}
-.schirm .tabs span{display:flex;flex-direction:column;align-items:center;gap:1px;font-size:7.5px;color:#8e8e93}
-.schirm .tabs svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.schirm .tabs .an{color:#9c3f1c}
-.gewerkbsp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:8px}
-.gewerkbsp a{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--linie);border-radius:16px;padding:12px;transition:box-shadow .2s}
-.gewerkbsp a:hover{box-shadow:0 10px 30px rgba(32,33,36,.10)}
-.gewerkbsp img{width:100%;height:120px;object-fit:cover;object-position:top left;border-radius:10px;border:1px solid var(--linie)}
-.gewerkbsp b{color:var(--navy);font-size:1.05rem;margin-top:4px}
-.gewerkbsp b::after{content:" →";color:var(--orange)}
-.gewerkbsp span{color:var(--leise);font-size:.9rem}
-@media (max-width:860px){.gewerkbsp{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:460px){.gewerkbsp{grid-template-columns:1fr}.gewerkbsp img{height:140px}}
-.brauche{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:14px}
-.brauche div{background:#fff;border:1px solid var(--linie);border-radius:14px;padding:14px 16px}
-.brauche b{display:block;color:var(--navy);margin-bottom:4px}
-.brauche span{color:var(--leise);font-size:.92rem}
-@media (max-width:860px){.brauche{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:460px){.brauche{grid-template-columns:1fr}}
-.hilfestreifen{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--linie);border-radius:16px;padding:16px 20px;margin-top:22px}
-.hilfestreifen p{margin:0;color:var(--leise)}
-</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MG Betriebsmanager", "url": "https://mgcommerce-online.de/betriebsmanager/", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11", "description": "Software für Handwerks- und Servicebetriebe: Angebote, Baustellen, Mitarbeiter, Material und Rechnungen. Einmalkauf ohne Abo, keine Kosten pro Mitarbeiter, läuft lokal auf einem Windows-PC. 12 Monate Neuerungen & Support inklusive.", "publisher": {"@type": "Organization", "@id": "https://mgcommerce-online.de/#firma", "name": "MG Commerce", "url": "https://mgcommerce-online.de/"}, "offers": [{"@type": "Offer", "name": "Grundpaket + 1 Gewerk", "price": "790.00", "priceCurrency": "EUR", "url": "https://mgcommerce-online.de/bestellen/?p=bm", "availability": "https://schema.org/InStock", "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business"}, {"@type": "Offer", "name": "Komplett (alle Gewerke und Finanzen)", "price": "1090.00", "priceCurrency": "EUR", "url": "https://mgcommerce-online.de/bestellen/?p=bm&paket=komplett", "availability": "https://schema.org/InStock", "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business"}]}</script>
 <meta name="theme-color" content="#0E1116">
 <link rel="preload" href="../schrift/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../auftritt.css?v=20261218c">
+<link rel="preload" href="../bilder/programm-start.png?v=5" as="image" fetchpriority="high">
+<link rel="stylesheet" href="../design.css?v=20261218d">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MG Betriebsmanager", "url": "https://mgcommerce-online.de/betriebsmanager/", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11", "description": "Software für Handwerks- und Servicebetriebe: Angebote, Baustellen, Mitarbeiter, Material und Rechnungen. Einmalkauf ohne Abo, keine Kosten pro Mitarbeiter, läuft lokal auf einem Windows-PC. 12 Monate Neuerungen & Support inklusive.", "publisher": {"@type": "Organization", "@id": "https://mgcommerce-online.de/#firma", "name": "MG Commerce", "url": "https://mgcommerce-online.de/"}, "offers": [{"@type": "Offer", "name": "Grundpaket + 1 Gewerk", "price": "790.00", "priceCurrency": "EUR", "url": "https://mgcommerce-online.de/bestellen/?p=bm", "availability": "https://schema.org/InStock", "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business"}, {"@type": "Offer", "name": "Komplett (alle Gewerke und Finanzen)", "price": "1090.00", "priceCurrency": "EUR", "url": "https://mgcommerce-online.de/bestellen/?p=bm&paket=komplett", "availability": "https://schema.org/InStock", "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business"}]}</script>
 </head>
 <body>
-
 <header class="kopf">
 <div class="wrap">
-<a class="marke" href="../" aria-label="MG Commerce – Startseite"><img src="../bilder/marke/mg-commerce-logo-weiss.svg" alt="MG Commerce" width="140" height="31"></a><a class="produktname" href="#start">Betriebsmanager</a>
+<div class="links"><a class="marke" href="../" aria-label="MG Commerce – Startseite"><img src="../bilder/marke/mg-commerce-logo-weiss.svg" alt="MG Commerce" width="150" height="33"></a><a class="produktname" href="#start">Betriebsmanager</a></div>
 <nav class="nav" id="hauptmenue" aria-label="Hauptmenü">
-<a href="#buerozeit">Bürozeit</a><a href="#video">Videos</a>
-<a href="#programm">Programm</a><a href="#funktionen">Funktionen</a>
-<a href="#preise">Preise</a><a href="#testen">Testen</a>
+<a href="#programm">Programm</a>
+<a href="#gewerke">Gewerke</a>
+<a href="#preise">Preise</a>
+<a href="#testen">Testen</a>
 <a href="#fragen">Fragen</a>
-<a href="../hilfe/">Hilfe</a>
-<a class="knopf gelb klein" href="#kontakt">Vorführung anfragen</a>
+<a class="knopf voll klein" href="#kontakt">Vorführung anfragen</a>
 </nav>
-<button class="menuknopf" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hauptmenue"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<button class="menuknopf" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hauptmenue"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 </header>
 
 <main id="start">
-
-<section class="held">
-<div class="wrap">
+<section class="held produkt dunkel">
+<div class="wrap tour" id="tour">
 <div>
-<span class="eyebrow">Handwerkersoftware für Maler · Dach &amp; Wand · Hausmeister · Entrümpelung</span>
+<span class="plakette">Handwerkersoftware für Maler · Dach &amp; Wand · Hausmeister · Entrümpelung</span>
 <h1>Weniger Büro.<br>Mehr Baustelle.</h1>
 <p class="lead">Vom Anruf bis zur bezahlten Rechnung in einem Programm – einfach genug, dass es auch Ihre Leute auf der Baustelle gern benutzen.</p>
 <div class="knoepfe">
-<a class="knopf gelb" href="#kontakt">Kostenlose Vorführung</a>
+<a class="knopf voll" href="#kontakt">Kostenlose Vorführung</a>
 <a class="knopf rand" href="#testen">Selbst testen</a>
 </div>
-<div class="vertrauen">
-<span><span class="haken"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>28 Tage kostenlos testen</span>
-<span><span class="haken"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Kein Abo</span>
-<span><span class="haken"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Daten bleiben bei Ihnen</span>
-<span><span class="haken"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Persönlich aus der Region</span>
+<div class="checks">
+<span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>28 Tage kostenlos testen</span>
+<span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Kein Abo, keine Kosten pro Mitarbeiter</span>
+<span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Daten bleiben bei Ihnen</span>
+<span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Persönlich aus der Region</span>
 </div>
 </div>
-<div class="buehne" aria-label="Handy auf der Baustelle mit der Mitarbeiter-App: einstempeln, Material per QR buchen, Tagesrapport senden" role="img">
-<img class="buehnebild" src="../bilder/betriebsmanager/held-baustelle.jpg" alt="" width="1100" height="1215">
-<div class="toast t1"><span class="ic" style="background:#e3f2e6"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22a05a" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Eingestempelt · 7:02 Uhr</div>
-<div class="toast t2"><span class="ic" style="background:#FFF1E6"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2.4" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/></svg></span>3 Rollen auf Baustelle gebucht</div>
-<div class="toast t3"><span class="ic" style="background:#fff4d9"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#b7860b" stroke-width="2.4" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></span>Rapport ist im Büro</div>
-<div class="flaeche" aria-hidden="true"><div class="schirm"><span class="insel"></span><div class="bs"><div class="kl">Montag, 30. November</div><div class="gr">Hallo, Tim</div><div class="kt"><b><i class="punkt"></i>Eingestempelt</b><span class="lz">seit 07:02 Uhr</span></div><div class="kt"><span class="ub">Deine Baustelle heute</span><b>Familie Weber</b><span class="lz">Sonnenweg 18, Beispielheim</span><span>Fassade grundieren &amp; streichen</span><div class="zwei"><span class="pf">Route</span><span class="pf">Anrufen</span></div></div></div><div class="bs"><div class="kl">Material &amp; Lager · Entnahme</div><div class="gr2">QR-Etikett gescannt</div><div class="kt"><span class="ub">MAT-001</span><b>Abdeckband 30 mm</b><span class="lz">Aus: Sprinter</span></div><div class="kt"><span class="ub">Auf Baustelle</span><b>Familie Weber</b><div class="menge"><span>−</span><b>3 Rollen</b><span>+</span></div></div><div class="pf voll">Entnahme buchen</div></div><div class="bs"><div class="kl">Familie Weber</div><div class="gr2">Tagesrapport</div><div class="kt"><span class="ub">Arbeitszeit</span><b>7,5 Stunden</b></div><div class="kt"><span class="ub">Was wurde gemacht?</span><span>Fassade grundiert, Nordseite gestrichen</span><div class="zwei"><i class="foto"></i><i class="foto f2"></i></div></div><div class="pf voll">An das Büro senden</div></div><div class="tabs"><span class="an"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Heute</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>Zeiten</span><span><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Urlaub</span><span><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/></svg>Mehr</span></div></div></div>
-</div></div>
+<div>
+<div class="geraete buehne3d">
+<div class="kippen"><div class="laptop"><div class="schirm"><img src="../bilder/programm-start.png?v=5" alt="Startseite mit offenen Angeboten, Rechnungen, Baustellen heute, Umsatz und „Zu erledigen“" width="1250" height="869" fetchpriority="high" class="an"><img src="../bilder/programm-rechnung.png?v=5" alt="Neue Rechnung mit Summen-Karte, Haken für E-Rechnung und § 35a-Arbeitslohn" width="1213" height="865" decoding="async" loading="lazy"><img src="../bilder/programm-rechnung-einlesen.png?v=5" alt="Eingelesene Großhändler-Rechnung mit erkannten Positionen und Zuordnung zu Lagerartikeln" width="1229" height="949" decoding="async" loading="lazy"><img src="../bilder/programm-monatsabschluss.png?v=5" alt="Monatsabschluss mit Einnahmen und Ausgaben des Monats und Knopf zum Festschreiben" width="1227" height="887" decoding="async" loading="lazy"></div></div><div class="sockel"></div></div>
+<img class="handy-png" src="../bilder/betriebsmanager/handy-geraet-heute.png" alt="" width="520" height="792" aria-hidden="true">
+<div class="meldung an" aria-hidden="true"><span class="haken"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Eingestempelt · 7:02 Uhr</b><small>Tim ist auf der Baustelle Weber</small></span></div><div class="meldung" aria-hidden="true"><span class="haken"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Rechnung fertig</b><small>Als E-Rechnung (ZUGFeRD)</small></span></div><div class="meldung" aria-hidden="true"><span class="haken"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>6 Positionen erkannt</b><small>Direkt ins Lager gebucht</small></span></div><div class="meldung" aria-hidden="true"><span class="haken"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Steuerberater-Paket bereit</b><small>Monat festgeschrieben</small></span></div>
+</div>
+<div class="reiter quer" role="tablist" aria-label="Ansicht im Programm auswählen"><button type="button" role="tab" id="tr-0" aria-controls="tp-0" aria-selected="true" data-handy="nein">Startseite<span class="r-balken"><i></i></span></button><button type="button" role="tab" id="tr-1" aria-controls="tp-1" aria-selected="false" tabindex="-1" data-handy="nein">Rechnung<span class="r-balken"><i></i></span></button><button type="button" role="tab" id="tr-2" aria-controls="tp-2" aria-selected="false" tabindex="-1" data-handy="nein">Lieferanten-Rechnung<span class="r-balken"><i></i></span></button><button type="button" role="tab" id="tr-3" aria-controls="tp-3" aria-selected="false" tabindex="-1" data-handy="nein">Monatsabschluss<span class="r-balken"><i></i></span></button></div>
+<div class="tafel unter"><div role="tabpanel" id="tp-0" aria-labelledby="tr-0"><p>Startseite: Zahlen des Tages, Baustellen von heute und was zu erledigen ist</p></div><div role="tabpanel" id="tp-1" aria-labelledby="tr-1" hidden><p>Rechnung: Summe, E-Rechnung und § 35a sofort im Blick</p></div><div role="tabpanel" id="tp-2" aria-labelledby="tr-2" hidden><p>Lieferanten-Rechnung einlesen: PDF hochladen, Positionen landen im Lager</p></div><div role="tabpanel" id="tp-3" aria-labelledby="tr-3" hidden><p>Monatsabschluss: festschreiben, Paket für den Steuerberater</p></div></div>
+<div class="t-steuer"><button type="button" class="t-pause" aria-pressed="false" aria-label="Automatischen Wechsel anhalten"><svg class="p-an" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg><svg class="p-aus" hidden width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button><span>Echte Bildschirmfotos mit dem Beispielbetrieb aus dem Übungsmodus</span></div>
 </div>
 </div>
 </section>
 
-<section id="buerozeit">
+<section class="leiste dunkel" aria-label="Unsere Versprechen">
 <div class="wrap">
-<div class="titel"><h2>Wie viel Zeit sitzen Sie heute im Büro?</h2><p>Angebote tippen, Stundenzettel abschreiben, Rechnungen, Mahnungen, Ablage – das meiste davon erledigt der Chef selbst. Oft abends oder am Wochenende.</p></div>
-<div class="zahlen">
-<div class="zahl"><b>12,8 Std.</b><p>pro Woche wenden Handwerksbetriebe im Schnitt für Bürokratie und Dokumentation auf.</p><small>Umfrage der Handwerkskammer Dortmund</small></div>
-<div class="zahl"><b>30 %</b><p>ihrer Arbeitszeit verbringen Führungskräfte mit Berichts- und Dokumentationspflichten.</p><small>IW Köln, Beschäftigtenbefragung 2025</small></div>
-<div class="zahl"><b>1 Tag</b><p>pro Woche und mehr – so viel geht bei jedem Zweiten für Dokumentation drauf.</p><small>IW Köln, Beschäftigtenbefragung 2025</small></div>
+<div><b>Einmal kaufen</b> – läuft unbegrenzt weiter</div>
+<div><b>Keine Kosten</b> pro Mitarbeiter</div>
+<div><b>E-Rechnung</b> (ZUGFeRD) automatisch</div>
+<div><b>Vorführung</b> im Raum Rems-Murr und Stuttgart</div>
 </div>
-<div class="rechner" id="zeitrechner">
-<div>
-<h3>Was ist Ihnen eine gesparte Stunde wert?</h3>
-<p style="margin:0;color:var(--leise)">Rechnen Sie mit Ihren eigenen Zahlen.</p>
-<label for="r-std">Gesparte Bürozeit pro Woche: <output id="o-std">4</output> Std.</label>
+</section>
+
+<section class="dunkel abschnitt" id="buerozeit">
+<div class="wrap">
+<p class="oberzeile">Bürozeit</p>
+<h2 class="gross">Wie viel Zeit sitzen Sie heute im Büro?</h2>
+<p class="lead">Angebote tippen, Stundenzettel abschreiben, Rechnungen, Mahnungen, Ablage – das meiste davon erledigt der Chef selbst. Oft abends oder am Wochenende.</p>
+<div class="zahlen">
+<div class="stat auftauchen"><b>12,8 Std.</b><p>pro Woche wenden Handwerksbetriebe im Schnitt für Bürokratie und Dokumentation auf.</p><small>Umfrage der Handwerkskammer Dortmund</small></div>
+<div class="stat auftauchen"><b>30 %</b><p>ihrer Arbeitszeit verbringen Führungskräfte mit Berichts- und Dokumentationspflichten.</p><small>IW Köln, Beschäftigtenbefragung 2025</small></div>
+<div class="stat auftauchen"><b>1 Tag</b><p>pro Woche und mehr – so viel geht bei jedem Zweiten für Dokumentation drauf.</p><small>IW Köln, Beschäftigtenbefragung 2025</small></div>
+</div>
+<div class="rechner hell" id="zeitrechner" style="color:var(--text)">
+<div class="r-eingabe">
+<h3 style="font-size:20px;margin:0 0 4px">Was ist Ihnen eine gesparte Stunde wert?</h3>
+<p style="margin:0 0 6px;color:var(--leise);font-size:15px">Rechnen Sie mit Ihren eigenen Zahlen.</p>
+<label for="r-std">Gesparte Bürozeit pro Woche <output id="o-std">4</output></label>
 <input type="range" id="r-std" min="1" max="12" step="1" value="4">
-<label for="r-satz">Ihr Stundenverrechnungssatz: <output id="o-satz">55</output> €</label>
+<label for="r-satz">Ihr Stundenverrechnungssatz (€) <output id="o-satz">55</output></label>
 <input type="range" id="r-satz" min="35" max="95" step="5" value="55">
 </div>
-<div class="ergebnis" aria-live="polite">
-<div><span>Gesparte Zeit im Jahr</span><strong id="e-std">184 Std.</strong></div>
-<div><span>Das sind Arbeitstage</span><strong id="e-tage">23 Tage</strong></div>
-<div class="gross"><span>Wert Ihrer Zeit pro Jahr</span><strong id="e-wert">10.120 €</strong></div>
-<div><span>Komplettpaket (1.090 €) ist bezahlt nach</span><strong id="e-amort">5 Wochen</strong></div>
-<p class="quelle" style="margin:6px 0 0">Rechenbeispiel mit 46 Arbeitswochen im Jahr und 8 Stunden pro Tag. Wie viel Sie wirklich sparen, hängt von Ihrem Betrieb ab – bei der Vorführung schauen wir uns das gemeinsam an.</p>
+<div class="r-ergebnis" aria-live="polite">
+<div class="zeile"><span>Gesparte Zeit im Jahr</span><b id="e-std">184 Std.</b></div>
+<div class="zeile"><span>Das sind Arbeitstage</span><b id="e-tage">23 Tage</b></div>
+<div class="ersparnis" style="margin-top:14px"><div><small>Wert Ihrer Zeit pro Jahr</small><span class="zahl" id="e-wert">10.120 €</span></div><div><small>Komplettpaket (1.090 €) ist bezahlt nach</small><b id="e-amort">5 Wochen</b></div></div>
+<p class="quelle">Rechenbeispiel mit 46 Arbeitswochen im Jahr und 8 Stunden pro Tag. Wie viel Sie wirklich sparen, hängt von Ihrem Betrieb ab – bei der Vorführung schauen wir uns das gemeinsam an.</p>
 </div>
 </div>
-<p class="quelle">Quellen: <a href="https://www.hwk-do.de/wp-content/uploads/2023/02/Sonderumfrage-zum-Buerokratieabbau-Fruehjahr-2020.pdf">Handwerkskammer Dortmund, Sonderumfrage Bürokratieabbau</a> · <a href="https://www.iwkoeln.de/studien/andrea-hammermann-klaus-heiner-roehl-ein-tag-pro-woche-fuer-buerokratie.html">IW Köln, „Ein Tag pro Woche für Bürokratie“, Kurzbericht 94/2025</a>.</p>
+<p class="quelle-d">Quellen: <a href="https://www.hwk-do.de/wp-content/uploads/2023/02/Sonderumfrage-zum-Buerokratieabbau-Fruehjahr-2020.pdf">Handwerkskammer Dortmund, Sonderumfrage Bürokratieabbau</a> · <a href="https://www.iwkoeln.de/studien/andrea-hammermann-klaus-heiner-roehl-ein-tag-pro-woche-fuer-buerokratie.html">IW Köln, „Ein Tag pro Woche für Bürokratie“, Kurzbericht 94/2025</a>.</p>
 </div>
 </section>
 
-<section id="video" class="weiss">
+<section class="geschichte dunkel abschnitt" id="programm" aria-labelledby="g-titel" style="border-top:1px solid var(--linie-d)">
 <div class="wrap">
-<div class="titel" style="margin-bottom:20px"><h2>Zwei Videos, je gut eine halbe Minute</h2><p>So sieht die Arbeit mit dem Programm aus – im Büro und auf der Baustelle.</p></div>
-<div class="videos">
-<figure><video controls preload="metadata" playsinline poster="../bilder/video-vorschau.jpg?v=4" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--linie);box-shadow:0 12px 40px rgba(32,33,36,.10);background:#202124"><source src="../bilder/video-anfrage-angebot.mp4?v=4" type="video/mp4"><a href="../bilder/video-anfrage-angebot.mp4">Video herunterladen</a></video><figcaption><b>Von der Anfrage zum Angebot</b>Übersicht, aufmessen, fertiges Angebot mit Ihren Preisen.</figcaption></figure>
-<figure><video controls preload="metadata" playsinline poster="../bilder/video2-vorschau.jpg?v=4" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--linie);box-shadow:0 12px 40px rgba(32,33,36,.10);background:#202124"><source src="../bilder/video-baustelle-rechnung.mp4?v=4" type="video/mp4"><a href="../bilder/video-baustelle-rechnung.mp4">Video herunterladen</a></video><figcaption><b>Von der Baustelle zur Rechnung</b>Baustelle am Handy, Material per QR-Etikett – und die Rechnung ist fertig.</figcaption></figure>
+<div>
+<p class="oberzeile" id="so-gehts">So läuft ein Auftrag</p>
+<h2 class="gross" id="g-titel">Einmal erfasst.<br>Wandert von selbst weiter.</h2>
+<div class="g-schritte"><div class="g-schritt an" data-i="0"><span class="nr">01 · ANFRAGE &amp; AUFMASS</span><h3>Anfrage aufnehmen, Räume aufmessen.</h3><p>Kunde, Baustelle und Wunsch in 30 Sekunden angelegt. Maße eingeben, Abzüge für Fenster und Türen – Flächen und Materialbedarf rechnet das Programm.</p><img class="mobilbild" src="../bilder/beispiel-aufmass.jpg?v=2" alt="Aufmaß mit Wand- und Deckenflächen und Materialbedarf" width="910" height="1287" loading="lazy"></div><div class="g-schritt" data-i="1"><span class="nr">02 · ANGEBOT</span><h3>Ankreuzen, was gemacht wird.</h3><p>Das Angebot mit Ihren Preisen ist fertig – Lohn und Material getrennt, auf Wunsch mit Bild von Tapete oder Farbton.</p><img class="mobilbild" src="../bilder/beispiel-angebot-1.jpg?v=2" alt="Fertiges Angebot mit Positionen und Ihren Preisen" width="910" height="1287" loading="lazy"></div><div class="g-schritt" data-i="2"><span class="nr">03 · BAUSTELLE</span><h3>Ihre Leute stempeln am Handy.</h3><p>Jeder sieht seine Baustelle von heute mit Route und Anruf-Knopf, stempelt ein und schickt abends den Tagesrapport – ohne App, im normalen Browser.</p><img class="mobilbild" src="../bilder/betriebsmanager/handy-geraet-heute.png" alt="Handy-Ansicht „Heute“ mit Stempel-Stand und Baustelle" width="520" height="792" loading="lazy"></div><div class="g-schritt" data-i="3"><span class="nr">04 · MATERIAL</span><h3>QR-Etikett scannen, Material gebucht.</h3><p>Wer Material aus Lager oder Fahrzeug nimmt, scannt das Etikett. Der Bestand stimmt, und das Material landet auf der richtigen Baustelle.</p><img class="mobilbild" src="../bilder/betriebsmanager/handy-geraet-material.png" alt="Material und Lager auf dem Handy mit Bestand und Ampel" width="520" height="792" loading="lazy"></div><div class="g-schritt" data-i="4"><span class="nr">05 · RECHNUNG</span><h3>Die Rechnung entsteht mit einem Klick.</h3><p>Stunden, Material und Angebot sind schon da. Jede Rechnung ist automatisch eine E-Rechnung (ZUGFeRD), § 35a-Arbeitslohn inklusive.</p><img class="mobilbild" src="../bilder/programm-rechnung.png?v=5" alt="Neue Rechnung mit Summen-Karte" width="1213" height="865" loading="lazy"></div></div>
 </div>
+<div class="g-buehne" aria-hidden="true"><div class="g-szene an"><img class="blatt vorne" src="../bilder/beispiel-aufmass.jpg?v=2" alt="" width="910" height="1287" loading="lazy" style="width:52%;transform:rotate(-2deg)"><div class="marker" style="right:4%;bottom:12%"><span class="punkt"></span>Materialbedarf berechnet</div></div><div class="g-szene"><img class="blatt vorne" src="../bilder/beispiel-angebot-1.jpg?v=2" alt="" width="910" height="1287" loading="lazy" style="width:52%;transform:rotate(-2deg)"><div class="marker" style="left:4%;bottom:12%"><span class="punkt"></span>Angebot mit Ihren Preisen</div></div><div class="g-szene"><img class="telefon" src="../bilder/betriebsmanager/handy-geraet-heute.png" alt="" width="520" height="792" loading="lazy"><div class="marker" style="right:4%;bottom:12%"><span class="punkt"></span>Eingestempelt 07:24 Uhr</div></div><div class="g-szene"><img class="telefon" src="../bilder/betriebsmanager/handy-geraet-material.png" alt="" width="520" height="792" loading="lazy"><div class="marker" style="left:4%;bottom:12%"><span class="punkt"></span>3 Rollen auf Baustelle gebucht</div></div><div class="g-szene"><div class="fenster"><div class="leiste-o"><i></i><i></i><i></i></div><img src="../bilder/programm-rechnung.png?v=5" alt="" width="1213" height="865" loading="lazy"></div><div class="marker" style="right:4%;bottom:12%"><span class="punkt"></span>E-Rechnung (ZUGFeRD)</div></div></div>
+</div>
+</section>
 
-<div class="titel" id="so-gehts" style="margin-top:44px">
-<h2 style="font-size:1.6rem">So einfach läuft ein Auftrag</h2>
-<p>Keine doppelte Tipperei: Was einmal erfasst ist, wandert von selbst weiter.</p>
+<section class="dunkel abschnitt" id="video" style="border-top:1px solid var(--linie-d)">
+<div class="wrap">
+<p class="oberzeile">Videos</p>
+<h2 class="gross">Zwei Videos, je gut eine halbe Minute.</h2>
+<p class="lead">So sieht die Arbeit mit dem Programm aus – im Büro und auf der Baustelle.</p>
+<div class="videos">
+<figure><video controls preload="none" playsinline poster="../bilder/video-vorschau.jpg?v=4"><source src="../bilder/video-anfrage-angebot.mp4?v=4" type="video/mp4"><a href="../bilder/video-anfrage-angebot.mp4">Video herunterladen</a></video><figcaption><b>Von der Anfrage zum Angebot</b>Übersicht, aufmessen, fertiges Angebot mit Ihren Preisen.</figcaption></figure>
+<figure><video controls preload="none" playsinline poster="../bilder/video2-vorschau.jpg?v=4"><source src="../bilder/video-baustelle-rechnung.mp4?v=4" type="video/mp4"><a href="../bilder/video-baustelle-rechnung.mp4">Video herunterladen</a></video><figcaption><b>Von der Baustelle zur Rechnung</b>Baustelle am Handy, Material per QR-Etikett – und die Rechnung ist fertig.</figcaption></figure>
 </div>
-<div class="raster r3">
-<div class="karte schritt"><div class="nr">1</div><div><h3>Anfrage aufnehmen</h3><p>Kunde, Baustelle und Wunsch – in 30 Sekunden angelegt.</p></div></div>
-<div class="karte schritt"><div class="nr">2</div><div><h3>Aufmessen &amp; anbieten</h3><p>Maße eingeben, ankreuzen was gemacht wird – das Angebot mit Ihren Preisen ist fertig.</p></div></div>
-<div class="karte schritt"><div class="nr">3</div><div><h3>Ausführen &amp; abrechnen</h3><p>Ihre Leute stempeln am Handy, Material wird gebucht – die Rechnung entsteht mit einem Klick.</p></div></div>
 </div>
-<h2 style="font-size:1.6rem;margin-top:44px">Was brauchen Sie dafür?</h2>
+</section>
+
+<section class="hellgrau abschnitt" id="handy">
+<div class="wrap">
+<p class="oberzeile">Für Ihre Leute</p>
+<h2 class="gross">Und so sieht es auf dem Handy aus.</h2>
+<p class="lead">Auf dem Handy sehen Ihre Leute nur das, was sie brauchen: Stempeln, Tagesrapport, Urlaub, Material. Im normalen Browser – keine App-Installation nötig.</p>
+<div class="handys">
+<figure class="auftauchen"><img src="../bilder/betriebsmanager/handy-geraet-heute.png" width="520" height="792" alt="Handy-Startseite „Heute“: Stempel-Stand und Baustelle mit Route und Anrufen" loading="lazy"><figcaption>Heute<span>Baustelle, Route, Anrufen</span></figcaption></figure>
+<figure class="auftauchen"><img src="../bilder/betriebsmanager/handy-geraet-karten.png" width="520" height="792" alt="Großer Stempel-Knopf, Tagesrapport, Material und die Leiste unten" loading="lazy"><figcaption>Stempeln<span>Ein großer Knopf, Leiste unten</span></figcaption></figure>
+<figure class="auftauchen"><img src="../bilder/betriebsmanager/handy-geraet-material.png" width="520" height="792" alt="Material und Lager auf dem Handy: Bestand mit Ampel, Suche und Lagerort" loading="lazy"><figcaption>Material<span>Bestand sehen, Etikett scannen</span></figcaption></figure>
+</div>
+<div class="appzeile"><img src="../bilder/app-symbol.png" alt="App-Symbol „MG Betrieb“ auf dem Handy-Startbildschirm" width="84" height="84" loading="lazy"><p style="margin:0"><b>Fühlt sich an wie eine App.</b> Einmal „Zum Startbildschirm hinzufügen“ – schon liegt <b>MG Betrieb</b> mit eigenem Symbol neben WhatsApp und Co. Kein App-Store, kein Konto, keine Updates auf jedem Handy.</p></div>
+</div>
+</section>
+
+<section class="abschnitt" id="funktionen">
+<div class="wrap">
+<p class="oberzeile">Funktionen</p>
+<h2 class="gross">Alles, was Ihr Büro braucht.</h2>
+<p class="lead">Und nichts, was Sie nicht brauchen. Jede Kachel erklärt sich beim ersten Öffnen selbst.</p>
+<div class="karten">
+<div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg></div><h3>Angebote &amp; Rechnungen</h3><p>E-Rechnung, Abschläge, Mahnungen – § 35a automatisch.</p></div>
+<div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Ihre Leute am Handy</h3><p>Stempeln, Rapport, Urlaub – ohne App-Installation.</p></div>
+<div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 8-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div><h3>Material &amp; Lager</h3><p>QR scannen, Material gebucht – mit Preis und Bild ins Angebot.</p></div>
+<div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div><h3>Plantafel &amp; Wetter</h3><p>Wer ist wann wo – Urlaub berücksichtigt, Warnung bei Regen für Fassade, Dach und Rasen.</p></div>
+<div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div><h3>Hat es sich gelohnt?</h3><p>Nachkalkulation je Baustelle, Zahlen pro Monat.</p></div>
+<div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Sicher bei Ihnen</h3><p>Keine Cloud, tägliche Sicherung, DATEV-Export.</p></div>
+</div>
+</div>
+</section>
+
+<section class="hellgrau abschnitt" id="gewerke">
+<div class="wrap" id="beispiel">
+<p class="oberzeile">Für Ihr Gewerk gemacht</p>
+<h2 class="gross">Maler, Dach, Hausmeister, Entrümpelung.</h2>
+<p class="lead">Malersoftware, Dachdeckersoftware, Hausmeistersoftware – Sie zahlen nur, was Sie brauchen. Jedes weitere Gewerk lässt sich vorher kostenlos testen. Jede Seite zeigt ein durchgerechnetes Beispiel, echt mit dem Programm erstellt.</p>
+<div class="gewerke4"><a class="gewerk auftauchen" href="maler/"><span class="gb"><img src="../bilder/beispiel-angebot-1.jpg?v=2" alt="" width="910" height="1287" loading="lazy"></span><span class="gi"><b>Maler</b><ul><li>Raum-Aufmaß mit Flächen und Abzügen</li><li>Ihre Preisliste, Lohn und Material getrennt</li><li>Materialbedarf und Restfarben</li><li>Tapete, Boden, Farbton mit Bild im Angebot</li></ul><span style="font-size:13.5px;color:var(--leise)">Beispiel: Wohnzimmer und Flur streichen</span><span class="mehr">Mehr für Maler →</span></span></a><a class="gewerk auftauchen" href="dach-wand/"><span class="gb"><img src="../bilder/betriebsmanager/dach-kalkulation.jpg" alt="" width="1827" height="756" loading="lazy"></span><span class="gi"><b>Dach &amp; Wand</b><ul><li>Dachflächen mit Neigung</li><li>Rinnen, Fallrohre, Bleche nach Metall</li><li>Gerüst und Container im Angebot</li></ul><span style="font-size:13.5px;color:var(--leise)">Beispiel: Satteldach 153,8 m² mit Rinnen, Gerüst und Container</span><span class="mehr">Mehr für Dach &amp; Wand →</span></span></a><a class="gewerk auftauchen" href="hausmeister/"><span class="gb"><img src="../bilder/betriebsmanager/hausmeister-aufgabenplan.jpg" alt="" width="1815" height="805" loading="lazy"></span><span class="gi"><b>Hausmeister</b><ul><li>Objekte mit Aufgabenplan</li><li>Monatsrechnung auf Knopfdruck</li></ul><span style="font-size:13.5px;color:var(--leise)">Beispiel: Wohnanlage mit Aufgabenplan und Monatspauschale</span><span class="mehr">Mehr für Hausmeister →</span></span></a><a class="gewerk auftauchen" href="entruempelung/"><span class="gb"><img src="../bilder/betriebsmanager/entruempelung-kalkulation.jpg" alt="" width="1486" height="832" loading="lazy"></span><span class="gi"><b>Entrümpelung</b><ul><li>Besichtigung mit m³-Kalkulation</li><li>Angebot direkt aus der Besichtigung</li></ul><span style="font-size:13.5px;color:var(--leise)">Beispiel: 3-Zimmer-Wohnung, 28 m³</span><span class="mehr">Mehr für Entrümpelung →</span></span></a></div>
+</div>
+</section>
+
+<section class="abschnitt" id="e-rechnung">
+<div class="wrap">
+<p class="oberzeile">E-Rechnung</p>
+<h2 class="gross">Die E-Rechnung wird Pflicht – sind Sie bereit?</h2>
+<p class="lead">Rechnungen an Firmenkunden müssen bald als E-Rechnung verschickt werden. Ein einfaches PDF per E-Mail reicht dann nicht mehr. Mit dem MG Betriebsmanager ist jede Rechnung automatisch eine E-Rechnung (ZUGFeRD).</p>
+<div class="zeitleiste">
+<div class="karte auftauchen"><div class="jahr">seit 2025</div><p>Alle Betriebe müssen E-Rechnungen <b>empfangen</b> können.</p></div>
+<div class="karte auftauchen"><div class="jahr">ab 2027</div><p>Betriebe mit mehr als 800.000 € Umsatz im Vorjahr müssen E-Rechnungen an Firmenkunden <b>ausstellen</b>.</p></div>
+<div class="karte auftauchen"><div class="jahr">ab 2028</div><p>Die Pflicht gilt für <b>alle</b> Betriebe bei Rechnungen an Firmenkunden – auch Hausverwaltungen und Bauträger.</p></div>
+</div>
+<p class="quelle">Rechnungen an Privatkunden sind nicht betroffen, ebenso Kleinunternehmer und Kleinbetragsrechnungen bis 250 €. Stand 11/2026, Quellen: <a href="https://www.zdh.de/ueber-uns/fachbereich-steuern-und-finanzen/elektronische-rechnung/">ZDH</a>, <a href="https://www.ihk.de/stuttgart/fuer-unternehmen/recht-und-steuern/steuerrecht/steuermeldungen/e-rechnung-5864496">IHK Region Stuttgart</a>. Keine Steuerberatung – fragen Sie im Zweifel Ihren Steuerberater.</p>
+<p style="margin-top:14px"><a href="../ratgeber/e-rechnung-handwerk/" style="font-weight:700">Alles zur E-Rechnung im Handwerk: Fristen, Ausnahmen, Checkliste →</a></p>
+</div>
+</section>
+
+<section class="hellgrau abschnitt" id="preise">
+<div class="wrap">
+<p class="oberzeile">Preise</p>
+<h2 class="gross">Einmal kaufen. Dauerhaft nutzen.</h2>
+<p class="lead">Keine Kosten pro Mitarbeiter, kein Pflicht-Abo. 12 Monate alle Neuerungen inklusive. Einführungspreise für die ersten 20 Betriebe.</p>
+<div class="preise3">
+<div class="preiskarte auftauchen"><h3>Grundpaket + 1 Gewerk</h3><div class="preis">790 €<small>einmalig</small></div><div class="alt">statt 1.190 €</div><p>Büro, Team, Lager und Ihr Gewerk. Jedes weitere Gewerk + 250 €. 12 Monate Neuerungen &amp; Support inklusive.</p><a class="knopf randhell" href="../bestellen/?p=bm">Bestellen</a></div>
+<div class="preiskarte beliebt auftauchen"><span class="flagge">Beliebt</span><h3>Komplett</h3><div class="preis">1.090 €<small>einmalig</small></div><div class="alt">statt 1.690 €</div><p>Alle Gewerke und Finanzen – 12 Monate Neuerungen &amp; Support inklusive.</p><a class="knopf voll" href="../bestellen/?p=bm&amp;paket=komplett">Jetzt bestellen</a></div>
+<div class="preiskarte auftauchen"><h3>In Raten</h3><div class="preis">ab 69 €<small>pro Monat</small></div><div class="alt" style="text-decoration:none">12 Raten</div><p>Nach der letzten Rate gehört die Software Ihnen.</p><a class="knopf randhell" href="../bestellen/?p=bm&amp;zahlung=raten">In Raten bestellen</a></div>
+</div>
+<p class="fussnote">Einführungspreise gültig für die ersten 20 Betriebe bzw. bis 30.06.2027. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Angebot für Unternehmer. Optional: Einrichtung vor Ort 249 € (inkl. 25 km Anfahrt ab Weissach im Tal, darüber 0,50 €/km), per Fernwartung 149 €, Software-Pflege &amp; Support ab dem 2. Jahr 19 € pro Monat (228 € im Jahr). Sicherheits- und Gesetzes-Updates mindestens 5 Jahre kostenlos – auch ohne Pflege.</p>
+
+<div id="mietvergleich" style="margin-top:72px">
+<p class="oberzeile">Kaufen statt mieten</p>
+<h2 class="gross" style="font-size:clamp(28px,3.4vw,40px)">Rechnen Sie selbst.</h2>
+<p class="lead">Die meisten Handwerker-Programme kosten jeden Monat – und für jeden Mitarbeiter mit Handy-Zugang noch einmal extra. Beim MG Betriebsmanager zahlen Sie einmal.</p>
+<div class="rechner auftauchen" id="mietrechner">
+<div class="r-eingabe">
+<label for="m-ma">Mitarbeiter mit Handy-Zugang <output id="mo-ma">4</output></label>
+<input type="range" id="m-ma" min="0" max="15" step="1" value="4">
+<label for="m-buero">Büro-Arbeitsplätze <output id="mo-buero">1</output></label>
+<input type="range" id="m-buero" min="1" max="3" step="1" value="1">
+<label for="m-jahre">Zeitraum in Jahren <output id="mo-jahre">3</output></label>
+<input type="range" id="m-jahre" min="1" max="5" step="1" value="3">
+<label class="haken-check"><input type="checkbox" id="m-pflege" checked> mit Software-Pflege &amp; Support (19 € pro Monat ab dem 2. Jahr)</label>
+</div>
+<div class="r-ergebnis" aria-live="polite">
+<div class="v-zeile"><div><span>Typische Mietsoftware</span><span id="me-miete">6.480 €</span></div><div class="v-spur"><i id="mb-miete" style="width:100%"></i></div></div>
+<div class="v-zeile"><div><span>MG Betriebsmanager Komplett</span><span class="gut" id="me-mg">1.546 €</span></div><div class="v-spur"><i class="gut" id="mb-mg" style="width:24%"></i></div></div>
+<div class="ersparnis"><div><small>Sie sparen</small><span class="zahl" id="me-spar">4.934 €</span></div><div><small>Der Kauf hat sich gegenüber Miete bezahlt nach</small><b id="me-amort">7 Monaten</b></div></div>
+<p class="quelle">Mietsoftware: Beispielrechnung mit 60 € je Büro-Arbeitsplatz und 30 € je Mitarbeiter-Zugang pro Monat – so liegen typische Listenpreise bekannter Handwerker-Programme (Stand 11/2026), oft zuzüglich Einrichtung. MG Betriebsmanager: Komplettpaket 1.090 € (Einführungspreis), 12 Monate Software-Pflege &amp; Support inklusive. Gemäß § 19 UStG ohne Umsatzsteuer.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="abschnitt" id="testen">
+<div class="wrap">
+<p class="oberzeile">Kostenlos testen</p>
+<h2 class="gross">Selbst ausprobieren – 28 Tage kostenlos.</h2>
+<p class="lead">Die Testversion ist voll freigeschaltet. Zum Kennenlernen gibt es einen Beispielbetrieb mit Baustellen, Angeboten und Mitarbeitern – Ihre echten Daten bleiben davon unberührt.</p>
+<h3 style="margin:40px 0 0;font-size:20px">Was brauchen Sie dafür?</h3>
 <div class="brauche">
 <div><b>Einen Windows-PC</b><span>im Büro, Windows 10 oder 11. Kein Server, keine Cloud.</span></div>
 <div><b>Die Handys Ihrer Leute</b><span>mit normalem Browser – keine App, kein App-Store.</span></div>
 <div><b>Internet</b><span>nur für Updates und Wetter. Ihre Daten bleiben auf dem PC.</span></div>
 <div><b>Für unterwegs</b><span>FRITZ!Box mit VPN oder das kostenlose NetBird – richten wir auf Wunsch ein.</span></div>
 </div>
-<p class="klein-hinweis">Rund um die Uhr erreichbar, auch früh um sechs? Dann reicht ein lautloser Mini-PC – <a href="#fragen">Details in den Fragen</a>.</p>
+<div class="download">
+<div><h3>MG Betriebsmanager – Testversion</h3><p>Für Windows 10 und 11 · Internetverbindung bei der Installation nötig</p><p>Lieber mit Hilfe? Wir richten es Ihnen per Fernwartung ein (149 €) oder zeigen es Ihnen bei einer <a href="#kontakt">kostenlosen Vorführung</a>.</p></div>
+<a class="knopf voll" href="https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.10.exe">Setup herunterladen</a>
+</div>
+<p class="klein-hinweis">Herunterladen, zuerst den Übungsmodus öffnen, bei Gefallen freischalten – <a href="../hilfe/#betriebsmanager">Schritt für Schritt erklärt</a>. Windows warnt beim Herunterladen? <a href="../hilfe/#windows-warnung">So geht es weiter</a>. Rund um die Uhr erreichbar, auch früh um sechs? Dann reicht ein lautloser Mini-PC – <a href="#minipc">Details in den Fragen</a>.</p>
 </div>
 </section>
 
-<section id="programm">
+<section class="hellgrau abschnitt" id="vertrauen">
 <div class="wrap">
-<div class="titel"><h2>So sieht das Programm wirklich aus</h2><p>Echte Bildschirmfotos – keine Grafiken. Ruhig, hell und übersichtlich: Was heute wichtig ist, steht oben.</p></div>
-<div class="raster r2 galerie">
-<figure style="grid-column:1/-1"><figcaption>Startseite: Zahlen des Tages, Baustellen von heute und was zu erledigen ist</figcaption><a href="../bilder/programm-start.png?v=5"><img src="../bilder/programm-start.png?v=5" alt="Startseite mit offenen Angeboten, Rechnungen, Baustellen heute, Umsatz, Zu erledigen und Schnellzugriff" loading="lazy" width="1250" height="869"></a></figure><figure><figcaption>Rechnung: Summe, E-Rechnung und § 35a sofort im Blick</figcaption><a href="../bilder/programm-rechnung.png?v=5"><img src="../bilder/programm-rechnung.png?v=5" alt="Neue Rechnung mit Summen-Karte, Haken für E-Rechnung und § 35a-Arbeitslohn" loading="lazy" width="1213" height="865"></a></figure><figure><figcaption>Einstellungen: einmal einrichten, fertig</figcaption><a href="../bilder/programm-einstellungen.png?v=5"><img src="../bilder/programm-einstellungen.png?v=5" alt="Firmen-Einstellungen mit aufklappbaren Bereichen und Software-Pflege" loading="lazy" width="1225" height="893"></a></figure><figure><figcaption>Lieferanten-Rechnung einlesen: PDF hochladen, Positionen landen im Lager</figcaption><a href="../bilder/programm-rechnung-einlesen.png?v=5"><img src="../bilder/programm-rechnung-einlesen.png?v=5" alt="Eingelesene Großhändler-Rechnung mit sechs erkannten Positionen, Zuordnung zu Lagerartikeln" loading="lazy" width="1229" height="949"></a></figure><figure><figcaption>Monatsabschluss: festschreiben, Paket für den Steuerberater</figcaption><a href="../bilder/programm-monatsabschluss.png?v=5"><img src="../bilder/programm-monatsabschluss.png?v=5" alt="Monatsabschluss mit Einnahmen und Ausgaben des Monats und Knopf zum Festschreiben" loading="lazy" width="1227" height="887"></a></figure>
+<p class="oberzeile">Sicherheit</p>
+<h2 class="gross">Ihr Programm. Ihre Daten. Auch in zehn Jahren.</h2>
+<p class="lead">Bei Mietsoftware hängt Ihr Büro am Abo und am Server des Anbieters. Beim MG Betriebsmanager nicht.</p>
+<div class="karten">
+<div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div><h3>Ihre Daten gehören Ihnen</h3><p>Alles liegt als normale Tabellen auf Ihrem PC – mit Excel lesbar. Kein Konto bei uns, keine Sperre, kein Datenumzug zu einem Anbieter.</p></div>
+<div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.8 0"/></svg></div><h3>Läuft auch ohne uns</h3><p>Der Freischalt-Code wird auf Ihrem PC geprüft, ohne Verbindung zu unserem Server. Selbst wenn es uns eines Tages nicht mehr gäbe: Ihr Programm arbeitet weiter.</p></div>
+<div class="karte auftauchen"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Jeden Tag gesichert</h3><p>Automatische Sicherung jeden Tag, die letzten 14 Tage bleiben liegen. Auf Wunsch zusätzlich auf USB-Stick, NAS oder OneDrive – und vor jedem Update noch einmal extra.</p></div>
 </div>
-<h3 style="margin-top:48px;font-size:1.4rem;color:var(--navy)">Und so sieht es auf dem Handy Ihrer Leute aus</h3>
-<img class="handybild" src="../bilder/betriebsmanager/handy-mitarbeiter.jpg" alt="Handy mit der Mitarbeiter-Ansicht des MG Betriebsmanagers: eingestempelt, Baustelle von heute, Route und Anrufen, Tagesrapport" width="1200" height="853" loading="lazy">
-<div class="handys" style="grid-template-columns:repeat(3,minmax(0,1fr));max-width:820px;margin-left:auto;margin-right:auto"><figure><a href="../bilder/betriebsmanager/handy-geraet-heute.png" class="geraet" style="display:block"><img src="../bilder/betriebsmanager/handy-geraet-heute.png" width="520" height="792" alt="Handy-Startseite „Heute“: Stempel-Stand und Baustelle mit Route und Anrufen" loading="lazy"></a><figcaption>Heute<span>Baustelle, Route, Anrufen</span></figcaption></figure><figure><a href="../bilder/betriebsmanager/handy-geraet-karten.png" class="geraet" style="display:block"><img src="../bilder/betriebsmanager/handy-geraet-karten.png" width="520" height="792" alt="Großer Stempel-Knopf, Tagesrapport, Material und die Leiste unten" loading="lazy"></a><figcaption>Stempeln<span>Ein großer Knopf, Leiste unten</span></figcaption></figure><figure><a href="../bilder/betriebsmanager/handy-geraet-material.png" class="geraet" style="display:block"><img src="../bilder/betriebsmanager/handy-geraet-material.png" width="520" height="792" alt="Material & Lager auf dem Handy: Bestand mit Ampel, Suche und Lagerort" loading="lazy"></a><figcaption>Material<span>Bestand sehen, Etikett scannen</span></figcaption></figure></div>
-<div class="appzeile"><img src="../bilder/app-symbol.png" alt="App-Symbol „MG Betrieb“ auf dem Handy-Startbildschirm" width="84" height="84" loading="lazy"><div><b>Fühlt sich an wie eine App.</b> Einmal „Zum Startbildschirm hinzufügen“ – schon liegt <b>MG Betrieb</b> mit eigenem Symbol neben WhatsApp und Co. Kein App-Store, kein Konto, keine Updates auf jedem Handy.</div></div>
-<p class="fussnote">Bildschirmfotos mit dem Beispielbetrieb aus dem Übungsmodus. Auf dem Handy läuft alles im normalen Browser – keine App-Installation nötig. Bild antippen zum Vergrößern, nochmal antippen zum Schließen.</p>
-
-<div class="titel" id="beispiel" style="margin-top:56px"><h2 style="font-size:1.6rem">Durchgerechnete Beispiele aus Ihrem Gewerk</h2><p>Echt mit dem Programm erstellt – vom Aufmaß bis zum fertigen Angebot.</p></div>
-<div class="gewerkbsp">
-<a href="maler/"><img src="../bilder/beispiel-angebot-1.jpg?v=2" alt="" loading="lazy" width="910" height="1287"><b>Maler</b><span>Wohnzimmer und Flur streichen, Tapete mit Bild im Angebot</span></a>
-<a href="dach-wand/"><img src="../bilder/betriebsmanager/dach-kalkulation.jpg" alt="" loading="lazy" width="1827" height="756"><b>Dach &amp; Wand</b><span>Satteldach 153,8 m² mit Rinnen, Gerüst und Container</span></a>
-<a href="hausmeister/"><img src="../bilder/betriebsmanager/hausmeister-aufgabenplan.jpg" alt="" loading="lazy" width="1815" height="805"><b>Hausmeister</b><span>Wohnanlage mit Aufgabenplan und Monatspauschale</span></a>
-<a href="entruempelung/"><img src="../bilder/betriebsmanager/entruempelung-kalkulation.jpg" alt="" loading="lazy" width="1486" height="832"><b>Entrümpelung</b><span>3-Zimmer-Wohnung: 28 m³, Angebot aus der Besichtigung</span></a>
-</div>
-</div>
-</section>
-
-<section id="funktionen" class="weiss">
-<div class="wrap">
-<div class="titel">
-<h2>Alles, was Ihr Büro braucht</h2>
-<p>Und nichts, was Sie nicht brauchen. Jede Kachel erklärt sich beim ersten Öffnen selbst.</p>
-</div>
-<div class="raster r3">
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 13h8M8 17h5"/></svg></div><h3>Angebote &amp; Rechnungen</h3><p>E-Rechnung, Abschläge, Mahnungen – § 35a automatisch.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Ihre Leute am Handy</h3><p>Stempeln, Rapport, Urlaub – ohne App-Installation.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div><h3>Material &amp; Lager</h3><p>QR scannen, Material gebucht – mit Preis und Bild ins Angebot.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div><h3>Plantafel &amp; Wetter</h3><p>Wer ist wann wo – Urlaub berücksichtigt, Warnung bei Regen für Fassade, Dach und Rasen.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Hat es sich gelohnt?</h3><p>Nachkalkulation je Baustelle, Zahlen pro Monat.</p></div>
-<div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3>Sicher bei Ihnen</h3><p>Keine Cloud, tägliche Sicherung, DATEV-Export.</p></div>
-</div>
-
-<div class="titel" id="gewerke" style="margin-top:56px"><h2 style="font-size:1.6rem">Für Ihr Gewerk gemacht</h2><p>Malersoftware, Dachdeckersoftware, Hausmeistersoftware – Sie zahlen nur, was Sie brauchen – jedes weitere Gewerk lässt sich vorher kostenlos testen.</p></div>
-<div class="raster r3">
-<div class="karte"><h3>Maler</h3><ul class="liste"><li>Raum-Aufmaß mit Flächen und Abzügen</li><li>Ihre Preisliste, Lohn und Material getrennt</li><li>Materialbedarf und Restfarben</li><li>Tapete, Boden, Farbton mit Bild im Angebot</li></ul><a class="mehr" href="maler/" style="display:inline-block;margin-top:10px;font-weight:700">Mehr für Maler →</a></div>
-<div class="karte"><h3>Dach &amp; Wand</h3><ul class="liste"><li>Dachflächen mit Neigung</li><li>Rinnen, Fallrohre, Bleche nach Metall</li><li>Gerüst und Container im Angebot</li></ul><a class="mehr" href="dach-wand/" style="display:inline-block;margin-top:10px;font-weight:700">Mehr für Dach &amp; Wand →</a></div>
-<div class="karte"><h3>Hausmeister &amp; Entrümpelung</h3><ul class="liste"><li>Objekte mit Aufgabenplan</li><li>Monatsrechnung auf Knopfdruck</li><li>Besichtigung mit m³-Kalkulation</li></ul><a class="mehr" href="hausmeister/" style="display:inline-block;margin-top:10px;font-weight:700">Mehr für Hausmeister →</a><br><a class="mehr" href="entruempelung/" style="display:inline-block;margin-top:4px;font-weight:700">Mehr für Entrümpelung →</a></div>
-</div>
-</div>
-</section>
-
-<section id="e-rechnung">
-<div class="wrap">
-<div class="titel"><h2>Die E-Rechnung wird Pflicht – sind Sie bereit?</h2><p>Rechnungen an Firmenkunden müssen bald als E-Rechnung verschickt werden. Ein einfaches PDF per E-Mail reicht dann nicht mehr. Mit dem MG Betriebsmanager ist jede Rechnung automatisch eine E-Rechnung (ZUGFeRD).</p></div>
-<div class="zeitleiste">
-<div class="karte"><div class="jahr">seit 2025</div><p>Alle Betriebe müssen E-Rechnungen <b>empfangen</b> können.</p></div>
-<div class="karte"><div class="jahr">ab 2027</div><p>Betriebe mit mehr als 800.000 € Umsatz im Vorjahr müssen E-Rechnungen an Firmenkunden <b>ausstellen</b>.</p></div>
-<div class="karte"><div class="jahr">ab 2028</div><p>Die Pflicht gilt für <b>alle</b> Betriebe bei Rechnungen an Firmenkunden – auch Hausverwaltungen und Bauträger.</p></div>
-</div>
-<p class="quelle">Rechnungen an Privatkunden sind nicht betroffen, ebenso Kleinunternehmer und Kleinbetragsrechnungen bis 250 €. Stand 11/2026, Quellen: <a href="https://www.zdh.de/ueber-uns/fachbereich-steuern-und-finanzen/elektronische-rechnung/">ZDH</a>, <a href="https://www.ihk.de/stuttgart/fuer-unternehmen/recht-und-steuern/steuerrecht/steuermeldungen/e-rechnung-5864496">IHK Region Stuttgart</a>. Keine Steuerberatung – fragen Sie im Zweifel Ihren Steuerberater.</p>
-<p style="text-align:center;margin-top:16px"><a href="../ratgeber/e-rechnung-handwerk/" style="font-weight:700">Alles zur E-Rechnung im Handwerk: Fristen, Ausnahmen, Checkliste →</a></p>
-</div>
-</section>
-
-<section id="preise" class="preise">
-<div class="wrap">
-<div class="titel"><h2>Einmal kaufen. Dauerhaft nutzen.</h2><p>Keine Kosten pro Mitarbeiter, kein Pflicht-Abo. 12 Monate alle Neuerungen inklusive. Einführungspreise für die ersten 20 Betriebe.</p></div>
-<div class="raster r3">
-<div class="karte"><h3>Grundpaket + 1 Gewerk</h3><div class="preis">790 €</div><div class="alt">statt 1.190 €</div><p>Büro, Team, Lager und Ihr Gewerk. Jedes weitere Gewerk + 250 €. 12 Monate Neuerungen &amp; Support inklusive.</p><a class="knopf rand" style="margin-top:14px" href="../bestellen/?p=bm">Bestellen</a></div>
-<div class="karte hervor"><span class="band">Beliebt</span><h3>Komplett</h3><div class="preis">1.090 €</div><div class="alt">statt 1.690 €</div><p>Alle Gewerke und Finanzen – 12 Monate Neuerungen &amp; Support inklusive.</p><a class="knopf gelb" style="margin-top:14px" href="../bestellen/?p=bm&amp;paket=komplett">Jetzt bestellen</a></div>
-<div class="karte"><h3>In Raten</h3><div class="preis">ab 69 €</div><div style="color:var(--leise);font-size:.95rem">pro Monat, 12 Raten</div><p>Nach der letzten Rate gehört die Software Ihnen.</p><a class="knopf rand" style="margin-top:14px" href="../bestellen/?p=bm&amp;zahlung=raten">In Raten bestellen</a></div>
-</div>
-<p class="fussnote">Einführungspreise gültig für die ersten 20 Betriebe bzw. bis 30.06.2027. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Angebot für Unternehmer. Optional: Einrichtung vor Ort 249 € (inkl. 25 km Anfahrt ab Weissach im Tal, darüber 0,50 €/km), per Fernwartung 149 €, Software-Pflege &amp; Support ab dem 2. Jahr 19 € pro Monat (228 € im Jahr). Sicherheits- und Gesetzes-Updates mindestens 5 Jahre kostenlos – auch ohne Pflege.</p>
-<details id="mietvergleich" class="aufklapp"><summary>🧮 Kaufen statt mieten – rechnen Sie selbst</summary>
-
-<div class="titel"><p>Die meisten Handwerker-Programme kosten jeden Monat – und für jeden Mitarbeiter mit Handy-Zugang noch einmal extra. Beim MG Betriebsmanager zahlen Sie einmal.</p></div>
-<div class="rechner" id="mietrechner">
+<div class="person auftauchen" id="persoenlich">
+<img src="../bilder/team/dirk.jpg" alt="Dirk S., Lackierermeister" width="400" height="400" loading="lazy">
 <div>
-<h3>Ihr Betrieb</h3>
-<label for="m-ma">Mitarbeiter mit Handy-Zugang: <output id="mo-ma">4</output></label>
-<input type="range" id="m-ma" min="0" max="15" step="1" value="4">
-<label for="m-buero">Büro-Arbeitsplätze: <output id="mo-buero">1</output></label>
-<input type="range" id="m-buero" min="1" max="3" step="1" value="1">
-<label for="m-jahre">Zeitraum: <output id="mo-jahre">3</output> Jahre</label>
-<input type="range" id="m-jahre" min="1" max="5" step="1" value="3">
-<label class="m-check"><input type="checkbox" id="m-pflege" checked> mit Software-Pflege &amp; Support (19 € pro Monat ab dem 2. Jahr)</label>
-</div>
-<div class="ergebnis" aria-live="polite">
-<div class="m-balken"><span>Typische Mietsoftware</span><strong id="me-miete">6.480 €</strong></div>
-<div class="m-bar"><i id="mb-miete" style="width:100%"></i></div>
-<div class="m-balken"><span>MG Betriebsmanager Komplett</span><strong id="me-mg">1.546 €</strong></div>
-<div class="m-bar mg"><i id="mb-mg" style="width:24%"></i></div>
-<div class="gross"><span>Sie sparen</span><strong id="me-spar">4.934 €</strong></div>
-<div><span>Der Kauf hat sich gegenüber Miete bezahlt nach</span><strong id="me-amort">7 Monaten</strong></div>
-<p class="quelle" style="margin:6px 0 0">Mietsoftware: Beispielrechnung mit 60 € je Büro-Arbeitsplatz und 30 € je Mitarbeiter-Zugang pro Monat – so liegen typische Listenpreise bekannter Handwerker-Programme (Stand 11/2026), oft zuzüglich Einrichtung. MG Betriebsmanager: Komplettpaket 1.090 € (Einführungspreis), 12 Monate Software-Pflege &amp; Support inklusive. Gemäß § 19 UStG ohne Umsatzsteuer.</p>
-</div>
-</div>
-</details>
-</div>
-</section>
-
-<section id="testen">
-<div class="wrap">
-<div class="titel"><h2>Selbst ausprobieren – 28 Tage kostenlos.</h2><p>Die Testversion ist voll freigeschaltet. Zum Kennenlernen gibt es einen Beispielbetrieb mit Baustellen, Angeboten und Mitarbeitern – Ihre echten Daten bleiben davon unberührt.</p></div>
-<div class="karte downloadkarte">
-<div>
-<h3>MG Betriebsmanager – Testversion</h3>
-<p>Für Windows 10 und 11 · Internetverbindung bei der Installation nötig</p>
-<p>Lieber mit Hilfe? Wir richten es Ihnen per Fernwartung ein (149 €) oder zeigen es Ihnen bei einer <a href="#kontakt">kostenlosen Vorführung</a>.</p>
-</div>
-<a class="knopf gelb" href="https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.10.exe">Setup herunterladen</a>
-</div>
-<p class="klein-hinweis" style="text-align:center;margin-top:14px">Herunterladen, zuerst den Übungsmodus öffnen, bei Gefallen freischalten – <a href="../hilfe/#betriebsmanager">Schritt für Schritt erklärt</a>. Windows warnt beim Herunterladen? <a href="../hilfe/#windows-warnung">So geht es weiter</a>.</p>
-</div>
-</section>
-
-<section id="vertrauen" class="weiss">
-<div class="wrap">
-<div class="titel"><h2>Ihr Programm. Ihre Daten. Auch in zehn Jahren.</h2><p>Bei Mietsoftware hängt Ihr Büro am Abo und am Server des Anbieters. Beim MG Betriebsmanager nicht.</p></div>
-<div class="raster r3"><div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg></div><h3>Ihre Daten gehören Ihnen</h3><p>Alles liegt als normale Tabellen auf Ihrem PC – mit Excel lesbar. Kein Konto bei uns, keine Sperre, kein Datenumzug zu einem Anbieter.</p></div><div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Läuft auch ohne uns</h3><p>Der Freischalt-Code wird auf Ihrem PC geprüft, ohne Verbindung zu unserem Server. Selbst wenn es uns eines Tages nicht mehr gäbe: Ihr Programm arbeitet weiter.</p></div><div class="karte"><div class="symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M12 7v5l3 2"/></svg></div><h3>Jeden Tag gesichert</h3><p>Automatische Sicherung jeden Tag, die letzten 14 Tage bleiben liegen. Auf Wunsch zusätzlich auf USB-Stick, NAS oder OneDrive – und vor jedem Update noch einmal extra.</p></div></div>
-<div class="person" id="persoenlich" style="margin-top:36px"><img class="avatar" src="../bilder/team/dirk.jpg" alt="Dirk S., Lackierermeister" width="400" height="400" loading="lazy" style="object-fit:cover">
-<div>
-<h3 style="font-size:1.3rem;margin:0">Von Handwerkern entwickelt – persönlich betreut</h3>
-<p style="color:var(--leise);margin:6px 0 0">Den Betriebsmanager hat <b style="color:var(--navy)">Dirk S.</b> federführend entwickelt: gelernter Maler und Lackierer, Lackierermeister und Messtechniker. Malergeselle Maurice hat jede Funktion im Alltag geprüft. Deshalb geht das Aufmaß so, wie man auf der Baustelle misst – und die Rechnung so, wie man sie wirklich braucht. Vorführung, Einrichtung und Hilfe kommen von MG Commerce aus Weissach im Tal: Telefon statt Ticket-System.</p>
+<h3>Von Handwerkern entwickelt – persönlich betreut</h3>
+<p>Den Betriebsmanager hat <b style="color:var(--text)">Dirk S.</b> federführend entwickelt: gelernter Maler und Lackierer, Lackierermeister und Messtechniker. Malergeselle Maurice hat jede Funktion im Alltag geprüft. Deshalb geht das Aufmaß so, wie man auf der Baustelle misst – und die Rechnung so, wie man sie wirklich braucht. Vorführung, Einrichtung und Hilfe kommen von MG Commerce aus Weissach im Tal: Telefon statt Ticket-System.</p>
 <ul class="liste"><li>Vorführung vor Ort im Raum Rems-Murr und Stuttgart</li><li>Einrichtung mit Ihren Preisen, Mitarbeitern und Handys</li><li>Sicherheits- und Gesetzes-Updates mindestens 5 Jahre kostenlos – vor jedem Update werden Ihre Daten gesichert</li><li>PC kaputt? Neuer Freischalt-Code einmal pro Jahr kostenlos</li></ul>
 </div>
 </div>
 </div>
 </section>
 
-<section id="fragen">
-<div class="wrap" style="max-width:820px">
-<div class="titel"><h2>Häufige Fragen</h2></div>
-<details id="voraussetzungen"><summary>Was brauche ich dafür?</summary><div class="raster r2" style="margin-top:14px;gap:8px 32px">
-<ul class="liste" style="margin:0"><li>Einen Windows-PC im Büro (Windows 10 oder 11)</li><li>Internet nur für Updates und Wetter – Ihre Daten bleiben auf dem PC</li><li>Einen Drucker für Angebote und Etiketten (optional)</li></ul>
-<ul class="liste" style="margin:0"><li>Handys Ihrer Mitarbeiter mit normalem Browser – keine App nötig</li><li>Weitere Büro-PCs (z. B. für die Büro-Kraft) ebenfalls im Browser – ohne Installation und ohne Zusatzlizenz; die Daten bleiben auf dem Haupt-PC</li><li>Für unterwegs: FRITZ!Box mit VPN oder das kostenlose NetBird</li><li><span>Rund um die Uhr erreichbar: kleiner Mini-PC (ca. 150–300 €, <a href="#minipc">nur ca. 2 € Strom im Monat</a>)</span></li></ul>
+<section class="abschnitt" id="fragen">
+<div class="wrap">
+<p class="oberzeile">Häufige Fragen</p>
+<h2 class="gross">Gut zu wissen.</h2>
+<div class="f-liste">
+<details id="voraussetzungen"><summary>Was brauche ich dafür?</summary><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px 32px;margin:0 0 20px">
+<ul class="liste" ><li>Einen Windows-PC im Büro (Windows 10 oder 11)</li><li>Internet nur für Updates und Wetter – Ihre Daten bleiben auf dem PC</li><li>Einen Drucker für Angebote und Etiketten (optional)</li></ul>
+<ul class="liste" ><li>Handys Ihrer Mitarbeiter mit normalem Browser – keine App nötig</li><li>Weitere Büro-PCs (z. B. für die Büro-Kraft) ebenfalls im Browser – ohne Installation und ohne Zusatzlizenz; die Daten bleiben auf dem Haupt-PC</li><li>Für unterwegs: FRITZ!Box mit VPN oder das kostenlose NetBird</li><li><span>Rund um die Uhr erreichbar: kleiner Mini-PC (ca. 150–300 €, <a href="#minipc">nur ca. 2 € Strom im Monat</a>)</span></li></ul>
 </div>
 </details>
 <details id="minipc"><summary>Kann das Programm rund um die Uhr laufen – und was kostet der Strom?</summary>
@@ -564,26 +308,25 @@ html,body{overflow-x:clip}
 <details><summary>Was ist mit E-Rechnung und Steuerberater?</summary><p>Jede Rechnung ist automatisch eine E-Rechnung (ZUGFeRD). Für den Steuerberater gibt es den DATEV-Export mit allen Belegen.</p></details>
 <details><summary>Kann ich später ein Gewerk dazunehmen?</summary><p>Ja. Jedes Gewerk lässt sich vorher 14 Tage testen und dann mit einem neuen Code freischalten.</p></details>
 </div>
-</section>
-
-<section id="hilfe" class="weiss" style="padding-top:30px;padding-bottom:30px">
-<div class="wrap">
-<div class="hilfestreifen"><p><b style="color:var(--navy)">Schon Kunde?</b> Hilfe per WhatsApp, Telefon oder direkt im Programm über „🆘 Hilfe anfragen“ – persönlich, ohne Ticket-Nummer.</p><a class="knopf rand" href="../hilfe/#kunden">Zur Hilfe-Seite</a></div>
+<div class="hilfestreifen" id="hilfe" style="margin-top:32px;background:var(--hell)"><p><b style="color:var(--text)">Schon Kunde?</b> Hilfe per WhatsApp, Telefon oder direkt im Programm über „Hilfe anfragen“ – persönlich, ohne Ticket-Nummer.</p><a class="knopf randhell" href="../hilfe/#kunden">Zur Hilfe-Seite</a></div>
 </div>
 </section>
 
-<section id="kontakt" class="kontakt">
-<div class="wrap">
+<section class="kontakt dunkel abschnitt" id="kontakt">
+<div class="wrap" style="align-items:start">
 <div>
-<h2>Lassen Sie es sich zeigen – 20 Minuten, unverbindlich.</h2>
-<p style="margin-top:14px;font-size:1.1rem">Wir kommen zu Ihnen, zeigen das Programm mit Ihrem Gewerk und Ihren Aufträgen und Sie entscheiden in Ruhe. Danach testen Sie 28 Tage kostenlos.</p>
+<p class="oberzeile">Vorführung</p>
+<h2 class="gross">Lassen Sie es sich zeigen – 20 Minuten, unverbindlich.</h2>
+<p class="lead">Wir kommen zu Ihnen, zeigen das Programm mit Ihrem Gewerk und Ihren Aufträgen und Sie entscheiden in Ruhe. Danach testen Sie 28 Tage kostenlos.</p>
+<div class="k-karte" style="margin-top:28px">
+<a class="k-zeile" href="tel:+491795498071"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>0179 5498071<small>Anrufen oder WhatsApp</small></span></a>
+<a class="k-zeile" href="#kontakt" data-mail="info" data-q="?subject=Vorf%C3%BChrung%20MG%20Betriebsmanager"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span><span data-adr="info">info [at] mgcommerce-online.de</span><small>Vorführung anfragen</small></span></a>
 </div>
-<div class="kontaktkarte">
-<div style="font-weight:700;font-size:1.2rem;color:var(--navy)">MG Commerce</div>
-<a class="zeile" href="tel:+491795498071"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>0179 5498071</a>
-<a class="zeile" href="#kontakt" data-mail="info" data-q="?subject=Vorf%C3%BChrung%20MG%20Betriebsmanager"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C84F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><span data-adr="info">info [at] mgcommerce-online.de</span></a>
+</div>
+<div class="k-weiss">
+<h3>Demo anfragen</h3>
+<p style="margin:0;color:var(--leise);font-size:15px">Felder mit * bitte ausfüllen.</p>
 <form id="demoform" class="demoform" novalidate>
-<div class="df-titel">Demo anfragen</div>
 <div class="df-zwei">
 <label>Ihr Name*<input name="name" autocomplete="name" required></label>
 <label>Betrieb*<input name="betrieb" autocomplete="organization" required></label>
@@ -601,26 +344,31 @@ html,body{overflow-x:clip}
 <label>Nachricht<textarea name="nachricht" rows="3" placeholder="Was ist Ihnen besonders wichtig?"></textarea></label>
 <p class="df-fehler" hidden>Bitte Name, Betrieb und Telefon ausfüllen.</p>
 <div class="df-knoepfe">
-<button type="submit" class="knopf gelb" data-weg="mail">Per E-Mail senden</button>
-<button type="submit" class="knopf rand" data-weg="whatsapp">Per WhatsApp senden</button>
+<button type="submit" class="knopf voll" data-weg="mail">Per E-Mail senden</button>
+<button type="submit" class="knopf randhell" data-weg="whatsapp">Per WhatsApp senden</button>
 </div>
 <p class="df-hinweis">Ihr E-Mail-Programm bzw. WhatsApp öffnet sich mit der fertigen Nachricht – Sie müssen nur noch auf „Senden“ tippen. Ihre Angaben nutzen wir nur für Ihre Anfrage (<a href="../datenschutz.html">Datenschutz</a>).</p>
 </form>
-<div style="color:var(--leise);font-size:.88rem">MG Commerce · Inh. Manuela Geisler · Im Flieder 4 · 71554 Weissach im Tal</div>
+<div class="k-adresse" style="font-size:13.5px">MG Commerce · Inh. Manuela Geisler · Im Flieder 4 · 71554 Weissach im Tal</div>
 </div>
 </div>
 </section>
-
 </main>
-<footer class="fuss"><div class="wrap"><div><img src="../bilder/marke/mg-commerce-logo-weiss.svg" alt="MG Commerce" width="150" height="33" loading="lazy"><p>MG Commerce · Inh. Manuela Geisler · Weissach im Tal. Angebot ausschließlich für Unternehmer (§ 14 BGB), Gewerbetreibende und Freiberufler. Preise gemäß § 19 UStG ohne Umsatzsteuer.</p></div><nav aria-label="Fußzeile"><a href="../">Startseite</a><a href="../betriebsmanager/">MG Betriebsmanager</a><a href="../haendlermanager/">MG Händlermanager</a><a href="../reinigungsmanager/">MG Reinigungsmanager</a><a href="../ratgeber/">Ratgeber</a><a href="../hilfe/">Hilfe</a><a href="../bestellen/">Bestellen</a><a href="../agb.html">AGB &amp; Lizenz</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a></nav></div></footer>
-<nav class="leiste" aria-label="Schnellkontakt"><a class="anruf" href="tel:+491795498071">Anrufen</a><a class="vorf" href="#demoform">Demo anfragen</a></nav>
-<script>
-(function(){var k=document.querySelector('.kopf'),b=document.querySelector('.menuknopf');if(!k||!b)return;
-b.addEventListener('click',function(){var o=k.classList.toggle('offen');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Menü schließen':'Menü öffnen');});
-document.querySelectorAll('#hauptmenue a').forEach(function(a){a.addEventListener('click',function(){k.classList.remove('offen');b.setAttribute('aria-expanded','false');});});
-document.querySelectorAll('.raster,.zahlen,.zeitleiste,.handys,.videos').forEach(function(c){if(c.children.length<2)return;var p=document.createElement('p');p.className='wischhinweis';p.setAttribute('aria-hidden','true');p.textContent='Zum Weiterblättern wischen →';c.after(p);});
-})();
-</script>
+
+<footer class="fuss dunkel">
+<div class="wrap">
+<div>
+<img src="../bilder/marke/mg-commerce-logo-weiss.svg" alt="MG Commerce" width="150" height="33" loading="lazy">
+<p>Angebot ausschließlich für Unternehmer (§ 14 BGB), Gewerbetreibende und Freiberufler – kein Verkauf an Verbraucher. Preise gemäß § 19 UStG ohne Umsatzsteuer.</p>
+</div>
+<nav aria-label="Fußzeile"><a href="../">Startseite</a><a href="maler/">Maler</a><a href="dach-wand/">Dach &amp; Wand</a><a href="hausmeister/">Hausmeister</a><a href="entruempelung/">Entrümpelung</a><a href="../haendlermanager/">MG Händlermanager</a><a href="../reinigungsmanager/">MG Reinigungsmanager</a><a href="../ratgeber/">Ratgeber</a><a href="../hilfe/">Hilfe</a><a href="../bestellen/">Bestellen</a><a href="../agb.html">AGB &amp; Lizenz</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a></nav>
+</div>
+</footer>
+
+<div class="schnell" aria-label="Schnellzugriff">
+<a class="knopf voll" href="#kontakt">Vorführung anfragen</a>
+<a class="rund" href="https://wa.me/491795498071" rel="noopener" aria-label="WhatsApp schreiben"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg></a>
+</div>
 <script>
 (function(){var a=document.getElementById('r-std'),b=document.getElementById('r-satz');if(!a)return;
 function f(n){return n.toLocaleString('de-DE')}
@@ -645,34 +393,7 @@ if(weg==='whatsapp'){window.location.href='https://wa.me/491795498071?text='+enc
 else{window.location.href='mailto:info\x40mgcommerce-online.de?subject='+encodeURIComponent('Demo-Anfrage MG Betriebsmanager – '+v('betrieb'))+'&body='+encodeURIComponent(t);}
 });})();
 </script>
-<script>
-(function(){var ma=document.getElementById('m-ma'),bu=document.getElementById('m-buero'),ja=document.getElementById('m-jahre'),pf=document.getElementById('m-pflege');if(!ma)return;
-function f(n){return Math.round(n).toLocaleString('de-DE')+' €'}
-function r(){var m=+ma.value,b=+bu.value,j=+ja.value,mon=j*12,proMon=b*60+m*30,miete=proMon*mon,
-pfl=pf.checked?Math.max(0,mon-12)*19:0,mg=1090+pfl,sp=miete-mg;
-document.getElementById('mo-ma').textContent=m;document.getElementById('mo-buero').textContent=b;document.getElementById('mo-jahre').textContent=j;
-document.getElementById('me-miete').textContent=f(miete);document.getElementById('me-mg').textContent=f(mg);
-document.getElementById('me-spar').textContent=sp>0?f(sp):'–';
-var mx=Math.max(miete,mg);document.getElementById('mb-miete').style.width=(miete/mx*100)+'%';document.getElementById('mb-mg').style.width=(mg/mx*100)+'%';
-var k=0,a=0,c=1090;while(k<120){k++;a+=proMon;if(pf.checked&&k>12)c+=19;if(a>=c)break;}
-document.getElementById('me-amort').textContent=k>=120?'–':k+(k==1?' Monat':' Monaten');}
-[ma,bu,ja].forEach(function(e){e.addEventListener('input',r)});pf.addEventListener('change',r);r();})();
-</script>
-<div id="bildbox" role="dialog" aria-modal="true" aria-label="Bild vergrößert"><button type="button" aria-label="Schließen">✕</button><img alt=""><p></p></div>
-<script>
-(function(){var box=document.getElementById('bildbox'),bild=box.querySelector('img'),text=box.querySelector('p'),offen=false;
-function zu(zurueck){if(!offen)return;offen=false;box.classList.remove('offen');document.body.style.overflow='';bild.removeAttribute('src');if(zurueck&&history.state&&history.state.bildbox)history.back();}
-document.addEventListener('click',function(e){var a=e.target.closest('a[href^="../bilder/"]');if(!a||!/\.(jpe?g|png|webp)(\?|$)/i.test(a.getAttribute('href')))return;
-e.preventDefault();var img=a.querySelector('img'),fig=a.closest('figure'),cap=fig&&fig.querySelector('figcaption');
-bild.src=a.getAttribute('href');bild.alt=img?img.alt:'';text.textContent=cap?[].map.call(cap.childNodes,function(n){return n.textContent.trim();}).filter(Boolean).join(' – '):(img?img.alt:'');
-box.classList.add('offen');document.body.style.overflow='hidden';offen=true;history.pushState({bildbox:1},'');});
-box.addEventListener('click',function(){zu(true);});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')zu(true);});
-window.addEventListener('popstate',function(){zu(false);});})();
-</script>
-<script>/* E-Mail-Adressen erst im Browser zusammensetzen (Schutz vor Adress-Sammlern) */document.querySelectorAll("[data-mail]").forEach(function(a){a.href="mailto:"+a.dataset.mail+"\x40mgcommerce-online.de"+(a.dataset.q||"")});document.querySelectorAll("[data-adr]").forEach(function(e){e.textContent=e.dataset.adr+"\x40mgcommerce-online.de"});</script>
-<script>(function(){var b=document.querySelector(".buehne");if(!b||!b.querySelector(".flaeche"))return;function f(){b.style.setProperty("--s",b.clientWidth/1100)}f();b.classList.add("js-buehne");if(window.ResizeObserver)new ResizeObserver(f).observe(b);else addEventListener("resize",f)})();</script>
 <script>(function(){function o(){var h=location.hash.slice(1);if(!h)return;var e=document.getElementById(h);var d=e&&e.closest("details");if(d&&!d.open){d.open=true;setTimeout(function(){e.scrollIntoView()},50)}}o();addEventListener("hashchange",o)})();</script>
-<script src="/leuchtkasten.js" defer></script>
+<script src="../seite.js?v=20261218d" defer></script>
 </body>
 </html>
