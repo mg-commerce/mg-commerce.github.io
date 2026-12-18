@@ -239,7 +239,7 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.025em;margin:0}
 
 .geschichte .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px}
 .g-schritte{padding:6vh 0 20vh}
-.g-schritt{min-height:72vh;display:flex;flex-direction:column;justify-content:center;opacity:.35;transition:opacity .4s}
+.g-schritt{min-height:72vh;display:flex;flex-direction:column;justify-content:center;opacity:.7;transition:opacity .4s}
 .g-schritt.an{opacity:1}
 .g-schritt .nr{font-size:14px;font-weight:700;color:var(--orange-d);letter-spacing:.06em}
 .g-schritt h3{font-size:clamp(28px,3.2vw,40px);font-weight:800;margin:10px 0 14px}
@@ -443,3 +443,30 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.025em;margin:0}
 }
 .download a:not(.knopf){color:var(--orange-d)}
 .dunkel .k-weiss a:not(.knopf){color:var(--orange-text)}
+
+/* Reinigungsmanager */
+.karten.vier{grid-template-columns:repeat(4,minmax(0,1fr))}
+.dunkel .liste.hl li{color:#E5E7EB}
+.dunkel .liste.hl li::before{background:var(--akzent)}
+.handy-gross{margin:0 auto;max-width:300px;text-align:center}
+.handy-gross .rahmen{background:#0B0B0C;border-radius:40px;padding:10px;border:1px solid #2A2F37;box-shadow:0 40px 80px rgba(0,0,0,.55),0 0 0 6px rgba(249,115,22,.08)}
+.handy-gross .rahmen img{border-radius:31px;width:100%;height:auto}
+.handy-gross figcaption{margin-top:14px;color:var(--leise-d);font-size:14.5px}
+.preiskarte .statt{margin:4px 0 10px;font-size:14.5px;color:var(--orange-text);font-weight:600}
+.mv-titel{margin:56px 0 0;font-size:22px}
+.mietvgl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.mietvgl>div{background:var(--weiss);border:1px solid var(--linie);border-radius:18px;padding:24px 26px}
+.mietvgl span{display:block;font-weight:600;color:var(--leise);font-size:15px}
+.mietvgl b{display:block;margin-top:8px;font-size:clamp(32px,3.6vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--leise)}
+.mietvgl .wir{border:2px solid var(--knopf)}
+.mietvgl .wir b{color:var(--knopf)}
+.mietvgl small{display:block;margin-top:8px;color:var(--leise);font-size:14.5px}
+.ablauf3.hell>div{border-top-color:var(--linie)}
+.ablauf3.hell .nr{color:var(--knopf)}
+.ablauf3.hell h3{color:var(--text)}
+.ablauf3.hell p{color:var(--leise)}
+@media (max-width:1000px){.karten.vier{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){
+  .karten.vier,.mietvgl{grid-template-columns:minmax(0,1fr)}
+  .handy-gross{max-width:240px}
+}
