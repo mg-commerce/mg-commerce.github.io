@@ -280,7 +280,7 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.025em;margin:0}
   .geschichte .wrap,.rechner{grid-template-columns:minmax(0,1fr)}
   .g-buehne{display:none}
   .g-schritt{min-height:0;opacity:1;padding:28px 0}
-  .g-schritt .mobilbild{display:block;margin-top:22px;border-radius:12px;max-height:520px;width:auto;max-width:100%}
+  .g-schritt .mobilbild{display:block;margin-top:22px;border-radius:12px;max-height:520px;width:auto;height:auto;max-width:100%;align-self:flex-start}
   .g-schritte{padding:0}
   .kippen{transform:none}
 }
