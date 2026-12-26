@@ -253,7 +253,7 @@ html,body{overflow-x:clip}
 .artikel h3{font-size:1.12rem;margin:24px 0 8px}
 .artikel p,.artikel li{font-size:1.04rem}
 .artikel ul,.artikel ol{padding-left:22px}
-.artikel li{margin:6px 0}
+.artikel li{margin:6px 0}.artikel p+p{margin-top:14px}
 .kurz{background:var(--hell);border-radius:16px;padding:18px 22px;margin:8px 0 10px}
 .kurz h2{margin:0 0 8px!important;font-size:1.15rem!important}
 .kurz ul{margin:0}
@@ -279,7 +279,6 @@ html,body{overflow-x:clip}
 <link rel="preload" href="../../schrift/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../auftritt.css?v=20261218c">
 </head>
-<body>
 <body>
 
 <header class="kopf">
@@ -314,7 +313,7 @@ html,body{overflow-x:clip}
 <h2>Rechenbeispiel: 1 Büro-Arbeitsplatz, 4 Mitarbeiter</h2>
 <p>Annahmen für die Miete: <b>60 € pro Monat</b> für den Büro-Arbeitsplatz und <b>30 € pro Monat</b> je Mitarbeiter-Zugang am Handy – so liegen typische Listenpreise bekannter Handwerker-Programme (Stand 11/2026). Macht 180 € im Monat, ohne Einrichtung.</p>
 <p>Annahmen für den Kauf: MG Betriebsmanager Komplett zum Einführungspreis von 1.090 €, im ersten Jahr mit Pflege und Support, ab dem 2. Jahr Software-Pflege für 19 € im Monat.</p>
-<div class="tabwrap"><table class="tab">
+<div class="tabwrap" tabindex="0" role="region" aria-label="Tabelle, seitlich verschiebbar"><table class="tab">
 <tr><th>Zeitraum</th><th class="z">Miete</th><th class="z">Kauf</th><th class="z">Unterschied</th></tr>
 <tr><td>nach 1 Jahr</td><td class="z">2.160 €</td><td class="z">1.090 €</td><td class="z">1.070 €</td></tr><tr><td>nach 3 Jahren</td><td class="z">6.480 €</td><td class="z">1.546 €</td><td class="z">4.934 €</td></tr><tr><td>nach 5 Jahren</td><td class="z">10.800 €</td><td class="z">2.002 €</td><td class="z">8.798 €</td></tr>
 </table></div>

@@ -253,7 +253,7 @@ html,body{overflow-x:clip}
 .artikel h3{font-size:1.12rem;margin:24px 0 8px}
 .artikel p,.artikel li{font-size:1.04rem}
 .artikel ul,.artikel ol{padding-left:22px}
-.artikel li{margin:6px 0}
+.artikel li{margin:6px 0}.artikel p+p{margin-top:14px}
 .kurz{background:var(--hell);border-radius:16px;padding:18px 22px;margin:8px 0 10px}
 .kurz h2{margin:0 0 8px!important;font-size:1.15rem!important}
 .kurz ul{margin:0}
@@ -279,7 +279,6 @@ html,body{overflow-x:clip}
 <link rel="preload" href="../../schrift/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../auftritt.css?v=20261218c">
 </head>
-<body>
 <body>
 
 <header class="kopf">
@@ -316,7 +315,7 @@ html,body{overflow-x:clip}
 <p>Eine Rechnung, die Sie in Word schreiben und als PDF verschicken, ist dagegen nur eine „sonstige Rechnung“ – auch wenn sie elektronisch verschickt wird.</p>
 
 <h2>Der Zeitplan</h2>
-<div class="tabwrap"><table class="tab">
+<div class="tabwrap" tabindex="0" role="region" aria-label="Tabelle, seitlich verschiebbar"><table class="tab">
 <tr><th>Zeitraum</th><th>Empfangen</th><th>Verschicken an Firmenkunden</th></tr>
 <tr><td>2025 und 2026</td><td>Pflicht für alle</td><td>Papier und (mit Zustimmung des Kunden) PDF noch erlaubt</td></tr>
 <tr><td>2027</td><td>Pflicht für alle</td><td><b>Pflicht</b>, wenn der Gesamtumsatz 2026 über 800.000 € lag. Darunter sind Papier und PDF noch ein Jahr erlaubt.</td></tr>
@@ -326,7 +325,7 @@ html,body{overflow-x:clip}
 
 <h2>Welche Rechnungen im Handwerk betrifft das?</h2>
 <p>Die Pflicht gilt nur, wenn Sie <b>an ein anderes Unternehmen im Inland</b> leisten. Im Alltag eines Handwerksbetriebs heißt das ungefähr:</p>
-<div class="tabwrap"><table class="tab">
+<div class="tabwrap" tabindex="0" role="region" aria-label="Tabelle, seitlich verschiebbar"><table class="tab">
 <tr><th>Kunde</th><th>E-Rechnung nötig?</th></tr>
 <tr><td>Privatkunde, z. B. Familie mit Einfamilienhaus</td><td>Nein – Papier oder PDF bleiben erlaubt</td></tr>
 <tr><td>Firmenkunde: Bauträger, Generalunternehmer, Gewerbebetrieb, Hausverwaltung als Firma</td><td>Ja, nach den Fristen oben</td></tr>
