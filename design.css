@@ -280,7 +280,7 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.025em;margin:0}
   .geschichte .wrap,.rechner{grid-template-columns:minmax(0,1fr)}
   .g-buehne{display:none}
   .g-schritt{min-height:0;opacity:1;padding:28px 0}
-  .g-schritt .mobilbild{display:block;margin-top:22px;border-radius:12px;max-height:520px;width:auto;height:auto;max-width:100%;align-self:flex-start}
+  .g-schritt .mobilbild{display:block;margin-top:22px;border-radius:12px;width:min(100%,var(--b,100%));height:auto;max-width:100%;align-self:flex-start}
   .g-schritte{padding:0}
   .kippen{transform:none}
 }
@@ -422,8 +422,8 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.025em;margin:0}
 .demoform input,.demoform select,.demoform textarea{width:100%;min-width:0;box-sizing:border-box}
 .k-weiss{min-width:0}
 .df-knoepfe{display:flex;flex-wrap:wrap;gap:10px}
-.df-knoepfe .knopf{flex:1 1 180px;border:0}
-.df-knoepfe .knopf.randhell{border:1.5px solid #D6D3D1}
+.df-knoepfe .knopf{flex:1 1 180px;border:0;font-family:inherit;cursor:pointer}
+.df-knoepfe .knopf.randhell{border:1.5px solid #D6D3D1;background:#fff;color:var(--text)}
 .df-fehler{color:#B91C1C;font-weight:600;margin:0}
 .df-hinweis{font-size:13px;color:var(--leise);margin:0}
 .k-weiss .k-adresse{color:var(--leise);padding:10px 0 0}

@@ -12,7 +12,9 @@
       mk.setAttribute('aria-expanded', o);
       mk.setAttribute('aria-label', o ? 'Menü schließen' : 'Menü öffnen');
     });
-    d.querySelectorAll('#hauptmenue a').forEach(function (a) { a.addEventListener('click', function () { kopf.classList.remove('offen'); }); });
+    var zu = function () { kopf.classList.remove('offen'); mk.setAttribute('aria-expanded', 'false'); mk.setAttribute('aria-label', 'Menü öffnen'); };
+    d.querySelectorAll('#hauptmenue a').forEach(function (a) { a.addEventListener('click', zu); });
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && kopf.classList.contains('offen')) { zu(); mk.focus(); } });
   }
   var lo = d.querySelector('.loesungen');
   if (lo) d.addEventListener('click', function (e) { if (lo.open && !lo.contains(e.target)) lo.open = false; });
@@ -115,7 +117,7 @@
   var ma = d.getElementById('m-ma');
   if (ma) {
     var bu = d.getElementById('m-buero'), ja = d.getElementById('m-jahre'), pf = d.getElementById('m-pflege'), zahlen = {};
-    function euro(n) { return Math.round(n).toLocaleString('de-DE') + ' €'; }
+    function euro(n) { return Math.round(n).toLocaleString('de-DE') + '\u00a0€'; }
     function zaehle(id, ziel) {
       var el = d.getElementById(id), von = zahlen[id] || 0; zahlen[id] = ziel;
       if (still()) { el.textContent = euro(ziel); return; }

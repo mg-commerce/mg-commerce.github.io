@@ -149,3 +149,8 @@ body.recht .logo{display:none}
 #tour .handy img{height:auto}
 .kontakt .titel h2,.kontakt>.wrap>div>h2{color:#fff}
 .kontakt .titel p{color:var(--d-leise)!important}
+
+/* Schmale Handys: Logo, Bereichsname und Menü passen nebeneinander */
+.kopf .menuknopf{flex:none}
+@media (max-width:430px){.kopf .marke{flex:none}.kopf .marke img,.kopf img.logo{height:22px!important}.kopf .wrap{gap:10px}.kopf .produktname{margin-left:0;padding-left:10px;white-space:nowrap}}
+@media (max-width:350px){.kopf .produktname{display:none}}
