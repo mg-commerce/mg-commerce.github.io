@@ -470,3 +470,33 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.025em;margin:0}
   .karten.vier,.mietvgl{grid-template-columns:minmax(0,1fr)}
   .handy-gross{max-width:240px}
 }
+
+/* Handy: kompakter, weniger scrollen */
+.wisch{display:none}
+.handys{max-width:760px}
+.handys figcaption{margin-top:16px}
+@media (max-width:1000px){
+  .g-schritt .mobilbild.tel{width:min(100%,250px);align-self:center}
+  .g-schritt .mobilbild.hoch{width:min(100%,460px);aspect-ratio:1/1;object-fit:cover;object-position:top}
+}
+@media (max-width:760px){
+  .abschnitt{padding:60px 0;scroll-margin-top:28px}
+  .g-schritt{padding:22px 0}
+  .g-schritt .mobilbild.tel{width:min(100%,214px)}
+  .stat{padding:20px 22px}
+  .stat b{font-size:34px}
+  .stat p{margin-top:8px}
+  .stat small{margin-top:6px}
+  .karten{gap:10px;margin-top:28px}
+  .karte:has(>.ic){display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:14px;padding:18px}
+  .karte:has(>.ic) .ic{grid-row:1/span 2;margin:0}
+  .karte:has(>.ic) h3{margin:0 0 4px;align-self:center}
+  .karte:has(>.ic) p{grid-column:2}
+  .handys,.gewerke4{display:flex;gap:14px;max-width:none;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:0 24px;margin:28px -24px 0;padding:0 24px 18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .handys::-webkit-scrollbar,.gewerke4::-webkit-scrollbar{display:none}
+  .handys figure{flex:0 0 min(62%,240px);scroll-snap-align:start}
+  .handys img{filter:drop-shadow(0 8px 12px rgba(17,24,39,.16))}
+  .gewerke4 .gewerk{flex:0 0 80%;scroll-snap-align:start}
+  .wisch{display:block;margin:0;font-size:13.5px;color:var(--leise)}
+  .appzeile{margin-top:22px}
+}
